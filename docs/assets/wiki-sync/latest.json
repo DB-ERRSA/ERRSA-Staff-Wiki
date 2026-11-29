@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-11-28T17:39:24.160537+00:00",
+  "checkedAt": "2026-11-29T17:58:38.041631+00:00",
   "plugins": {
     "survival": {
       "coreprotect": {
@@ -36,8 +36,8 @@
         "gameVersion": null
       },
       "geyser": {
-        "version": "2.12.1-b1313",
-        "url": "https://modrinth.com/plugin/geyser/version/GbbQ4rWF",
+        "version": "2.12.1-b1314",
+        "url": "https://modrinth.com/plugin/geyser/version/pX1Lvh9v",
         "source": "Modrinth",
         "gameVersion": null
       }
