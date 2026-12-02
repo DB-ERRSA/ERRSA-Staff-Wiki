@@ -1,56 +1,125 @@
+
 ---
 tags:
-  - DEV
-  - SERVER LEAD
+- DEV
+- SERVER LEAD
 ---
 
-# Troubleshooting 
+# Module 5 · Troubleshooting
 
-This module will teach you at a high level, how to perform developer level troubleshooting. Always check the [Troubleshooting Page](../../troubleshooting) which contains diagnostic systems to help staff isolate/determine the system causing the issue.
+Troubleshooting is one of the core responsibilities of a Developer. Developers should be able to take their 
+understanding of the server's architecture, plugins, and external tools and apply that knowledge when investigating issues.
 
-Developers must be well versed with determining what the problem is, and determining all of the potential solutions. 
+This module focuses on the general approach Developers should take when troubleshooting rather than how to resolve 
+specific issues. Always reference the [Troubleshooting Page](../../troubleshooting/index.md){ data-preview }, which is 
+designed to help staff identify and resolve known issues.
 
-!!!note "Do not be afraid to ask help from other Developers"
-    Troubleshooting can be very tedious, complicated, and come with high risk to the server's safety. We highly encourage developers to ask each other on help. Ask yourself, is there another developer available who is more versed in this plugin, tool, or other system?
-
----
-
-## Server logs & other logs
-
-The most effective, efficient, and correct method of troubleshooting is starting at the highest level and work down to the lowest level which narrows down the problem and isolates the system causing the issues.
-
-If this is an issue occuring in the Minecraft server, you will want to check console logs using logs folder in FTP. Server logs may show (not always) apparent plugin/server errors, which may help you narrow down where to start.
-
-The issue may be external to the server, which our external tools have some sort of logging system. For example: Render has there own console logs, PowerAutomate shows individual runs with errors, and Fillout form simarlilarly sshows forms submitted and where they may have failed.
+!!! note "Do not be afraid to ask other Developers for help"
+    Troubleshooting can be tedious, complicated, and come with risks to the server. Not every Developer will be equally 
+    familiar with every system. If another Developer is more familiar with the plugin, tool, or system you are 
+    investigating, reach out to them!
 
 ---
 
-## Identifying plugin & other errors
+## Understanding the Issue
 
-Majority of the time the issue is corresponding with the server which most errors are caused by plugins. Developers should be well versed in understanding what plugins own what mechanics. Logs may show exactly what plugin is having issues but that is not always the case. Plugin dependencies/communication may make Plugin A look like the issue when Plugin B is causing the bugs but not reporting to console.
+Before attempting to resolve an issue, it is important to understand what is actually happening. 
+What a player reports may be a symptom of an issue rather than the issue itself.
 
-You may have found error messages in the server logs with plugins with unexpected errors seeming to cause no issues. It is also important to know when a solution is worth implemented. The error may cause no player issues or other issues where the solution implementation may cause more harm.
+When beginning an investigation, consider the following:
 
-Always review documentation to check common issues, system structure, and recommended solutions.
+- What is happening, and what is supposed to happen?
+- Is the issue affecting one player, multiple players, or the entire server?
+- Does the issue occur under specific conditions?
+- When did the issue first occur?
+- Have any recent changes been made that may be related?
 
+Understanding the scope of the issue can help eliminate potential causes before you begin investigating individual systems.
 
----
-
-## Reproducing issues
-
-Arguably the most important part of troubleshooting, is being able to reproduce the issue consistently yourself in a safe manner. This tells you that you found the exact bug which is important for testing solutions, but only when you understand how the plugin in question works.
-
-Due to this section, unless the issue is time critical and must be fixed, we generally recommend postponing correction action and keep current server setup to have the ability to reproduce the issue. When you implement the solution you lose that ability.
-
----
-
-## Investigating crashes
-
-The server may crash, in these moments the server will generate crash reports that can be found in the FTP near console logs. The issue should be investigated using the previous sections to isolate the issue, make sure you have backup handy if data has been corrupted, restart the system, make any fixes if safe to do so (with permission from server lead).
+Generally, you should work from the highest level down to the lowest level, gradually narrowing down the potential 
+causes until you can isolate the system responsible.
 
 ---
 
-## Test Server 
-One of the core functions of the Test Server is to reproduce the issue, make potential authorized fixes with corresponding the solution, and test different aspects the solution may affect. Always think of the system as a multi-level system affecting/communicating with other systems. The Test must be used at all times before making changes to the Primary server this is for: 1. Safety of the server and it's data and 2. keep the Testing Server as a perfect mirror of the Primary server for future updates, system creation, or other troubleshooitng.
+## Server Logs & Other Logs
+
+Logs are one of the most useful resources available to Developers when investigating issues.
+
+If an issue is occurring in the Minecraft server, the console and previous server logs are a good place to start. 
+Errors and warnings may help identify which plugins or systems are experiencing issues.
+
+However, not every issue will produce an error, and not every error will be related to the issue you are investigating.
+
+Keep in mind that the cause of an issue may also be external to the Minecraft server. As discussed in 
+[Module 4](mod4.md){ data-preview }, many of our external tools have their own logs or run histories that can be used 
+during an investigation.
+
+Use the information available to narrow down where the issue may be originating from rather than immediately assuming 
+the first error you find is the cause.
+
+---
+
+## Identifying Plugin & Other Errors
+
+Developers should be familiar with which plugins and tools are responsible for different server mechanics and how 
+those systems communicate with one another.
+
+For example, Plugin A may report an error because it relies on information provided by Plugin B. While Plugin A is 
+reporting the error, Plugin B may be the system causing the issue.
+
+This is why understanding plugin dependencies, conflicts, and communication between systems is particularly important 
+when troubleshooting.
+
+Always review the available documentation to better understand how the systems involved are intended to function, 
+whether the issue is already known, and what potential solutions are available.
+
+It is also important to determine whether an error warrants corrective action. You may encounter errors in the console 
+that have no apparent effect on players or other server systems. Consider the impact of the error and whether 
+implementing a solution may introduce more issues than it resolves.
+
+---
+
+## Reproducing Issues
+
+Arguably one of the most important parts of troubleshooting is being able to consistently reproduce an issue yourself 
+in a safe manner.
+
+Reproducing an issue allows you to better understand the conditions under which it occurs and provides a way to test 
+potential solutions. Some issues are not persistent enough to occur again and may have been resolved during a server restart
+(classic IT solution: did you turn it off and back on?)
+
+When reproducing an issue, try to isolate individual variables. Changing multiple things at once makes it difficult to determine which change affected the behavior.
+
+Unless the issue is time-sensitive or poses a risk to the server, avoid making immediate changes before you have had an opportunity to investigate and reproduce it. Implementing a solution prematurely may make it more difficult to determine what originally caused the issue.
+
+---
+
+## Investigating Crashes
+
+When the server crashes, crash reports (if generated) and server logs can provide valuable information about what was occurring leading up to the crash.
+
+As with any other issue, use the information available to narrow down the potential causes. Consider any recent changes, plugin errors, and other unusual behavior that may be related.
+
+Depending on the severity of the crash, it may be necessary to prioritize restoring server functionality or protecting server data before continuing the investigation.
+
+Coordinate with the Server Lead when determining how to proceed, particularly if the issue involves potential data corruption or changes to the Primary Server.
+
+---
+
+## Using the Test Server
+
+One of the core functions of the Test Server is to reproduce issues, investigate their causes, and test potential solutions without affecting the Primary Server.
+
+As discussed in [Module 2](mod2.md){ data-preview }, changes should be tested before being implemented on the Primary Server.
+
+When testing a solution, do not only test whether the original issue has been resolved. Consider what other plugins, mechanics, or external systems may be affected by the change.
+
+Remember that ERRSA MC is made up of many interconnected systems. A solution that resolves an issue in one system may introduce an issue in another.
+
+Once a solution has been implemented, verify that the issue has been resolved and monitor for any unintended behavior.
+
+!!!warning "Always keep the Server Leads updated"
+    Being assigned to a troubleshooting task does not give the power to decide if or which solution should be implemented
+    in order to fix the issue. Always keep the Server Leads updated and make changes when given authorization.
 
 ---
