@@ -97,53 +97,70 @@ Once the entry is upserted, the plugin begins polling the database every 5 secon
 
 ---
 
+
 ## Power Automate Flows
 
-Each player on the server has a row in the Player Initialization table and Power Automate is used to manipulate that data.
-Two Power Automate flows are used for Player Initilization, both flows are nearly identical, with the only variation being the trigger.
-All Power Automate flows require no more or less than a single trigger to start. Power Automate has MySQL actions that allow
-reading data from tables and editting the SQL database directly which is the base of this systems functionality
+Once the player's registration information is submitted to the database, Power Automate handles the email verification 
+process and updates the player's registration status accordingly.
 
-### Resolving Competing Flows
-The flows are triggered by updates and/or modifications to the SQL database. One flow is triggered by when a new row is added (Creation Flow)
-to the SQL Player Initilization table, which would be when a player first joins the server. The other flow is triggered by
-any updates made to a row (Modification Flow) which will include when the player is first initializing and data is being changed and any additional attempts to initialize.
+Two nearly identical Power Automate flows are used for player initialization. The primary difference between them is 
+what triggers each flow:
 
-Due to the nature of how the Modification Flow works, there will be overlap with the Creation Flow resulting in two flows
-running for the same row. Without any protection this would cause the flows to overwrite each other. To prevent this and the 
-errors that result from it, the flows have a competition system:
+- **Creation Flow:** Triggered when a new registration entry is created in the database.
+- **Modification Flow:** Triggered when an existing registration entry is updated, such as when a player attempts to 
+  register again.
 
-If status = ```PENDING``` ->  change status to ```WAITING1``` (Creation Flow) or ```WAITING2``` (Modification Flow)
+### Resolving competing flows
+
+Because the Modification Flow can also be triggered during a player's initial registration, both flows may attempt to 
+process the same registration entry. Without a system to prevent this, the flows could interfere with one another and 
+overwrite registration statuses.
+
+To prevent this, each flow checks whether the player's registration status is `PENDING` before assigning its own 
+temporary status:
+
+- Creation Flow: `WAITING1`
+- Modification Flow: `WAITING2`
 
 ![Creation Flow](../../assets/images/developer-training/Item_creation_flow.png)
 ![Modification Flow](../../assets/images/developer-training/Item_modification_flow.png)
 
-Whichever flow stamps the flow with their respective ```WAITING#``` status wins the competition and the other flow is terminated.
+After a short delay, each flow reads the registration entry again. If the status matches the `WAITING` status assigned 
+by that flow, it continues with the verification process. Otherwise, the flow is terminated.
 
-### General Flow
-Once the flow selection process is over, the rest of the flow is identical:
+This system is designed to prevent both flows from processing the same registration request.
+
+### Email verification
+
+Once the competing flows have been resolved, the remainder of the verification process is identical for both flows.
 
 ![General Flow](../../assets/images/developer-training/PlayerInitialization_General_Flow.png)
 
-The ```If Status equal to WAITING#``` is true, meaning that the flow won competition then it proceeds to ```True``` else ```False``` which terminates the run.
+Power Automate first uses the `Get user profile` action to retrieve the Microsoft account associated with the submitted
+email address. While the plugin has already validated the email domain, this step checks whether the submitted address 
+is associated with a valid Microsoft account.
 
-The next check is if the email they inputed (which the plugin already handles domain @my.erau.edu or @erau.edu) is a valid
-Microsoft email using ```Get user profile```, if it fails to get profile status changed to ```INVALID```, if it succeeds proceed.
+If the user profile cannot be retrieved, the player's registration status is changed to `INVALID`, and the flow is terminated.
 
-The following step is to send a ```Start and wait for an approval```(Microsoft Approval), which contains a script with dynamic variables it pulls from SQL database
-and from the ```Get user profile``` (first and last name). 
+If successful, Power Automate uses the `Start and wait for an approval` action to send the registration request to the 
+player's email address. The request is populated using information retrieved from both the database and the player's 
+Microsoft profile.
 
-There are three options that can result from an approval: 
+Depending on the outcome of the approval request, Power Automate updates the registration status accordingly:
 
-- Player approves -> Status change: ```APPROVE```
-- Player denies -> Status change: ```DENIED```
-- Approval request timed out -> Status change: ```TIMEOUT```
+- `APPROVED` — The player approves the registration request.
+- `DENIED` — The player declines the registration request.
+- `TIMEOUT` — The player does not respond within the allotted time.
 
-!!! note "Timeout system"
-    When an approval request times out the player may still be able to click ```Approve``` or ```Deny``` but this will
-    NOT change their status from ```TIMEOUT```. The player must re-register.
+!!! note "Responding to expired registration requests"
+    Players may still be able to approve or deny a registration request after it has timed out. However, responding to 
+    an expired request will not update their registration status. The player must attempt registration again.
+
+Once the registration status has been updated, the PlayerInitialization plugin handles the remainder of the registration 
+process.
 
 ---
+
 
 ## Plugin Status Reading
 
