@@ -97,12 +97,51 @@ Once the entry is upserted, the plugin begins polling the database every 5 secon
 
 ---
 
-## Power Automate Flow
+## Power Automate Flows
 
-!!! warning "Documentation needed"
-    STEPHEN YOU NEED TO WRITE THIS PART PLEASE!!!
+Each player on the server has a row in the Player Initialization table and Power Automate is used to manipulate that data.
+Two Power Automate flows are used for Player Initilization, both flows are nearly identical, with the only variation being the trigger.
+All Power Automate flows require no more or less than a single trigger to start. Power Automate has MySQL actions that allow
+reading data from tables and editting the SQL database directly which is the base of this systems functionality
 
-    This section needs the specific Power Automate workflow, explaining how a new database entry triggers the flow, how the registration email is sent, and how the resulting approval or denial updates the database status. No need to overexplain, about as much detail as the rest of this module please <3
+### Resolving Competing Flows
+The flows are triggered by updates and/or modifications to the SQL database. One flow is triggered by when a new row is added (Creation Flow)
+to the SQL Player Initilization table, which would be when a player first joins the server. The other flow is triggered by
+any updates made to a row (Modification Flow) which will include when the player is first initializing and data is being changed and any additional attempts to initialize.
+
+Due to the nature of how the Modification Flow works, there will be overlap with the Creation Flow resulting in two flows
+running for the same row. Without any protection this would cause the flows to overwrite each other. To prevent this and the 
+errors that result from it, the flows have a competition system:
+
+If status = ```PENDING``` ->  change status to ```WAITING1``` (Creation Flow) or ```WAITING2``` (Modification Flow)
+
+![Creation Flow](../../assets/images/developer-training/Item_creation_flow.png)
+![Modification Flow](../../assets/images/developer-training/Item_modification_flow.png)
+
+Whichever flow stamps the flow with their respective ```WAITING#``` status wins the competition and the other flow is terminated.
+
+### General Flow
+Once the flow selection process is over, the rest of the flow is identical:
+
+![General Flow](../../assets/images/developer-training/PlayerInitialization_General_Flow.png)
+
+The ```If Status equal to WAITING#``` is true, meaning that the flow won competition then it proceeds to ```True``` else ```False``` which terminates the run.
+
+The next check is if the email they inputed (which the plugin already handles domain @my.erau.edu or @erau.edu) is a valid
+Microsoft email using ```Get user profile```, if it fails to get profile status changed to ```INVALID```, if it succeeds proceed.
+
+The following step is to send a ```Start and wait for an approval```(Microsoft Approval), which contains a script with dynamic variables it pulls from SQL database
+and from the ```Get user profile``` (first and last name). 
+
+There are three options that can result from an approval: 
+
+- Player approves -> Status change: ```APPROVE```
+- Player denies -> Status change: ```DENIED```
+- Approval request timed out -> Status change: ```TIMEOUT```
+
+!!! note "Timeout system"
+    When an approval request times out the player may still be able to click ```Approve``` or ```Deny``` but this will
+    NOT change their status from ```TIMEOUT```. The player must re-register.
 
 ---
 
