@@ -48,7 +48,7 @@ Development covers a broad range of responsibilities, including plugins, website
 
 ### Quality and professionalism
 
-ERRSA MC is an official server operated on behalf of ERRSA. While it is commonly referred to as the "Official Embry-Riddle Minecraft Server," that title is not technically accurate, but should be treated as if it were. Our work is publicly associated with the university and should reflect an appropriate level of quality and professionalism.
+ERRSA MC is an official server operated on behalf of ERRSA. While it is commonly referred to as the "Official Embry-Riddle Minecraft Server," that title is not technically accurate, but should be treated as if it were. Our work is publicly associated with the University and should reflect an appropriate level of quality and professionalism.
 
 All plugins, public-facing websites, advertising materials, and other resources should be thoughtfully developed and reviewed before being released. Our work should demonstrate the time, effort, and attention to detail expected of the greater organization.
 
