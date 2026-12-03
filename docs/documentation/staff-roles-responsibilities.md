@@ -13,17 +13,17 @@ tags:
 
 The ERRSA Minecraft Server follows a linear chain of command to ensure smooth operations and accountability.
 
-- Helper → Isn’t held to any staff responsibilities, but can contribute to a specific project, such as organizing events, or building spawn.
+- Helper → Isn’t a specific role and isn't held to any staff responsibilities, but can contribute to a specific project, such as organizing events, or building spawn.
 
-- Moderator → Handles immediate in-game issues such as rule enforcement.
+- Moderator → Player support, answers questions, and handles immediate in-game issues such as rule enforcement.
 
 - Admin → Escalation point for issues that require higher permissions or judgment, such as investigations or repairs.
 
 - Developer → Handles technical problems, plugin issues, or larger gameplay-related fixes. Can also assist Admins with day-to-day operations or extreme issues.
 
-- Minecraft Committee Lead → Final say on all server-related matters, staff decisions, and direction of the server.
+- Server Lead → Final say on all server-related matters, staff decisions, and direction of the server.
 
-- Executive Board → Provides funding and oversight, but does not intervene in day-to-day server operations unless also part of the MC committee.
+- ERRSA Executive Board → Provides funding and oversight, but does not intervene in day-to-day server operations unless also part of the MC committee.
 
 Whenever possible, staff should attempt to resolve issues at the lowest level, but never be afraid to escalate issues, especially if you are unsure about the course of action. In certain circumstances, it may be appropriate to escalate issues past the next level of command. For example, if a moderator discovers a game breaking bug, it should be brought directly to a developer, skipping over the admins which would be next in line.
 
@@ -98,9 +98,9 @@ The Executive Board provides oversight. The Committee Lead directs the server te
     **Additional Access:** Apex Hosting control panel, related tools and databases.
 
 
-??? info "Minecraft Committee Lead"
+??? info "Server Lead"
 
-    **Head administrator and ultimate authority on server-related matters.**
+    **Head administrator and ultimate authority on server-related matters. Also is the official ERRSA Minecraft Comittee Lead**
 
     **Duties include:**
 
