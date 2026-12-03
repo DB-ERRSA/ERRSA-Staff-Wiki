@@ -70,7 +70,7 @@ identity when required for conduct-related cases.
 
 **Key features:** SQL integration, Power Automate communication, student email validation, and verification status handling.
 
-**References:**  · [**Module 6 · PlayerInitialization**](mod6.md) · NOLAN MAKE DOCUMENTATION
+**References:**  · [**Module 6 · PlayerInitialization**](mod6.md){ data-preview } · NOLAN MAKE DOCUMENTATION
 
 #### [EventBridge](../../plugins/server-and-infrastructure/eventbridge.md){ data-preview }
 
@@ -125,7 +125,7 @@ Java blueprint support without Litematica, ratings, and Guilds integration.
 **References:** [BannerBuilder documentation](https://github.com/DB-ERRSA/BannerBuilder)
 
 !!! note "Keeping the inventory current"
-        This list reflects the eight principal projects in the Module 3 draft; it is not necessarily a complete 
+        This list reflects the eight principal projects in [Module 3](mod3.md){ data-preview }; it is not necessarily a complete 
         inventory of every custom component installed across ERRSA. Add new owned plugins when approved and document their 
         purpose, repository, supported platform, dependencies, configuration, and current maintainer. Verify feature descriptions 
         against the current release before making major changes.
@@ -263,7 +263,7 @@ This curriculum assumes **no previous programming experience**, but experienced 
 proficiency and advance faster. It is a sequence of independent study, exercises, practical projects, and review 
 checkpoints - not a requirement to finish every external website or tutorial.
 
-The lessons below are called **Stages 1–11 which are all within Module 3**.
+The lessons below are called **Stages 1–11 which are all within [Module 3](mod3.md){ data-preview }**.
 
 ### How Each Stage Works
 
@@ -293,7 +293,7 @@ The lessons below are called **Stages 1–11 which are all within Module 3**.
 | 10 | Testing, Security & Release Workflow | 6–10 hours |
 | 11 | Final ERRSA Plugin Project | 10–20 hours |
 
-**Estimated total:** 80–126 hours for a beginner. Actual time depends on experience and the scope of the final project.
+**Estimated total:** 76–126 hours for a beginner. Actual time depends on experience and the scope of the final project.
 
 ### Stage 1 — Java Programming Fundamentals
 
@@ -382,7 +382,7 @@ branches, pull requests, merge conflicts, `.gitignore`, and repository organizat
 **Completion requirements:** Produce a GitHub repository with the working project, a README, meaningful commits, and 
 a pull request.
 
-**Submit:** Repository link and pull request link. **Module 8 · Documentation & Version Control** covers ERRSA's 
+**Submit:** Repository link and pull request link. [Module 8 · Documentation & Version Control](mod8.md){ data-preview } covers ERRSA's 
 complete collaboration and release procedures; this stage teaches only what you need to complete the coding exercises.
 
 ### Stage 4 — Your First Paper Plugin
@@ -536,7 +536,7 @@ and avoids unnecessary coupling between plugins.
 
 !!! warning "Cross-server communication"
         Network messages and integrations can cross security boundaries. Never trust client-originated or 
-        unverified messages as though they came from the proxy. More detailed integration architecture belongs in Module 4.
+        unverified messages as though they came from the proxy. More detailed integration architecture belongs in [Module 4](mod4.md){ data-preview }.
 
 ### Stage 9 — Databases & Advanced Systems
 
@@ -570,7 +570,7 @@ handled safely, and credentials never enter Git history.
 
 !!! danger "Use practice credentials and isolated databases"
         Never connect practice plugins to ERRSA's production databases, live verification systems, payment 
-        workflows, or other real user data. Module 4 covers ERRSA's external tools and services in greater detail.
+        workflows, or other real user data. [Module 4](mod4.md){ data-preview } covers ERRSA's external tools and services in greater detail.
 
 ### Stage 10 — Testing, Security & Release Workflow
 
@@ -602,7 +602,7 @@ and the release process can be followed by another developer.
 
 !!! info "Module 8 covers ERRSA's Git workflow"
         This stage gives you practical experience with branches, pull requests, and releases. 
-        Follow **Module 8 · Documentation & Version Control** for the team's official repository 
+        Follow [**Module 8 · Documentation & Version Control**](mod8.md){ data-preview }for the team's official repository 
         practices, review requirements, versioning, and deployment workflow.
 
 ### Stage 11 — Final ERRSA Plugin Project
