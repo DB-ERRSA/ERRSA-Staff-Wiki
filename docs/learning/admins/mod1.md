@@ -46,22 +46,8 @@ Before deciding on a punishment:
 4. **Follow procedure.** Use [Section 3.2 of Standard Procedures](../../documentation/standard-procedures.md#32-situation-specifics){ data-preview } for the correct action and duration.
 5. **Document the decision.** Include the evidence, reasoning, staff involved, and any remaining work.
 
-In some cases, the first action is simply to stop ongoing harm while an investigation continues. For example, the cheating and theft procedures permit jailing suspects while evidence is reviewed. This is a temporary measure, not a finding of guilt.
-
 !!! warning "Do not punish based on an accusation alone"
     Reports, anticheat alerts, and suspicious inventories can justify an investigation. They do not by themselves establish that a player broke the rules.
-
-### Temporary Investigative Jailing
-
-Admins may jail a player when a specific, credible concern warrants immediate containment while a case is investigated. Use reasonable judgment, explain the reason, and do not treat jail as punishment or proof of a violation.
-
-- Verify what is known: observations, relevant logs, time, location, account, and alternative explanations. A report or single Themis alert alone is not grounds to jail.
-- When evidence is **not yet sufficient**, release the player within **one hour of the first jail**, or sooner once containment is no longer necessary. Re-jailing or switching staff does not restart the clock.
-- If verified evidence establishes the violation, determine whether continued containment is still needed and proceed under [Standard Procedures](../../documentation/standard-procedures.md#32-situation-specifics){ data-preview }. Jail does not replace the disciplinary decision or an appropriate temporary ban.
-- Review Moderator interventions promptly. For alleged cheating/exploits, investigate the alert and context rather than accepting an automated detection as a finding. Involve a Developer or Server Lead for serious technical incidents.
-- Document who authorized and issued the jail, the grounds, evidence, start time, applicable deadline, review outcome, and release. Unjail when no longer needed, including if the player has been banned, and verify release.
-
-When an Admin authorizes someone else to carry out a hold, the Admin remains responsible for explaining its purpose and arranging timely review. See [Moderator Module 1](../moderators/mod1.md#4-jailing){ data-preview } for the narrower Moderator authority.
 
 ---
 
@@ -95,7 +81,7 @@ Other useful tools include `/vanish` for quiet observation and `/tp` for reachin
 
 ### Jailing and Release: Recap
 
-Moderator training covers the basic jail commands in [Module 1](../moderators/mod1.md#4-jailing){ data-preview }. Use the [Temporary Investigative Jailing](#temporary-investigative-jailing){ data-preview } guidance above to determine authority, review, and release.
+Moderator training covers the basic jail commands in [Module 1](../moderators/mod1.md#4-jailing){ data-preview }. 
 
 ??? question "Supervised practice: containment and release"
     With another Admin and a consenting test player, practice recording a mock jail decision, jailing, releasing, and verifying the final state. Explain which parts of the policy you would check in a real incident.

@@ -173,8 +173,6 @@ Use these procedures to respond consistently to player reports and server incide
 
     - Admin/Dev → Use investigation tools to gather initial evidence (screenshots, videos, plugin alerts, anti-cheat logs, etc.)
 
-    - Admins → Follow [Admin investigative jailing guidance](../learning/admins/mod1.md#temporary-investigative-jailing){ data-preview } for evidence, review, and release requirements.
-
     - Continue the investigation, speak with involved players directly for their side of the story, and put evidence together to determine the full picture.
 
     - Issue a temporary ban to any players found guilty and send formal communications following [Section 4.3](logging-documentation.md#43-send-a-disciplinary-action-notice){ data-preview }.

@@ -38,9 +38,6 @@ When a serious incident is discovered, focus on these steps:
 5. **Coordinate the response.** Clarify who is investigating, communicating with players, and performing technical work.
 6. **Track the outcome.** Maintain an incident record until recovery and follow-up are complete.
 
-!!! important "Containment is not the same as punishment"
-    Temporary containment must follow the [Admin jailing guidance](mod1.md#temporary-investigative-jailing){ data-preview }. Evidence and release requirements depend on the circumstances; containment does not establish guilt.
-
 ---
 
 ## Major Exploits & Economy Abuse
