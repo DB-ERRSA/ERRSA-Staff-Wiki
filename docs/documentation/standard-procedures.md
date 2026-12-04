@@ -79,34 +79,45 @@ Use these procedures to respond consistently to player reports and server incide
 
     - In most cases, the auto filter plugin should censor inappropriate language, though some leniency is allowed.
 
-    - If player's attempt to bypass the filter becomes excessive, send a formal warning to the player following [Section 4.2](logging-documentation.md#42-send-a-written-warning){ data-preview }.
+    - If a player's use of inappropriate language or attempts to bypass the filter become excessive, send a formal warning to the player following [Section 4.2](logging-documentation.md#42-send-a-written-warning){ data-preview }.
 
-    - If offense is through signs, books, etc. remove the offensive materials.
+    - If the offense occurs through signs, books, or other in-game materials, collect evidence and remove the offensive materials.
 
-    - If the behvaior continues, issue a temporary mute to the player and send formal communication following [Section 4.3](logging-documentation.md#43-send-a-disciplinary-action-notice){ data-preview }.
+    - If the behvaior continues, issue the respective mute and send formal communication following [Section 4.3](logging-documentation.md#43-send-a-disciplinary-action-notice){ data-preview }.
 
-        - First offense, 24 hour
+        - First offense, 24 hour mute
 
-        - Second offense, 1 week
+        - Second offense, 1 week mute
 
-        - Third offense, permanent
+        - Third offense, permanent mute
 
     !!! warning "Repeated Offenses"
-        Only prior mutes or bans under this category advance the listed durations; warnings do not. **Example:** A prior griefing ban does not increase the first language mute. See [Repeated Offenses](#repeated-offenses){ data-preview }.
+        Only prior mutes or bans under this category advance the listed disciplinary actions; warnings do not. Text and voice chat violations fall under the same offense category.
+        **Example:** A prior griefing ban does not increase the first inappropriate language mute. See [Repeated Offenses](#repeated-offenses){ data-preview }.
 
     - **Severe cases (hate speech, slurs, etc.)**
 
-        - For text chat, issue a permanent mute and escalate the situation to the Server Lead.
+        - For text-based violations, issue a permanent mute and escalate the situation to the Server Lead. Remove any offensive in-game materials where applicable.
 
         - Server Lead → Follow [Section 4.5](logging-documentation.md#45-student-conduct-escalation){ data-preview } for reference on student conduct escalation.
 
     - If the offense occurs through **proximity voice chat**:
 
-        - Follow the same warning procedures as text chat. For minor language violations, issue at least one formal warning before considering a ban.
+        - If the language violation is minor, send a formal warning to the player following [Section 4.2](logging-documentation.md#42-send-a-written-warning){ data-preview }.
 
-        - Standard mutes do not restrict proximity voice chat. If the behavior continues after a warning, a temporary ban may be necessary. Keep the duration proportionate to the behavior and prior offenses of the same type; **do not automatically substitute the text-chat mute duration as a ban duration**.
+        - Standard mutes do not restrict proximity voice chat. If the behavior continues after a warning, issue the respective disciplinary action and send formal communication following [Section 4.3](logging-documentation.md#43-send-a-disciplinary-action-notice){ data-preview }.
 
-        - In severe cases (hate speech, slurs, etc.), staff do not need to issue a warning before stopping the behavior. Since standard mutes do not affect voice chat, staff with appropriate permissions may issue a short temporary ban when necessary to stop an ongoing violation. Notify the Server Lead immediately for review and further action. Do **not** automatically convert a permanent text-chat mute into a permanent ban.
+            - First offense, kick player
+
+            - Second offense, 1 hour temp ban
+
+            - Third offense, 24 hour temp ban
+
+            - Additional offenses, at the discretion of the Server Lead
+
+        - In severe cases (hate speech, slurs, etc.), staff do not need to issue a warning before stopping the behavior. Since standard mutes do not affect voice chat, staff with appropriate permissions may issue a short temporary ban when necessary to stop an ongoing violation. 
+            
+            - Notify the Server Lead immediately for review and further action.
 
     - Document the incident thoroughly following [Section 4.4](logging-documentation.md#44-incident-records){ data-preview }.
 
@@ -276,6 +287,51 @@ Use these procedures to respond consistently to player reports and server incide
         - Server Lead → Determine appropriate course of action for finding a resolution.
 
     - If staff were involved or helped mediate in any situation, document the incident thoroughly following [Section 4.4](logging-documentation.md#44-incident-records){ data-preview }.
+
+### 3.2.11 Registration Abuse & Eligibility Circumvention { .situation-heading }
+??? info "3.2.11 Registration Abuse & Eligibility Circumvention"
+
+    Registration abuse occurs when an individual intentionally bypasses the server's registration or eligibility requirements. Examples include:
+
+    - Using another Embry-Riddle affiliate's email address to register an alternate account.
+    - Registering an account on behalf of someone who is not affiliated with Embry-Riddle.
+    - Knowingly allowing another individual to use one's university email address to bypass registration requirements.
+
+    **Investigation**
+
+    - Mods → Collect available evidence, document the incident, and escalate to an Admin.
+
+    - Admins → Investigate the circumstances, review relevant player history, and escalate to a Developer or Server Lead if registration records are required.
+
+    - Devs/Lead → Review relevant registration records, UUIDs, verification history, and other available evidence as necessary.
+
+    - If necessary, contact the registered email owner through an approved official communication to clarify the circumstances.
+
+    - Do not assume registration abuse based solely on shared IP addresses, similar usernames, player associations, or unverified reports.
+
+    - Do not jail or ban a player solely on suspicion of registration abuse.
+
+    **Resolution**
+
+    - Server Lead → Review the findings and determine whether registration abuse has occurred.
+
+    - If confirmed, permanently remove access for any unauthorized accounts involved.
+
+    - Any eligible player who knowingly facilitated registration abuse may be subject to disciplinary action at the discretion of the Server Lead.
+
+    - Devs/Lead → Make any necessary corrections to registration records and permissions to prevent continued unauthorized access while preserving relevant incident history.
+
+    - If the investigation is inconclusive, do not take disciplinary action solely on suspicion. Document the findings and revisit the case if additional evidence becomes available.
+
+    **Documentation**
+
+    - Send any necessary formal communications following [Section 4.3](logging-documentation.md#43-send-a-disciplinary-action-notice){ data-preview } or [Section 4.7](logging-documentation.md#47-sending-custom-communications){ data-preview }.
+
+    - Verify the intended recipient before sending communications, as the registered email address may not belong to the individual operating the Minecraft account.
+
+    - Document the investigation and resolution following [Section 4.4](logging-documentation.md#44-incident-records){ data-preview }.
+
+    - Keep registration information and student email addresses restricted to authorized staff.
 
 ---
 

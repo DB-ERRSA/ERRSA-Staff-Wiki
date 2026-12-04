@@ -33,6 +33,7 @@ Use this section if buttons are unavailable, JavaScript is disabled, or you want
 | Verification is rejected or stuck | Ask for the exact on-screen error; confirm they are following official ERAU verification instructions | Escalate; do not bypass verification |
 | Player says verification succeeded, but still has restricted access | Ask them to reconnect once, then note their current location and exact access error | Escalate for initialization/status review; do not grant permissions manually |
 | Account changed, duplicate account, or Java/Bedrock switch | Stop before changing records; collect both usernames privately as appropriate | Ask a Server Lead to review the account-transfer policy |
+| Suspected registration abuse or unauthorized alternate account | Collect available evidence without requesting private registration information | Follow the [Registration Abuse & Eligibility Circumvention procedure](../documentation/standard-procedures.md#3211-registration-abuse-eligibility-circumvention) |
 
 ## When to escalate
 

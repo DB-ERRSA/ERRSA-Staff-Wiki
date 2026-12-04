@@ -230,15 +230,18 @@ An `INVALID` status is returned when the submitted email address cannot be assoc
 
 The plugin prompts the player to enter a different email address. This catches situations where players submit personal email addresses or mistype their actual university email.
 
-### Registration abuse
+### Registration Abuse
 
-One potential exploit that cannot be reliably prevented through code alone: a player could obtain permission from another Embry-Riddle student to use their email address for registration.
+One potential exploit that cannot be reliably prevented through code alone is the use of another Embry-Riddle affiliate's email address to complete registration.
 
-This could allow someone to register a second alternate account or provide access to a friend who is not affiliated with Embry-Riddle.
+This could allow a player to register an unauthorized alternate account or provide access to someone who is not affiliated with Embry-Riddle.
 
-Because there is no reliable way for the registration system to verify that a Minecraft account genuinely belongs to the student associated with the submitted email address, this cannot be fully prevented automatically.
+The registration system verifies that an email address belongs to a valid university account and that the email owner 
+approves the registration request. However, it cannot independently verify that the individual operating the Minecraft account is the person associated with that email address.
 
-If there is evidence that a player has used someone else's email to bypass the server's eligibility requirements, the situation should be investigated. If confirmed, the unauthorized account should be removed from the server.
+Suspected registration abuse must be handled in accordance with [Section 3.2.11 – Registration Abuse & Eligibility Circumvention](../../documentation/standard-procedures.md#3211-registration-abuse-eligibility-circumvention){ data-preview }.
+
+Developers are responsible for assisting with technical investigations and implementing any necessary registration or permission changes following a decision by the Server Lead.
 
 ---
 
