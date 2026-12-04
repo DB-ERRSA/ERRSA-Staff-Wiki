@@ -29,8 +29,9 @@ A useful timeline separates three types of information:
 
 Work from the smallest relevant time window and location. Widen the search only when the evidence indicates that you should.
 
-!!! tip "Record times clearly"
-    Console events, plugin logs, and Discord reports may use different timestamps or time zones. Record the time zone when it matters so later staff members do not accidentally compare unrelated events.
+!!! tip "Recording Player Activity"
+    [ReplayMod](intro.md#recommended-client-side-mods){ data-preview } can be particularly useful when observing suspected misconduct. Consider enabling automatic recording so that unexpected incidents can be reviewed afterward.
+    Recordings are limited to information received by your client and should be considered alongside other available evidence.
 
 ---
 

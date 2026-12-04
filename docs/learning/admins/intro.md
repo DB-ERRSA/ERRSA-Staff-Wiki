@@ -50,6 +50,18 @@ You will learn the relevant commands in the modules where they are actually used
 !!! danger "Access is not authorization"
     Just because you have access to a command does not mean you can use it without a legitimate reason. A working command is not automatically an approved action. Creating items, moving players with `/sudo`, editing inventories, changing server state, or bypassing protection must have a legitimate staff purpose. Some available commands can cause serious damage when used outside the correct procedure.
 
+### Recommended Client-Side Mods
+
+Although not required, the following client-side mods can make investigations, evidence collection, and item inspections easier for Admins using Minecraft Java Edition.
+
+| Mod | Administrative Benefit |
+| --- | --- |
+| [ReplayMod](https://modrinth.com/mod/replaymod) | Records gameplay for later review, allowing staff to revisit incidents and collect evidence from different perspectives. |
+| [NBT Tooltip](https://modrinth.com/mod/nbttooltip) | Displays additional item data when advanced tooltips (`F3 + H`) are enabled, useful for investigating custom or suspicious items. |
+| [ShulkerBoxTooltip](https://modrinth.com/mod/shulkerboxtooltip) | Allows staff to preview the contents of shulker boxes without placing or opening them. |
+
+These mods supplement existing administrative tools but do not replace server-side records or established investigation procedures. Ensure that installed mods are compatible with your Minecraft version and comply with server rules.
+
 ---
 
 ## Escalating to the Right Role

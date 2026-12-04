@@ -51,8 +51,10 @@ A player says a shulker containing enchanted tools disappeared. Before making a 
 4. Escalate **offline inventory editing, unclear world inventories, and custom-item reconstruction** to the Developer or Server Lead. Do not improvise commands that could replace or duplicate player property.
 5. Record whether the original items were located, what can be verified, who approved the final correction, and how the player received it.
 
-!!! warning "Complex item recovery requires authorization"
-    Custom shulkers, offline inventories, and items with unusual data need careful verification. Preserve the evidence and have a Developer or Server Lead approve any reconstruction rather than guessing at item-giving or NBT commands.
+!!! warning "Complex Item Recovery Requires Authorization"
+    Custom shulkers, offline inventories, and items with unusual data require careful verification. Client-side mods such as [NBT Tooltip and ShulkerBoxTooltip](intro.md#recommended-client-side-mods){ data-preview } can assist with inspecting item properties and container contents without unnecessarily modifying a player's inventory or the world.
+    Preserve the evidence and obtain approval from a Developer or Server Lead before reconstructing complex items rather than guessing at item-giving or NBT commands.
+
 
 ---
 
