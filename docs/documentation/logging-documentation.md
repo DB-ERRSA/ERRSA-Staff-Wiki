@@ -46,7 +46,7 @@ For step-by-step bot instructions, form fields, examples, and record management,
     - **Plugin:** Bugs, configuration issues, updates, investigations, and fixes.
     - **General:** Outages, cross-system incidents, server-wide changes, and other operational matters.
     - **Communication:** Official player messages, kept separate from internal discussions.
-- **Avoid duplicates:** Maintain one primary record per issue; reference related records where needed. Manual case references do not automatically link records.
+- **Avoid duplicates:** Maintain one primary record per issue; reference related records where needed. Use `/staff case` to associate related logs and communications when work spans multiple records, players, staff members or systems. Preserve the original record IDs.
 - **Protect evidence:** Keep screenshots, exports, logs, and sensitive details in approved staff-restricted storage. Record a brief summary and retrievable reference instead of uploading private material to public channels or general notes.
 - **Keep records current:** Add significant findings, decisions, and handoffs. Resolve records when work is complete; reopen them when necessary.
 - **Use saved records:** Ordinary Discord conversations do **not** replace an official staff record. Never include passwords or unnecessary personal information.

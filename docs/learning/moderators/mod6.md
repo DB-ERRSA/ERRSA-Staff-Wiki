@@ -11,7 +11,9 @@ tags:
 This module teaches you **how to use the ERRSA MC Discord bot** to investigate an issue, review history, send an approved notice, create or update a staff record, and hand off unresolved work. The governing rules remain in [Documentation → Section 4: Staff Actions & Records](../../documentation/logging-documentation.md){ data-preview }; this page is the practical walkthrough.
 
 !!! tip "Start here"
-    In Discord, open **MC Staff Action Center**. The three entry points are `/staff search` (find history and existing cases), `/staff log` (create or maintain internal records), and `/staff email` (send approved official notices). Check the actual bot prompts before submitting, since options can vary by workflow.
+    In Discord, open **MC Staff Action Center**. The four entry points are `/staff search` (find history), `/staff log` 
+    (create internal records), `/staff email` (send approved official notices), and `/staff case` 
+    (organize related records and investigations). Check the actual bot prompts before submitting, since options can vary by workflow.
 
 ## The Staff Action Process
 
@@ -99,6 +101,7 @@ Open Discord's **MC Staff Action Center** and run:
 | **General** | Outages, cross-plugin issues, staff and server-wide operations | `Survival — unexpected restart — 10 Oct` |
 
 An internal log is **not emailed to the player**. Newly created records begin **Unresolved**.
+If all work is already complete, toggle the status to **Resolved** before submitting.
 
 ### Create a record
 
@@ -106,7 +109,7 @@ An internal log is **not emailed to the player**. Newly created records begin **
 2. Run `/staff log` and select **Player**, **Plugin**, or **General**.
 3. Choose the username or plugin if prompted; enter a short, searchable **Title** and clear **Details**.
 4. Include the factual timeline, server/world, evidence references, what was verified, what was done, and next steps. Identify the staff member responsible for follow-up when possible.
-5. Submit, confirm creation, and retain the record ID if the bot shows it (otherwise use the exact title).
+5. Review the preview and status, then submit. Retain the displayed record ID. Use **Open Record** to open the full details or **Link to Case** to associate it with an existing case. If the bot cannot confirm the requested resolution, open the existing record rather than creating another.
 6. Return to the existing record for updates, resolution, or reopening instead of creating a fresh log for every note.
 
 !!! example "A useful staff note"
@@ -152,17 +155,19 @@ The bot shows the fields appropriate to the selected action; **not all fields ap
 
 When one incident involves multiple logs, choose **one primary record** and only add other types when they capture distinct work. Search existing records before assigning a shared case reference.
 
-1. If a stable bot record ID is shown, you may use `CASE-<record ID>` as the shared label. Otherwise coordinate a unique temporary label such as `CASE-20261010-001` after checking for duplicates.
-2. Put the shared label in the **Title**, **Details**, or **Note**, and note related log IDs or exact titles.
-3. After sending an email, add its date, type, and communication ID (if available) to the Player log.
-4. Resolve each related record individually when its work is finished.
+1. Run `/staff case` → **View** → **Search Cases** to find a case by title, player username, status, priority, owner ID or case ID. Use **Enter Case ID** when you already know the reference.
+2. If no suitable case exists, choose **Create**, enter the title and description through **Edit Details**, select priority and choose an eligible staff owner if appropriate, and submit. Keep the permanent case ID.
+3. Open the case and use **Link** to associate existing logs or communications. Alternatively, use **Link to Case** on a saved record or create a new log/email from within the case. Confirm each record and link result separately. The case ID is prefilled when known; entering another case ID adds an association without removing an existing one.
+4. Use **Linked Records** to inspect related documents, **Open Full Record** for log actions, and **Activity** to review historical case changes. Add a **Note** for a handoff, update the owner or status as appropriate, and record a resolution when closing a case.
+5. If an association is incorrect, open the linked record and use **Unlink** after confirming. This removes the association, not the original record. Reopen a closed case before making further changes.
 
-!!! warning "Manual references, not automatic linking"
-    The current bot does **not** automatically assign linked case IDs or search related records as a unified case. Shared labels are entered and maintained by staff. Email forms do not currently have a dedicated case-reference field.
 
 ### Search, update, resolve, or reopen
 
-Use `/staff search`, select **Player**, **Plugin**, **General**, or **All Unresolved**, and open the relevant record. Add a **Note** for new findings, decisions, or handoffs. Choose **Resolve** and explain the outcome when all relevant work is complete. Use **Reopen** if investigation or remediation resumes. A general log can be reassigned to a Player or Plugin if the subject becomes clear.
+Use `/staff search`, select **Player**, **Plugin**, **General**, or **All Unresolved**, and open the relevant record. 
+Add a **Note** for new findings, decisions, or handoffs. Use **Activity** to browse the full available log history. 
+Choose **Resolve** and explain the outcome when all relevant work is complete. Use **Reopen** if investigation or 
+remediation resumes. A general log can be reassigned to a Player or Plugin if the subject becomes clear.
 
 For privacy, documentation quality, and record retention expectations, refer to [Section 4.4](../../documentation/logging-documentation.md#44-incident-records){ data-preview }.
 

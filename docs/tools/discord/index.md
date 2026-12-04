@@ -74,6 +74,18 @@ ERRSA Discord channels are organized around staff needs, but not every function 
 
 ---
 
+## Staff Action Center
+
+| Command | Purpose |
+| --- | --- |
+| `/staff search` | Review player, plugin and general history. |
+| `/staff log` | Create an internal staff record. |
+| `/staff email` | Send an authorized official player notice or check a submission. |
+| `/staff case` | Organize linked records, ownership, status and activity. |
+
+See [Moderator Module 6](../../learning/moderators/mod6.md){ data-preview } for the practical walkthrough 
+and [Staff Actions & Records](../../documentation/logging-documentation.md){ data-preview } for policy.
+
 ## Staff Notes
 
 - Keep internal staff information within authorized staff channels.

@@ -69,6 +69,13 @@ When an Admin authorizes someone else to carry out a hold, the Admin remains res
 
 Moderator training already explains ordinary warnings, temporary punishments, and standard jail/release commands. Admins also have tools for authorized investigations and interventions; **having a command does not give permission to use it for an unrelated purpose**.
 
+## Organizing Escalated Cases
+
+When an investigation spans several players or staff members, use `/staff case` to find or create the shared case. 
+Link separate Player logs and approved communications, assign ownership, and use case notes for handoffs. Preserve each
+original record and use the case overview to coordinate outstanding work. 
+See [Moderator Module 6](../moderators/mod6.md#case-management-and-related-records){ data-preview } for the workflow.
+
 ### EssentialsX: Main Admin Commands
 
 | Command | When it is appropriate |

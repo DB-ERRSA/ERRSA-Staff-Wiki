@@ -123,6 +123,10 @@ For the internal record, keep a timeline that includes:
 
 Use `/staff log` and `/staff search` in Discord to maintain the relevant **Player**, **Plugin**, or **General** records. Avoid duplicate records for the same issue; reference related records when different workstreams are necessary. See [Staff Actions & Records](../../documentation/logging-documentation.md#44-incident-records){ data-preview } for the authoritative process.
 
+For major incidents involving multiple records, use `/staff case` to coordinate ownership, related logs and handoffs.
+Review the case Activity and Linked Records before closing, and document the resolution. 
+See [Moderator Module 6](../moderators/mod6.md#case-management-and-related-records){ data-preview }.
+
 !!! example "A network-wide problem"
     Players report that they cannot join the network, but there is no evidence yet of a player-caused incident. First establish which servers are unreachable and notify a Developer. Record the symptoms and help with approved communications. Do not accuse players, issue bans, or reset anything without evidence connecting it to the outage.
 

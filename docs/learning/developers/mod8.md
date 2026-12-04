@@ -236,6 +236,10 @@ for information on maintaining these records.
 
 A conversation in a Discord channel is not a substitute for proper documentation or a saved staff record.
 
+For cross-system investigations, use `/staff case` to link Plugin, Player and General logs as appropriate. 
+Use case notes for handoffs and the log Activity view to review previous technical findings. 
+See [Moderator Module 6](../moderators/mod6.md#case-management-and-related-records){ data-preview }.
+
 ### External Systems
 
 Custom systems that are not necessarily Minecraft plugins should also have documentation appropriate to their complexity.
