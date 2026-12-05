@@ -122,8 +122,8 @@ temporary status:
 - Creation Flow: `WAITING1`
 - Modification Flow: `WAITING2`
 
-![Creation Flow](../../assets/images/developer-training/Item_creation_flow.png)
-![Modification Flow](../../assets/images/developer-training/Item_modification_flow.png)
+![Creation Flow](../../assets/images/developer-training/Item_creation_flow.png){ width="450" }
+![Modification Flow](../../assets/images/developer-training/Item_modification_flow.png){ width="464" }
 
 After a short delay, each flow reads the registration entry again. If the status matches the `WAITING` status assigned 
 by that flow, it continues with the verification process. Otherwise, the flow is terminated.
@@ -134,7 +134,7 @@ This system is designed to prevent both flows from processing the same registrat
 
 Once the competing flows have been resolved, the remainder of the verification process is identical for both flows.
 
-![General Flow](../../assets/images/developer-training/PlayerInitialization_General_Flow.png)
+![General Flow](../../assets/images/developer-training/PlayerInitialization_General_Flow.png){ width="900" }
 
 Power Automate first uses the `Get user profile` action to retrieve the Microsoft account associated with the submitted
 email address. While the plugin has already validated the email domain, this step checks whether the submitted address 
@@ -230,18 +230,25 @@ An `INVALID` status is returned when the submitted email address cannot be assoc
 
 The plugin prompts the player to enter a different email address. This catches situations where players submit personal email addresses or mistype their actual university email.
 
-### Registration Abuse
+### WAITING
 
-One potential exploit that cannot be reliably prevented through code alone is the use of another Embry-Riddle affiliate's email address to complete registration.
+A `WAITING1` or `WAITING2` status is set when Power Automate detects a new or updated entry in the SQL database, and the first set of flows is ran.
 
-This could allow a player to register an unauthorized alternate account or provide access to someone who is not affiliated with Embry-Riddle.
+These separate statuses, as mentioned before, are for whether the flow originated from a new entry (`WAITING1`), or an updated existing entry (`WAITING2`).
 
-The registration system verifies that an email address belongs to a valid university account and that the email owner 
-approves the registration request. However, it cannot independently verify that the individual operating the Minecraft account is the person associated with that email address.
+The plugin side does not respond to either of these statuses, and continues to poll as normal. Once a player clicks approve, deny, or times-out in response to the registration email, their status will be set to `APPROVED`, `DENIED`, or `TIMEOUT`, respectivly.
 
-Suspected registration abuse must be handled in accordance with [Section 3.2.11 – Registration Abuse & Eligibility Circumvention](../../documentation/standard-procedures.md#3211-registration-abuse-eligibility-circumvention){ data-preview }.
+The plugin will then respond and handle those status as described previously.
 
-Developers are responsible for assisting with technical investigations and implementing any necessary registration or permission changes following a decision by the Server Lead.
+### Registration abuse
+
+One potential exploit that cannot be reliably prevented through code alone: a player could obtain permission from another Embry-Riddle student to use their email address for registration.
+
+This could allow someone to register a second alternate account or provide access to a friend who is not affiliated with Embry-Riddle.
+
+Because there is no reliable way for the registration system to verify that a Minecraft account genuinely belongs to the student associated with the submitted email address, this cannot be fully prevented automatically.
+
+If there is evidence that a player has used someone else's email to bypass the server's eligibility requirements, the situation should be investigated. If confirmed, the unauthorized account should be removed from the server.
 
 ---
 

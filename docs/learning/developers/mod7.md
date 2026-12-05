@@ -72,7 +72,7 @@ For example, our custom [Guilds plugin](../../plugins/gameplay-and-progression/g
 For a reference on the roles and tracks currently used on ERRSA MC, see [Server Fundamentals · Module 1](../fundamentals/mod1.md#luckperms-tracks-roles){ data-preview }. This section explains the purpose of each group rather than listing every individual permission.
 
 !!! info "Viewing role permissions"
-    The Staff Wiki includes permission references on the [Staff Permissions page](../../plugins/staff-permissions.md){ data-preview } and individual [plugin documentation pages](../../plugins/index.md){ data-preview }. However, these lists must be updated manually and may not always reflect the live server configuration.
+    The Staff Wiki includes permission references on the [Staff Permissions page](../../plugins/staff-permissions.md){ data-preview } and individual [plugin documentation pages](../../plugins/index.md){ data-preview }. While these pages are updated automatically by the [Wiki-Sync Feature (part of ERRSA-MC-Core)](../../plugins/server-and-infrastructure/errsa-mc-core.md#what-is-errsa-mc-core){ data-preview }, they may not always reflect the live server configuration.
 
     For the most accurate information, use the LuckPerms editor once you have access. It displays the live permission data for all groups, including non-staff roles. It can accessed in-game using `/lp editor`.
 
@@ -98,7 +98,7 @@ This keeps the permission structure organized and makes it much easier to mainta
 
 On ERRSA MC, the inheritance tree looks like this:
 
-**(Insert diagram of inheritance)**
+![errsa-luckperms-inheritance.png](../../assets/images/developer-training/errsa-luckperms-inheritance.png){ width="900" }
 
 The inheritance structure is organized around the central `user` group, which acts as the foundation for most player roles.
 
@@ -128,7 +128,7 @@ Contexts allow permissions to be restricted to specific environments, such as a 
 
 For example, the User group inherits:
 
-- The Events group within the `events` world.
+- The Events group within the `events` server.
 - The Survival group within the main survival world, `world`, as well as `world_nether` and `world_the_end`.
 - The Creative group within `plotworld`.
 
