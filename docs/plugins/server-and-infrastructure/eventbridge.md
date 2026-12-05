@@ -6,11 +6,17 @@
 
 ## What Is EventBridge?
 
-EventBridge is a custom ERRSA plugin used to pass server event information into supporting ERRSA systems.
+EventBridge manages cross-server events, scheduling, player registration,
+and game integrations across the ERRSA network. Its public API allows
+developers to create independent game add-ons without modifying the
+core plugin.
 
 ## ERRSA's Use
 
-ERRSA uses it for server-side event integration. Staff access and available commands are shown from the live permission snapshot when the plugin exposes them.
+ERRSA uses EventBridge to manage server navigation, event creation, scheduling, player signups, destination access, and automated game operations across the network.
+
+EventBridge also supports independently developed game add-ons, allowing ERRSA to expand its event offerings without modifying the core infrastructure.
+
 
 ---
 
@@ -48,7 +54,9 @@ ERRSA uses it for server-side event integration. Staff access and available comm
 
 ## Related Resources
 
+- [Developer SDK & Add-on Documentation](https://github.com/DB-ERRSA/EventBridge-Addons)
+
 ### Official Resources
 
-- [Plugin Download ↗](https://github.com/DB-ERRSA/EventBridge/releases/tag/v0.2.0-rc.1){ .md-button .md-button--primary }
+- [Plugin Download ↗](https://github.com/DB-ERRSA/EventBridge/releases/latest){ .md-button .md-button--primary }
 - [Plugin Documentation ↗](https://github.com/DB-ERRSA/EventBridge){ .md-button .md-button--primary }
