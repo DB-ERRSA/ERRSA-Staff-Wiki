@@ -48,9 +48,9 @@ applications, or Discord features. A single exposed credential could give an una
 than one system.
 
 !!! danger "Tokens, passwords, and private information"
-                **Never commit, paste, screenshot, or share real passwords, API keys, Discord bot tokens, database credentials, 
-                session cookies, connection strings, webhook secrets, or other sensitive values** in GitHub repositories, wiki 
-                pages, Discord channels, public issue trackers, or support requests.
+    **Never commit, paste, screenshot, or share real passwords, API keys, Discord bot tokens, database credentials, 
+    session cookies, connection strings, webhook secrets, or other sensitive values** in GitHub repositories, wiki 
+    pages, Discord channels, public issue trackers, or support requests.
 
     This applies even to **private repositories and staff-only channels**. Use an approved secret-management method 
     and give access only to people who need it for an authorized task.
@@ -101,8 +101,8 @@ Developers should have only the access needed for their assigned work.
 - Revoke access when it is no longer required.
 
 !!! tip "Safe documentation examples"
-                Use **fictional usernames, IDs, email addresses, tokens, and database records** in training materials. 
-                If a real screenshot is necessary, redact sensitive values before publishing it.
+    Use **fictional usernames, IDs, email addresses, tokens, and database records** in training materials.
+    If a real screenshot is necessary, redact sensitive values before publishing it.
 
 ### What To Do After a Possible Exposure
 
@@ -133,8 +133,7 @@ It connects player-facing information with Minecraft operations and staff workfl
 | Operational alerts | Staff action logs, plugin notifications, and important compatibility reports |
 | Connected workflows | Bot interactions with Minecraft, databases, and automation services |
 
-Some submission and staff processes are explained in the [moderation training module 4](../moderators/mod4.md){ data-preview }
-focuses on the **systems that deliver those messages**.
+Some submission and staff processes are explained in the [Moderator Learning Module 4](../moderators/mod4.md){ data-preview } which focuses on the **systems that deliver those messages**.
 
 ### Bots and Integrations
 
@@ -147,8 +146,7 @@ ERRSA uses multiple bots or services with different responsibilities.
 | Fillout integration | Routes submitted forms into staff-facing Discord notifications                               |
 | ERRSA MC Bot | Supports Minecraft staff communications, action logging, and connected operational workflows |
 
-The custom **ERRSA MC Bot** supports [staff command/activity records, staff communications](../moderators/mod6.md){ data-preview },  
-and Minecraft-related alerts. In ERRSA's current architecture, it also interacts with other services such as Render,
+The custom **ERRSA MC Bot** supports [staff command/activity records, staff communications](../moderators/mod6.md){ data-preview }, and Minecraft-related alerts. In ERRSA's current architecture, it also interacts with other services such as Render,
 MySQL, and Power Automate. The precise behavior of an individual command or automation should be checked in its 
 maintained documentation and source. STEPHEN MAKE DOCUMENTATION
 
@@ -177,9 +175,9 @@ requires authorization to view.
 - [GitHub tools documentation](../../tools/github/index.md){ data-preview }
 
 !!! info "Verify the current deployment"
-                Repository organization and hosting arrangements can change. Before modifying a bot, confirm its 
-                current repository, active Render service, deployment configuration, and authorization. Never infer 
-                production deployment details solely from a local checkout.
+    Repository organization and hosting arrangements can change. Before modifying a bot, confirm its 
+    current repository, active Render service, deployment configuration, and authorization. Never infer 
+    production deployment details solely from a local checkout.
 
 ---
 
@@ -227,9 +225,9 @@ This separation is intentional. Developers in training should work within the pe
 assigned to them rather than receiving broad production access by default.
 
 !!! danger "Testing isolation"
-                Before starting a copied or mirrored plugin on the Testing server, **verify its database host, 
-                database name, credentials, and any connected external services**. Copying a production configuration 
-                can accidentally reconnect a test instance to live data.
+    Before starting a copied or mirrored plugin on the Testing server, **verify its database host, database name,
+    credentials, and any connected external services**. Copying a production configuration can accidentally reconnect a
+    test instance to live data.
 
     The existence of a separate test database does not guarantee that every plugin is using it.
 
@@ -258,10 +256,9 @@ Do not experiment with data-changing commands on production databases. Review th
 make appropriate backups, and understand how connected applications may cache or overwrite the data.
 
 !!! warning "Manual edits to live plugin data"
-                Existing ERRSA phpMyAdmin guidance warns that manual database changes can affect running plugins and 
-                instructs staff to stop the **affected Minecraft server** before editing plugin data. Follow that 
-                operational guidance and coordinate any additional connected services that may continue writing to the 
-                same records.
+    Existing ERRSA phpMyAdmin guidance warns that manual database changes can affect running plugins and instructs staff
+    to stop the **affected Minecraft server** before editing plugin data. Follow that operational guidance and
+    coordinate any additional connected services that may continue writing to the same records.
 
     Not every database investigation requires a shutdown: distinguish read-only inspection from approved manual mutation, 
     and verify the relevant system's requirements.
@@ -343,8 +340,7 @@ Before changing a flow:
 6. Verify that status updates and error handling behave as expected.
 
 !!! warning "Flows may expose sensitive information"
-                Run history, connection settings, payloads, and error messages can contain player information or 
-                authorization details. Share only sanitized diagnostics with authorized staff.
+    Run history, connection settings, payloads, and error messages can contain player information or authorization details. Share only sanitized diagnostics with authorized staff.
 
 **Reference:** [ERRSA Power Automate documentation](../../tools/power-automate/index.md){ data-preview }.
 
@@ -399,12 +395,9 @@ build-pipeline minutes per month.
 delays when the service receives its next request.
 
 !!! warning "Resource Limitations"
-                Developers should regularly review resource usage to ensure services operate within their hosting 
-                plan's limits.
+    Developers should regularly review resource usage to ensure services operate within their hosting plan's limits.
 
-    ERRSA previously hosted Dynmap through Render but discontinued that arrangement after encountering resource 
-    limitations. This demonstrates why developers must consider application workloads, hosting capacity, and 
-    resource consumption when selecting or maintaining external services.
+    ERRSA previously hosted Dynmap through Render but discontinued that arrangement after encountering resource limitations. This demonstrates why developers must consider application workloads, hosting capacity, and resource consumption when selecting or maintaining external services.
 
 For additional information, refer to [Render's official documentation](https://render.com/docs) and 
 [pricing plans](https://render.com/pricing).
@@ -417,9 +410,7 @@ ERRSA uses environment configuration for values required by its hosted services,
 be committed to source code.
 
 !!! danger "Do not expose the Environment panel"
-                Treat Render environment settings as sensitive, even when values appear masked. Avoid including real 
-                values in screenshots or support messages. Never replace secured deployment configuration with secrets 
-                committed to GitHub.
+    Treat Render environment settings as sensitive, even when values appear masked. Avoid including real values in screenshots or support messages. Never replace secured deployment configuration with secrets committed to GitHub.
 
 ### Deployment Workflow
 
@@ -448,7 +439,7 @@ Web APIs commonly use HTTP requests to exchange information or perform authorize
 ERRSA uses integrations to connect Minecraft-related features with web pages, compatibility information, staff tools, 
 and other external applications.
 
-For example, [ERRSA-MC-Core](../../plugins/server-and-infrastructure/errsa-mc-core.md){ data-preview } 
+For example, the plugin [ERRSA-MC-Core](../../plugins/server-and-infrastructure/errsa-mc-core.md#what-is-errsa-mc-core){ data-preview } 
 is involved in integrations with the Staff Wiki, Server Handbook, and Discord compatibility reporting for ViaVersion, Geyser, 
 and Floodgate. 
 
@@ -567,8 +558,7 @@ how it is transmitted, which service processes it, and where the result should a
 on the feature.
 
 !!! tip "Follow the information"
-                When investigating an integration, ask: **Where did the information originate? Which components
-                handled it? Where should it appear?** That reasoning is more useful than checking systems at random.
+    When investigating an integration issue, ask: **Where did the information originate? Which components handled it? Where should it appear?** That reasoning is more useful than checking systems at random.
 
 ---
 
@@ -672,7 +662,7 @@ how to investigate them safely.
 <nav class="handbook-next" aria-label="Continue reading">
   <a href="../mod5/">
     <span class="handbook-next__copy"><small>Next section</small><strong>Module 5 · Troubleshooting</strong>
-<       <span>Learn how to investigate logs, reproduce problems, and test fixes safely.</span></span>
+    <span>Learn how to investigate logs, reproduce problems, and test fixes safely.</span></span>
     <span class="handbook-next__arrow" aria-hidden="true">→</span>
   </a>
 </nav>

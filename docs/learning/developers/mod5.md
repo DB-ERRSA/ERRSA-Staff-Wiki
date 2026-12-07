@@ -1,4 +1,3 @@
-
 ---
 tags:
 - DEV
@@ -14,7 +13,7 @@ This module focuses on the general approach Developers should take when troubles
 specific issues. Always reference the [Troubleshooting Page](../../troubleshooting/index.md){ data-preview }, which is 
 designed to help staff identify and resolve known issues.
 
-!!! note "Do not be afraid to ask other Developers for help"
+!!! tip "Do not be afraid to ask other Developers for help"
     Troubleshooting can be tedious, complicated, and come with risks to the server. Not every Developer will be equally 
     familiar with every system. If another Developer is more familiar with the plugin, tool, or system you are 
     investigating, reach out to them!
@@ -119,7 +118,14 @@ Remember that ERRSA MC is made up of many interconnected systems. A solution tha
 Once a solution has been implemented, verify that the issue has been resolved and monitor for any unintended behavior.
 
 !!!warning "Always keep the Server Leads updated"
-    Being assigned to a troubleshooting task does not give the power to decide if or which solution should be implemented
-    in order to fix the issue. Always keep the Server Leads updated and make changes when given authorization.
+    Being assigned to a troubleshooting task does not give the power to decide if or which solution should be implemented in order to fix the issue. Always keep the Server Leads updated and make changes when given authorization.
 
 ---
+
+<nav class="handbook-next" aria-label="Continue reading">
+  <a href="../mod6/">
+    <span class="handbook-next__copy"><small>Next section</small><strong>Module 6 · Player Initialization</strong>
+    <span>Learn how the player registration and initialization process works on the server.</span></span>
+    <span class="handbook-next__arrow" aria-hidden="true">→</span>
+  </a>
+</nav>

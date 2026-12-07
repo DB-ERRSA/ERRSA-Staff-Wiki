@@ -44,11 +44,8 @@ team is responsible for keeping their **source code, release artifacts, and tech
 up to date in ERRSA's GitHub organization.
 
 !!! tip "Learn their roles before their code"
-        You do not need to memorize every command or understand every class immediately. Start by learning what 
-        each plugin does, which server or service it interacts with, where its source is located, and how it affects other 
-        ERRSA systems.
-
-
+    You do not need to memorize every command or understand every class immediately. Start by learning what each plugin
+    does, which server or service it interacts with, where its source is located, and how it affects other ERRSA systems.
 
 ### Core Systems and Integrations
 
@@ -125,10 +122,10 @@ Java blueprint support without Litematica, ratings, and Guilds integration.
 **References:** [BannerBuilder documentation](https://github.com/DB-ERRSA/BannerBuilder)
 
 !!! note "Keeping the inventory current"
-        This list reflects the eight principal projects in [Module 3](mod3.md){ data-preview }; it is not necessarily a complete 
-        inventory of every custom component installed across ERRSA. Add new owned plugins when approved and document their 
-        purpose, repository, supported platform, dependencies, configuration, and current maintainer. Verify feature descriptions 
-        against the current release before making major changes.
+    This list reflects the eight principal projects in [Module 3](mod3.md){ data-preview }; it is not necessarily a complete 
+    inventory of every custom component installed across ERRSA. Add new owned plugins when approved and document their 
+    purpose, repository, supported platform, dependencies, configuration, and current maintainer. Verify feature descriptions 
+    against the current release before making major changes.
 
 ---
 
@@ -173,7 +170,7 @@ when an approved change introduces or changes player-facing functionality. Keep 
 maintenance instructions in technical documentation rather than requiring players to read source code.
 
 !!! warning "Do not deploy solely because the plugin builds"
-        A successful build proves that a compilation step completed; it does **not** prove the plugin behaves correctly, preserves player data, or is safe on the production network.
+    A successful build proves that a compilation step completed; it does **not** prove the plugin behaves correctly, preserves player data, or is safe on the production network.
 
 ---
 
@@ -211,8 +208,7 @@ configured rather than converting the project unnecessarily. Paper's project set
 7. Make sure Git can track your project and that generated build artifacts and credentials are excluded using `.gitignore`.
 
 !!! info "Choose versions based on the project"
-        Do not assume the most recent Java runtime or Paper API is appropriate for every existing ERRSA plugin. 
-        Check the target server version, project build file, and plugin's documented requirements.
+    Do not assume the most recent Java runtime or Paper API is appropriate for every existing ERRSA plugin. Check the target server version, project build file, and plugin's documented requirements.
 
 ### Reading a Plugin Project
 
@@ -274,8 +270,7 @@ The lessons below are called **Stages 1–11 which are all within [Module 3](mod
 5. **Advance:** Move on after satisfying the completion requirements.
 
 !!! tip "Competency matters more than hours"
-        The times below are planning estimates for beginners, not deadlines. If you already know a subject, 
-        demonstrate the completion requirements rather than repeating introductory exercises unnecessarily.
+    The times below are planning estimates for beginners, not deadlines. If you already know a subject, demonstrate the completion requirements rather than repeating introductory exercises unnecessarily.
 
 ### Curriculum Overview
 
@@ -711,7 +706,7 @@ working JAR once.
 <nav class="handbook-next" aria-label="Continue reading">
   <a href="../mod4/">
     <span class="handbook-next__copy"><small>Next section</small><strong>Module 4 · External Tools</strong>
-<   <span>Learn how ERRSA plugins communicate with databases, Discord, APIs, and other systems.</span></span>
+    <span>Learn how ERRSA plugins communicate with databases, Discord, APIs, and other systems.</span></span>
     <span class="handbook-next__arrow" aria-hidden="true">→</span>
   </a>
 </nav>

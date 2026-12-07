@@ -1,4 +1,3 @@
-
 ---
 tags:
 - DEV
@@ -131,8 +130,7 @@ these tags to provide release notes and downloadable files, such as packaged plu
 
 !!! note "ERRSA MC Server Versions"
     The server itself follows a slightly different versioning convention. 
-    Reference [Section 5 of the Staff Handbook](../../documentation/server-version.md){ data-preview } for server versioning 
-    and release requirements.
+    Reference [Section 5.1 of the Staff Handbook](../../documentation/server-version.md#51-version-numbers){ data-preview } for server versioning and release requirements.
 
 ### Changelogs
 
@@ -238,7 +236,7 @@ A conversation in a Discord channel is not a substitute for proper documentation
 
 For cross-system investigations, use `/staff case` to link Plugin, Player and General logs as appropriate. 
 Use case notes for handoffs and the log Activity view to review previous technical findings. 
-See [Moderator Module 6](../moderators/mod6.md#case-management-and-related-records){ data-preview }.
+See [Moderator Learning Module 6](../moderators/mod6.md#case-references-and-related-records){ data-preview } for more information.
 
 ### External Systems
 
@@ -287,7 +285,6 @@ already maintained elsewhere, provide a reference to it.
 ---
 
 !!! note "Before you finish the Developer Learning Modules"
-Being a Developer is not just about making systems work. It is about making systems that others can understand, 
-maintain, and continue to improve.
+    Being a Developer is not just about making systems work. It is about making systems that others can understand, maintain, and continue to improve.
 
     Always leave a system in a state that you would appreciate inheriting from another Developer.

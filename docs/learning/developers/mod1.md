@@ -20,11 +20,14 @@ are covered in later modules.
     to follow this module.
 
 By the end, you should be able to:
+
 - Identify the proxy and three Paper backends, and explain what each one does.
 - Find the major Apex controls and distinguish the controls that provide information vs those that will make production changes
 - Recognize the difference between a server, a world, a plugin, and a shared service.
 - Explain where Java and Bedrock connections enter the network.
 - Identify which systems a change or failure could affect, and when approval is required.
+
+---
 
 ## The ERRSA MC Network
 
@@ -52,7 +55,7 @@ appropriate Paper server.
 > If the player in Primary moves from Survival world to Creative world Velocity doesn't handle the transfer because the player is staying
 > within the same server.
 
-
+---
 
 ## Apex Hosting
 
@@ -60,8 +63,6 @@ appropriate Paper server.
 panels used for ERRSA's Minecraft servers. Instead of the committee maintaining the physical hardware, Apex
 hosts the instances and provides tools for controlling processes, managing files, observing resource usage, arranging
 backups, and contacting support.
-
-
 
 ### The Network Dashboard
 
@@ -230,6 +231,7 @@ Velocity uses forwarding secrets which is highly sensitive and must not be share
 Paper runs Minecraft gameplay. It loads worlds, processes player actions and entities, and runs the plugins that provide most in-game features. ERRSA uses separate Paper instances for Primary, Events, and Testing.
 
 A backend server is not the same as a world:
+
 - One backend can contain several worlds, such as Survival, Creative, and Legacy Lake are all on Primary.
 - Each backend has its own process, console, startup settings, logs, installed plugin files, and local world files.
 - Separate backend files do not guarantee separate external data. Two instances could still connect to the same database, service, or permission system if configured that way.
@@ -375,10 +377,10 @@ ___
     You should now understand where ERRSA's major systems live, how they connect, and what a Developer can affect through 
     Apex. The next module covers plugins in more detail, including compatibility, dependencies, configuration, 
     file transfers, and safe updates.
+
 <nav class="handbook-next" aria-label="Continue reading">
   <a href="../mod2.md">
-    <span class="handbook-next__copy"><small>Next section</small><strong>Module 2 · Plugins</strong><span>Learn how 
-plugins fit together and how to manage them safely.</span></span>
+    <span class="handbook-next__copy"><small>Next section</small><strong>Module 2 · Plugins</strong><span>Learn how plugins fit together and how to manage them safely.</span></span>
     <span class="handbook-next__arrow" aria-hidden="true">→</span>
   </a>
 </nav>

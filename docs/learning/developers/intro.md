@@ -26,7 +26,7 @@ Typical responsibilities include:
 - Identifying and resolving technical issues, exploits, bugs, and unintended behaviors.
 - Installing, updating, configuring, and maintaining server plugins.
 - Maintaining and developing external systems such as the player website and Discord integrations.
-- Developing new server features, such as custom plugins, gamemodes, and cosmetics.
+- Developing new server features, such as custom plugins, gamemodes, and cosmetics under the direction of the Server Lead.
 
 ---
 
@@ -63,6 +63,8 @@ The use of AI is permitted for coding, visual design, writing, and other develop
 - **Writing:** AI-generated text can sound robotic, vague, or disconnected from its intended audience. Always review and edit generated content to ensure it is accurate, clear, and natural.
 
 Ultimately, developers are responsible for the quality and reliability of anything they create, regardless of what tools were used to produce it.
+
+All work is to be reviewed by the Server Lead prior to release, and they have full discretion to request something be changed or reworked if it does not align with the principles or quality expectations of the organization.
 
 ### Code quality and collaboration
 

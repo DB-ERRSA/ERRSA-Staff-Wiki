@@ -1,12 +1,5 @@
 ---
 tags:
-  - DEV
-  - SERVER LEAD
----
-
-
----
-tags:
 - DEV
 - SERVER LEAD
 ---
@@ -100,8 +93,8 @@ plugins/
 This is an illustrative structure. Actual folder names and contents vary between plugins.
 
 !!! warning "Plugin data is not always stored locally"
-        Some ERRSA plugins communicate with external databases or services. Removing a plugin's `.jar` does not
-        necessarily remove its stored information.
+    Some ERRSA plugins communicate with external databases or services. Removing a plugin's `.jar` does not necessarily
+    remove its stored information.
 
     Likewise, deleting a plugin's data folder may permanently remove information that cannot be easily recreated.
 
@@ -154,8 +147,8 @@ Common options include:
 7. Making no change if the benefits do not justify the risks.
 
 !!! tip "Start with the existing system"
-        Before installing or developing another plugin, determine whether the desired functionality can already be 
-        achieved through something installed on ERRSA.
+    Before installing or developing another plugin, determine whether the desired functionality can already be achieved
+    through something installed on ERRSA.
 
     The simplest reliable solution is generally preferable to introducing additional software.
 
@@ -215,7 +208,7 @@ Common sources for plugin information include:
 - Official plugin documentation and source repositories.
 
 !!! warning "Third-party software"
-        Plugin `.jar` files contain executable code.
+    Plugin `.jar` files contain executable code.
 
     Do not download plugins from random file-sharing websites or unverified sources. A malicious or compromised plugin 
     may affect the entire server, including its files and connected services.
@@ -238,11 +231,11 @@ Before implementing a proposed change, communicate:
 
 Approval should be obtained before making changes that require authorization.
 
-Routine investigations and other actions within a Developer's assigned permissions may not require separate approval 
+Routine investigations, bug & exploit fixes, and other actions that are within a Developer's assigned permissions may not require separate approval 
 each time. However, developers should never assume that access to a system automatically grants permission to modify it.
 
 !!! danger "Production changes"
-        Do not add, remove, replace, or substantially modify plugins on production servers without the appropriate authorization.
+    Do not add, remove, replace, or substantially modify plugins on production servers without the appropriate authorization.
 
     When uncertain about whether a change requires approval, communicate with the Server Leads before proceeding.
 
@@ -288,7 +281,7 @@ Velocity requires plugins specifically developed to operate with its proxy API.
 | Fabric / Forge / NeoForge / Quilt | Not standard Velocity plugins |
 
 !!! warning "Know where a plugin belongs"
-        A plugin designed to manage player connections at the proxy cannot necessarily be installed on a Paper backend.
+    A plugin designed to manage player connections at the proxy cannot necessarily be installed on a Paper backend.
 
     Similarly, a plugin that modifies world blocks or inventories will normally need to operate on the relevant backend rather than the proxy.
 
@@ -339,7 +332,7 @@ For instance:
 Meeting the Java requirement does not guarantee that the plugin is compatible with the Minecraft version or server platform.
 
 !!! info "Minecraft and Java versions are separate"
-        Updating Minecraft does not automatically mean the Java programming language has changed.
+    Updating Minecraft does not automatically mean the Java programming language has changed.
 
     Always verify the Java runtime requirements of the server software and plugin independently.
 
@@ -411,7 +404,7 @@ A basic investigation may involve:
 7. Recording the results.
 
 !!! tip "Do not assume the most recent plugin is responsible"
-        An issue appearing after an update may involve multiple plugins, configuration changes, or previously unnoticed behavior.
+    An issue appearing after an update may involve multiple plugins, configuration changes, or previously unnoticed behavior.
 
     Investigate the evidence before assigning a cause.
 
@@ -502,7 +495,7 @@ A plugin may appear to load successfully while its connection to another compone
 This means a plugin's dependency requirements may extend beyond other `.jar` files.
 
 !!! warning "Dependencies affect removal"
-                Removing a plugin without checking its dependencies can break unrelated features.
+    Removing a plugin without checking its dependencies can break unrelated features.
 
     Before removing or replacing a plugin, identify the systems that depend on it and determine how they will be affected.
 
@@ -510,7 +503,7 @@ This means a plugin's dependency requirements may extend beyond other `.jar` fil
 
 ## Plugin Configuration
 
-Many plugins provide configuration files that allow developers to change behavior without modifying Java code.
+Many plugins provide configuration files that allow developers to change behavior and settings without modifying Java code.
 
 Common configuration file formats include:
 
@@ -519,7 +512,7 @@ Common configuration file formats include:
 - TOML (`.toml`)
 - Properties (`.properties`)
 
-The available format depends on the plugin.
+The available format depends on the plugin, but are all modified similarly.
 
 ### Understanding YAML
 
@@ -612,14 +605,14 @@ Adding an undocumented setting to a configuration file does not guarantee the pl
 
 ### Configuration Changes During Updates
 
-Plugin updates may introduce, rename, or remove configuration settings.
+Plugin updates may introduce, rename, or remove settings in their config files.
 
 Not every plugin automatically inserts newly introduced options into an existing configuration file.
 
 Developers should compare release notes, default configurations, and migration instructions when updating.
 
 !!! warning "Do not blindly replace existing configurations"
-        Replacing an existing configuration with a newly generated default file can erase ERRSA-specific settings.
+    Replacing an existing configuration with a newly generated default file can erase ERRSA-specific settings.
 
     Preserve the original, review differences, and migrate settings carefully.
 
@@ -733,7 +726,7 @@ A typical installation on a Paper backend involves:
 Velocity plugins follow a similar general process but must use compatible Velocity builds and their own documentation.
 
 !!! info "One server does not represent the whole network"
-        Installing a plugin on the Primary backend does not automatically install it on Events, Testing, or Velocity.
+    Installing a plugin on the Primary backend does not automatically install it on Events, Testing, or Velocity.
 
     Confirm exactly where each component needs to operate.
 
@@ -793,7 +786,7 @@ A plugin's `.jar` can generally be removed while the server is stopped, but its 
 If replacing a plugin, review whether the replacement supports migration from the previous system.
 
 !!! warning "Replacing plugins does not guarantee data compatibility"
-        Two plugins providing similar features may use entirely different data formats.
+    Two plugins providing similar features may use entirely different data formats.
 
     For example, replacing a claim-protection plugin does not automatically transfer existing claims.
 
@@ -803,7 +796,7 @@ If replacing a plugin, review whether the replacement supports migration from th
 
 ## Backups and Rollback
 
-Backups allow developers to recover from unexpected problems.
+Backups allow developers to recover data from unexpected problems.
 
 A rollback plan defines how a change can be reversed if testing or deployment fails.
 
@@ -845,7 +838,7 @@ Developers should:
 - Check that downloaded backups are complete.
 
 !!! warning "Verify file operations"
-        Be especially careful when using drag-and-drop in file managers or FTP clients.
+    Be especially careful when using drag-and-drop in file managers or FTP clients.
 
     Accidentally moving an entire folder into another directory may prevent a server or plugin from functioning correctly.
 
@@ -866,7 +859,7 @@ In those situations, simply restoring the old `.jar` may not be sufficient.
 A rollback plan must account for any data migration or irreversible changes.
 
 !!! danger "Backups must be usable"
-        A backup is only useful if it contains the information needed for recovery.
+    A backup is only useful if it contains the information needed for recovery.
 
     Verify backup coverage, integrity, and access before relying on it.
 
@@ -885,7 +878,7 @@ Testing is especially important because ERRSA operates multiple interconnected s
 Depending on the change, developers should verify:
 
 - The server starts successfully.
-- The plugin loads without relevant errors.
+- The plugin loads without relevant console errors.
 - Required commands and features operate correctly.
 - Configuration settings behave as intended.
 - Permissions are applied correctly.
@@ -909,7 +902,7 @@ Important considerations include:
 However, the Testing server must remain appropriately isolated from production.
 
 !!! danger "Testing isolation"
-        A test environment should not unintentionally modify live player data, production databases, or external services.
+    A test environment should not unintentionally modify live player data, production databases, or external services.
 
     Before testing plugins that communicate with SQL, Velocity, Discord, or other integrations, verify which systems they are connected to.
 
@@ -1005,7 +998,7 @@ Explain the available options, expected benefits, and potential risks to the Ser
 Only proceed with the approved solution.
 
 !!! tip "Think beyond whether something works"
-        A Developer's responsibility is not limited to making software function.
+    A Developer's responsibility is not limited to making software function.
 
     Developers should understand how technical decisions affect ERRSA's gameplay, infrastructure, maintainability, and community.
 
