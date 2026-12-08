@@ -6,7 +6,8 @@ tags:
   - SERVER LEAD
 ---
 
-## Welcome to the Learning section.
+# Welcome to the Learning Section!
+
 This is where staff can learn how ERRSA MC works, build their knowledge of the server, and develop the skills needed for their role.
 
 ---
@@ -20,12 +21,13 @@ The Learning section includes five role-based learning tracks, plus a separate A
 3. [Admins](admins/intro.md){ data-preview } — Role-specific training for Admins.
 4. [Developers](developers/intro.md){ data-preview } — Role-specific training for Developers.
 5. [Server Lead](lead/intro.md){ data-preview } — Role-specific training for the Server Lead.
+6. [Assessments](assessments/process.md){ data-preview } — Evaluations required to be promoted to that role.
 
 The Fundamentals section covers the server's general philosophy, rules, systems, procedures, and staff resources without focusing on role-specific responsibilities.
 
 The remaining four tracks provide guides for their respective roles. These sections are sequential: for example, an Admin should complete the Fundamentals and Moderator sections before moving into Admin training.
 
-After finishing the relevant lessons, visit [Assessments](assessments/process.md){ data-preview } for role readiness checks and review procedures.
+After finishing the relevant modules, visit the [Assessments](assessments/process.md){ data-preview } page for required role evaluations before getting considered for promotions.
 
 !!! tip "Learning beyond your role"
     At the top of each page are role tags to show which staff role the content is relevant for. Reading material outside your current role is not required, but it is strongly encouraged. Understanding how other parts of the staff team operate can make you a more effective teammate and prepare you for potential future promotions.

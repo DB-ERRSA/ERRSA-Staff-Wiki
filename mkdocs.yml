@@ -12,8 +12,8 @@ theme:
   name: material
   features:
     - navigation.tabs
-    - navigation.sections
-    - navigation.prune
+    #- navigation.sections
+    #- navigation.prune
     - content.tooltips
     - navigation.path
     - navigation.tracking
@@ -123,12 +123,6 @@ nav:
             - Module 5 · Server Operations: learning/admins/mod5.md
             - Module 6 · Claims, Worlds & Player Management: learning/admins/mod6.md
             - Module 7 · Handling Major Incidents: learning/admins/mod7.md
-        - Assessments:
-            - Assessment Process: learning/assessments/process.md
-            - Moderator Assessment: learning/assessments/moderator.md
-            - Admin Assessment: learning/assessments/admin.md
-            - Developer Assessment: learning/assessments/developer.md
-            - Server Lead Assessment: learning/assessments/server-lead.md
         - Developers:
             - Introduction: learning/developers/intro.md
             - Module 1 · Server Architecture: learning/developers/mod1.md
@@ -150,6 +144,12 @@ nav:
             #- Module 6 · Events & Community Management: learning/lead/mod6.md
             #- Module 7 · Major Incident Management: learning/lead/mod7.md
             #- Module 8 · Server Direction & Long-Term Planning: learning/lead/mod8.md
+        - Assessments:
+            - Assessment Process: learning/assessments/process.md
+            - Moderator Assessment: learning/assessments/moderator.md
+            - Admin Assessment: learning/assessments/admin.md
+            - Developer Assessment: learning/assessments/developer.md
+            - Server Lead Assessment: learning/assessments/server-lead.md
 
   - Tools:
         - Overview: tools/index.md
