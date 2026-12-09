@@ -14,14 +14,9 @@ This module introduces that architecture and provides a practical tour of Apex H
 will use regularly. It is not a guide to installing plugins, modifying databases, or fixing every error. Those skills 
 are covered in later modules.
 
-!!! info "Before you begin"
-    You should already have completed [Server Fundamentals](../fundamentals/intro.md){ data-preview }, including the basic
-    overview of ERRSA's worlds, servers, and player-facing systems. You do not need to have completed Admin training 
-    to follow this module.
-
 By the end, you should be able to:
 
-- Identify the proxy and three Paper backends, and explain what each one does.
+- Identify the proxy and three Paper servers, and explain what each one does.
 - Find the major Apex controls and distinguish the controls that provide information vs those that will make production changes
 - Recognize the difference between a server, a world, a plugin, and a shared service.
 - Explain where Java and Bedrock connections enter the network.
@@ -31,17 +26,17 @@ By the end, you should be able to:
 
 ## The ERRSA MC Network
 
-ERRSA uses four hosted server instances: one Velocity proxy and three Paper backends. A server instance is a separately
-managed running service with its own configuration, files, and console. Multiple Minecraft worlds can exist inside one Paper backend.
+ERRSA uses four hosted server instances: one Velocity proxy server and three Paper servers. A server instance is a separately
+managed running service with its own configuration, files, and console. Multiple Minecraft worlds can exist inside one Paper server.
 
-![Velocity Proxy Example](../../assets/images/developer-training/Velocity_Proxy.png)
+![Velocity Proxy Example](../../assets/images/developer-training/Velocity_Proxy.png){ width="320" }
 
 | Server | Software | Main purpose                                                                                                  |
 | --- | --- |---------------------------------------------------------------------------------------------------------------|
-| **Proxy** | Velocity | Receives player connections and routes them to the specified backend.                                         |
-| **Primary** | Paper | Hosts the main Survival experience and other worlds, including Creative and Legacy Lake.                      |
-| **Events** | Paper | Hosts activities and events separately from Primary.                                                          |
-| **Testing** | Paper | Mirror of the Primary Server providing a controlled place to test changes and investigate technical problems. |
+| **Proxy** | Velocity | Receives player connections and routes them to the specified Paper server.                                    |
+| **`Primary`** | Paper | Hosts the main Survival experience and other worlds, including Creative and Legacy Lake.                      |
+| **`Events`** | Paper | Hosts activities and events separately from `Primary`.                                                          |
+| **`Testing`** | Paper | Mirror of the `Primary` Server providing a controlled place to test changes and investigate technical problems. |
 
 Follow a player's connection: 
 
@@ -50,9 +45,9 @@ Follow a player's connection:
 > 3. sent to the 
 appropriate Paper server. 
 >
-> If the player later moves from Primary to Events, Velocity handles the transfer. 
+> If the player later moves from `Primary` to `Events`, Velocity handles the transfer. 
 > 
-> If the player in Primary moves from Survival world to Creative world Velocity doesn't handle the transfer because the player is staying
+> If the player in `Primary` moves from Survival world to Creative world Velocity doesn't handle the transfer because the player is staying
 > within the same server.
 
 ---
@@ -60,45 +55,39 @@ appropriate Paper server.
 ## Apex Hosting
 
 [Apex Hosting](../../tools/apex-hosting/index.md){ data-preview } provides the hosting infrastructure and management 
-panels used for ERRSA's Minecraft servers. Instead of the committee maintaining the physical hardware, Apex
-hosts the instances and provides tools for controlling processes, managing files, observing resource usage, arranging
-backups, and contacting support.
+panels used for ERRSA MC. Rather than requiring the ERRSA MC Committee to purchase, maintain, and troubleshoot physical 
+hardware, Apex provides hosted servers, network connectivity, technical support, and tools for managing server processes, files, backups, and resource usage.
 
 ### The Network Dashboard
 
-![Dashboard example](../../assets/images/developer-training/Server_Control_Panel.png) 
+![Dashboard example](../../assets/images/developer-training/Server_Control_Panel.png) { width="320" }
 
-The dashboard lists the servers your Apex account has permission to access. Select the correct instance before doing 
-anything else. A console command, uploaded file, restart, or scheduled task normally applies to the instance you have 
-selected, not automatically to the entire network.
+The dashboard lists the servers your Apex account can access. Select the correct server before taking any action. 
+Issuing a console command, uploading a file, restarting a server, or changing a scheduled task acts on the selected server. 
+A command or plugin that communicates with other servers or shared services can still have network-wide effects.
 
-ERRSA has separate hosting packages for the proxy and each backend. Primary has a larger resource allocation because it 
-supports the main player activity, while Events and Testing generally need fewer resources. Currently, Primary is hosted 
-in New York while the other instances are hosted in Miami. Packages, resource allocations, and locations may change.
-
-!!! tip "Apex resource graphs"
-    The panel will show memory and CPU information. These help you observe whether a server is running and how it is using 
-    its allocated resources, but high usage alone does not tell you which plugin or player caused a problem. 
-    More detailed diagnosis is in [Module 5](mod5.md){ data-preview }.
+The `Primary` Server has a larger resource allocation because it supports most player activity. Its New York location is 
+associated with its Apex hosting package, while the other servers are hosted in Miami to reduce latency for the community. 
+Packages and locations may change.
 
 ### Understanding the Server Panel
 
 Selecting a server opens its dedicated control panel. Its main screen provides a status overview, common controls, 
 and server settings.
 
-![Server panel Example](../../assets/images/developer-training/Panel_View.png)
+![Server panel Example](../../assets/images/developer-training/Server_Panel.png){ width="320" }
 
-| Panel item | What it means                                                            | Developer consideration                                                                                                                          |
-| --- |--------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Start / Stop / Restart** | Controls the selected server's process.                                  | Interrupts service; coordinate and get approval when required. A normal stop or restart attempts orderly shutdown, but does not replace backups. |
-| **Force Stop** | Terminates an unresponsive process without waiting for a normal shutdown. | Higher risk to unsaved data; use only when authorized and necessary.                                                                             |
-| **Server Location** | The hosting region for that instance.                                    | Can affect latency and connectivity. Do not move an instance casually.                                                                           |
-| **Name** | The label used to identify the instance in Apex.                         | Confirm it matches the server you intend to manage.                                                                                              |
-| **Player Slots** | The configured player limit.                                             | Not a measurement of how many players the hardware can support comfortably.                                                                      |
-| **IP Address:Port** | The network endpoint of the selected instance.                           | Used when connecting servers to the proxy.                                                                                                       |
-| **Memory** | The resource allocation shown for the server.                            | Not the same thing as current memory use.                                                                                                        |
-| **World** | The configured default world name.                                       | Will change the default world that spawn is on                                                                                                   |
-| **Game File** | The server software                                                      | Changing it will change the Minecraft version and/or server behavior.                                                                            |
+| Panel item | What it means                                                                                                      |
+| --- |--------------------------------------------------------------------------------------------------------------------|
+| **Start / Stop / Restart** | Controls the selected server's process.                                                                            |
+| **Force Stop** | Terminates an unresponsive process without waiting for a normal shutdown.                                          |
+| **Server Location** | The hosting region for that instance.                                                                              |
+| **Name** | The label used to identify the instance in Apex.                                                                   |
+| **Player Slots** | The maximum number of players permitted to join, not the measurement of how many players the hardware can support. |
+| **IP Address:Port** | The network endpoint of the selected instance.                                                                     |
+| **Memory** | The memory allocated to the server, not its current usage.                                                         |
+| **World** | The configured default world name.                                                                                 |
+| **Game File** | The server software and version.                                                                                   |
 
 !!! danger "Not everyday settings"
     Do not change the server location, IP/port, default world, game file, or advanced startup settings without explicit 
@@ -107,7 +96,10 @@ and server settings.
 
 ### Server Management
 
-This area contains the tools for observing the server and managing approved access.
+![Server Management options](../../assets/images/developer-training/apex-management.png){ width="320" }
+
+This area contains the tools for observing the server and managing approved access. We will break down each tab
+on the tool bar starting first with the "Server Management" tab.
 
 | Option | Purpose |
 | --- | --- |
@@ -117,11 +109,17 @@ This area contains the tools for observing the server and managing approved acce
 | **Panel Users** | Controls or displays which people have panel access and their assigned permissions. |
 | **Audit** | Shows recorded panel activity, helping staff review who performed actions and when. |
 
+
+#### Server Console
+
 ![Console Example](../../assets/images/developer-training/Server_Console.png)
 
-The Console is particularly important. A Developer may use it to confirm that a server started, identify the first 
-meaningful error, or observe a command's result. A console command may have more authority than the same command used 
-in-game, and should be used only when needed.
+The console displays a live record of events reported by the server, including startup messages, plugin activity, commands, 
+warnings, and errors. Not every player action is logged. Previous logs can be downloaded from the `logs/` directory for later reference.
+
+The red box in the screenshot highlights the command input field. A console command is an instruction sent directly to 
+the server, rather than through a player's in-game chat. Console commands often run with elevated authority, so use them carefully. 
+Resource graphs below the console show CPU and memory usage; they can indicate unusual activity but do not identify its cause on their own.
 
 !!! warning "Console and audit data may be sensitive"
     Logs, command output, and panel records can expose player information or internal infrastructure. 
@@ -129,128 +127,210 @@ in-game, and should be used only when needed.
 
 ### Server Configuration:
 
-![Server Panel Other Buttons](../../assets/images/developer-training/Panel_View_Other.png)
+![Server Configuration options](../../assets/images/developer-training/apex-configuration.png){ width="320" }
 
-| Option | Purpose |
-| --- | --- |
-| **Config Files** | Gives access to selected settings and files through the panel. |
-| **Customizations** | Exposes server launch options and additional gameplay or hosting settings. |
-| **Scheduled Tasks** | Runs configured commands or maintenance actions automatically at specified times or intervals. |
-| **Server Profile** | Shows additional server-specific configuration and management options. |
+| Option | Purpose                                                                                                                                                                                     |
+| --- |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Config Files** | Gives access to selected settings and files through the server (all of which will also be found in File Management)                                                                         |
+| **Customizations** | Provides options for startup parameters and other hosting or gameplay settings (i.e. auto plugin installers).                                                                               |
+| **Scheduled Tasks** | Runs configured commands or maintenance actions automatically at specified times or intervals (i.e. issuing daily server restart, restart message warning, and backup files during restart) |
+| **Server Profile** | Displays server profile settings and management options for the selected server.                                                                                                            |
 
-Scheduled tasks are convenient, but they can repeatedly run a bad command without anyone watching. Developers should 
-know these functions exist; creating tasks, installing plugins, or editing configuration is covered in later modules and 
-requires the appropriate authorization.
+Scheduled Tasks can automate operations such as restarts or recurring commands. Check the current task list before 
+relying on an existing schedule. Creating or modifying a recurring task requires Server Lead approval because it can repeat 
+changes without a Developer present.
 
 ### File Management & Backups
 
-Most changes Developers make involve files. This section is especially important because mistakes here can
+![File Management & Backups options](../../assets/images/developer-training/apex-files.png){ width="320" }
+
+Most changes Developers make involve editing, modifying, moving, and deleting server files (i.e. configuration files, plugin `.jar` files, logs, and other server files).
+This section is especially important because mistakes here can
 affect live worlds, plugin data, or the server's ability to start.
 
 | Option | Purpose |
 | --- | --- |
-| **Backups** | Shows backup and restoration options available for the selected instance. |
-| **FTP File Access** | Provides access to the server file structure for browsing, downloading, editing, or transferring files. |
+| **Backups** | Create or restore saved copies of server data. |
+| **FTP File Access** | Browse, edit, upload, or download files on the selected server. |
 
-The Apex file manager is convenient for inspecting individual files. For larger transfers, an approved desktop 
-file-transfer client such as FileZilla can be easier to use. The connection protocol and credentials must match what 
-Apex provides. Detailed file editing, safe transfers, and plugin changes are located in [Module 2](mod2.md){ data-preview }.
+FTP (File Transfer Protocol) is a method of transferring files between computers and servers. Apex's FTP File Access area provides 
+access to server files through a browser; a desktop file-transfer client can also be used for larger transfers. Unlike a backup, which is 
+a saved copy for recovery, file access lets you work with the actual server files. See [Module 2 · Plugin Management](mod2.md){ data-preview } for safe file transfers.
 
-A Paper server commonly includes files such as server.properties, bukkit.yml, spigot.yml, config/, plugins/, logs/, 
-and world folders. The proxy has its own files and plugins; uploading a Paper plugin to the proxy does not make it run 
-on the Paper backends.
+Each Paper server and the Velocity proxy server has its own files, settings, configurations, and plugins. Changing a 
+file on one server does not change files on another. Paper and Velocity plugins are not interchangeable.
 
-!!! warning "Backups are not interchangeable"
-    Check what a backup actually contains before relying on it. ERRSA's existing procedure describes routine Apex panel 
-    backups as world-focused, rather than full copies of all plugin data. Do not assume the selected backup also contains 
-    plugins/, databases, or every configuration file. ERRSA has previously needed Apex support to recover additional server 
-    files; such recovery is not guaranteed (especially with large files). A restore will overwrite newer data, so use this 
-    as last option if the risk is justifiable.
+Routine Apex backups are world-focused, so do not assume they contain every plugin file or external database. ERRSA has 
+previously needed Apex support to recover additional files, but recovery is not guaranteed.
 
-!!! danger "Production file access"
-    Deleting a plugin folder, replacing a world, resetting server files, or restoring a backup may permanently remove player progress or configuration. Do not use production as a practice environment. Make approved changes in Testing first and coordinate any production deployment.
+!!! danger "Production files and backups"
+    Deleting files or restoring a backup can permanently remove newer data. Verify what the backup contains, preserve 
+    affected files, and test changes on the `Testing` Server before coordinating deployment with the Server Lead.
 
 ### Network & Databases
 
-| Option | Purpose                                                                                                 |
-| --- |---------------------------------------------------------------------------------------------------------|
-| **Additional Ports** | Allocates additional network ports when required by approved services, such as voice chat or map tools. |
-| **MySQL Database** | Provides database resources used by plugins or other connected systems.                                 |
-| **Subdomains** | Manages server address configuration only matters for the proxy where it's set at ```errsa.mc.gg```        |
+![Network & Databases options](../../assets/images/developer-training/apex-network.png){ width="320" }
 
-These tools connect Apex to the wider architecture. A database can be used by more than one server or service. 
-The details of SQL and external integrations are located in [Module 4](mod4.md){ data-preview }.
+| Option | Purpose |
+| --- | --- |
+| **Additional Ports** | Allows additional network ports to be allocated to the server. Certain plugins, such as [Simple Voice Chat](../../plugins/display-and-media/voicechat.md){ data-preview }, require a separate port to communicate with players or external services. |
+| **MySQL Database** | Provides access to MySQL databases and their connection information. Databases allow plugins and external services to store, retrieve, and share information outside of the server's local files. |
+| **Subdomains** | Allows a readable server address to be configured instead of requiring players to enter an IP address and port. ERRSA MC uses `errsa.mc.gg` for the Velocity Proxy Server, which serves as the entry point for the entire network. |
+
+A database is not necessarily exclusive to the server through which it was created. Multiple servers and external services can connect to the same database, allowing information such as player permissions and progression to be shared across the network.
+
+Developers should be aware of which systems are connected to a database before modifying or deleting its contents.
+
+Databases, SQL, and database management through [phpMyAdmin](../../tools/phpmyadmin/index.md){ data-preview } will be discussed further in [Module 4 · External Tools & Integrations](mod4.md){ data-preview }.
 
 ### Support & Monetization
 
-Apex includes Contact Support and account/service management options. Apex support can help with hosting-level issues 
-and certain recovery requests; coordinate important tickets with the Server Lead so the team knows what is being 
-requested. Other account and monetization features are **not** general Developer responsibilities.
+![Support & Monetization options](../../assets/images/developer-training/apex-support.png){ width="320" }
 
-!!! info "What you should know about Apex after this module"
-    You should be able to find the right server, read its status and console, identify where files and backups are managed, 
-    and recognize which settings could impact production. Knowing where a button is does not authorize pressing it.
+| Option | Purpose |
+| --- | --- |
+| **Contact Support** | Allows staff to contact Apex Hosting for assistance with hosting-related issues, server infrastructure, and file recovery. |
+| **My Service** | Provides access to information and management options related to the server's hosting package. |
+| **Monetize Your Server** | Provides access to resources and services related to generating revenue from a Minecraft server. |
 
+Developers may need to contact Apex Support when an issue cannot be resolved internally, such as a hosting outage or the recovery of server files that are no longer accessible.
+
+Support requests should be coordinated with the Server Lead. Hosting package changes, billing, and monetization are not Developer responsibilities.
+
+### Control Panel Responsibilities
+
+Apex access allows Developers to view server status and logs, manage files, and operate the servers. Access does not grant 
+unrestricted permission to make changes. Confirm the server and intended impact before using a control. Coordinate disruptive 
+actions, production plugin changes, and restores with the Server Lead. Protect private information in logs and maintain records of changes.
+ 
 ---
 
 ## Velocity: The Network's Entry Point
 
-Velocity is the proxy software running in front of ERRSA's three Paper backends. It accepts incoming player connections, 
-manages network routing, and forwards connection information to backends under the network's configured security model. 
-Velocity and Paper are projects in the PaperMC ecosystem, but they serve different jobs.
+## Velocity: The Network's Entry Point
 
-For example, 
+[Velocity](https://papermc.io/software/velocity) is proxy software that connects multiple Minecraft servers into a single network. Both Velocity and Paper are maintained by [PaperMC](https://papermc.io/), the organization responsible for developing both software projects.
 
->A player joins ERRSA and is routed to Primary. Later, the player uses the server menu to join Events. 
-> 
->Velocity manages the connection between these backend servers. It does not simulate any Minecraft worlds or run Paper-only plugins.
+When a player connects to ERRSA MC using `errsa.mc.gg`, they first connect to the Velocity Proxy Server. Velocity then directs the player to the appropriate Paper Server and manages their connection as they travel between servers.
 
-The proxy is also an important security boundary. Backend servers are not intended to serve as alternative public entry 
-points; they rely off of the proxy by appropriate hosting network protections and forwarding configuration. 
-Velocity uses forwarding secrets which is highly sensitive and must not be shared. 
+For example:
+
+> A player connects to ERRSA MC and joins the `Primary` Server. Later, they use the server menu to join the `Events` Server.
+>
+> Velocity manages this transfer without requiring the player to disconnect and manually enter another server address.
+
+Unlike a Paper Server, Velocity does not load Minecraft worlds, manage entities, or directly handle gameplay. Its primary responsibility is managing player connections and communication across the network.
+
+### Player Information Forwarding
+
+When Velocity connects a player to a Paper Server, it forwards information about that player, such as their identity and connection information.
+
+A **forwarding secret** is a private value shared between the Velocity Proxy Server and its Paper Servers. It allows the Paper Servers 
+to verify that forwarded player information originated from the trusted proxy.
+
+This works alongside network protections to prevent unauthorized direct connections to the Paper Servers.
+
+!!! warning "Forwarding secrets"
+    Forwarding secrets are sensitive credentials and must not be shared publicly, included in documentation, or committed to GitHub.
 
 ### Typical Velocity Files
 
+The Velocity Proxy Server has its own files, configurations, plugins, and logs, separate from those of the Paper Servers.
+
+A typical Velocity file structure may look like this:
+
+```text
+velocity/
+├── velocity.toml
+├── forwarding.secret
+├── velocity.jar
+├── plugins/
+│   ├── ExamplePlugin.jar
+│   └── ExamplePlugin/
+│       └── config.yml
+└── logs/
+    └── latest.log
+```
+
 | Item | Purpose |
 | --- | --- |
-| `velocity.toml` | Main proxy configuration, including server definitions and connection behavior. |
-| `forwarding.secret` | Secret used by the configured player-information forwarding method. Keep it private. |
-| `plugins/` | Proxy plugin `.jar` files and their configuration folders. |
-| `logs/` | Proxy logs. |
-| Velocity executable `.jar` | Starts the proxy process; the actual filename may vary. |
+| `velocity.toml` | The main Velocity configuration file. Defines the Paper Servers that Velocity can connect players to, connection settings, and other proxy behavior. |
+| `forwarding.secret` | Contains the private value used to authenticate player information forwarded to Paper Servers. |
+| `velocity.jar` | Contains the Velocity software itself and is used to start the proxy server. The actual filename may vary. |
+| `plugins/` | Contains installed Velocity plugins and their associated configuration and data files. |
+| `logs/` | Contains records of proxy activity, including player connections, server transfers, plugin messages, warnings, and errors. |
+
+The example above illustrates a typical file structure. Actual filenames and plugin directories may differ.
 
 !!! tip "Why the proxy matters during an outage"
-    If players can join Primary but cannot transfer to Events, some parts of the connection path are already working. If
-    nobody can reach any backend, the proxy and shared network components become more relevant. This does not identify the 
-    cause by itself; it tells you where to start looking.
+    If players can connect to the `Primary` Server but cannot transfer to the `Events` Server, the Velocity Proxy Server 
+    is still accepting player connections. The issue may instead be related to the `Events` Server or Velocity's connection to it.
+
+    If players cannot connect to any server, the Velocity Proxy Server or another shared network component may be experiencing an issue.
+
+    Understanding how these servers are connected helps Developers narrow down the potential cause of an issue.
 
 ---
 
-## Paper: The Backend Servers
+## Paper: The Playable Server
 
-Paper runs Minecraft gameplay. It loads worlds, processes player actions and entities, and runs the plugins that provide most in-game features. ERRSA uses separate Paper instances for Primary, Events, and Testing.
+Paper runs Minecraft gameplay. It loads worlds, processes player actions and entities, and runs the plugins that provide most in-game features. ERRSA uses separate Paper instances for `Primary`, Events, and `Testing`.
 
-A backend server is not the same as a world:
+A server is not the same as a world:
 
-- One backend can contain several worlds, such as Survival, Creative, and Legacy Lake are all on Primary.
-- Each backend has its own process, console, startup settings, logs, installed plugin files, and local world files.
-- Separate backend files do not guarantee separate external data. Two instances could still connect to the same database, service, or permission system if configured that way.
-  
+- One paper server can contain several worlds, such as Survival, Creative, and Legacy Lake are all on `Primary`.
+- Each paper server has its own process, console, startup settings, logs, installed plugin files, and local world files.
+- Separate paper server files do not guarantee separate external data. Two instances could still connect to the same database, service, or permission system if configured that way.
+
 ### Typical Paper Files
+
+Each Paper Server has its own files, configurations, plugins, logs, and Minecraft worlds. Although the contents may differ 
+between servers, their general file structure is similar.
+
+A typical Paper Server file structure may look like this:
+
+```text
+paper/
+├── paper.jar
+├── server.properties
+├── bukkit.yml
+├── spigot.yml
+├── config/
+│   ├── paper-global.yml
+│   └── paper-world-defaults.yml
+├── plugins/
+│   ├── ExamplePlugin.jar
+│   └── ExamplePlugin/
+│       └── config.yml
+├── logs/
+│   └── latest.log
+├── crash-reports/
+├── world/
+├── world_nether/
+└── world_the_end/
+```
 
 | Item | Purpose |
 | --- | --- |
-| `plugins/` | Installed Paper plugins and their local data/configuration folders. |
-| `logs/` and `crash-reports/` | Operational output and crash reports when produced. |
-| World folders | Terrain, player/world information, and related world files. |
-| `config/` | Paper-specific configuration, including global and default world settings. |
-| `server.properties`, `bukkit.yml`, `spigot.yml` | Core Minecraft and server-software settings. |
-| Paper executable `.jar` | The backend software; the selected version controls the Minecraft server version. |
+| `paper.jar` | Contains the Paper server software and is used to start the Minecraft server. The version of this software determines which Minecraft version the server runs. The actual filename may vary. |
+| `server.properties` | Contains standard Minecraft server settings, such as the default game mode, difficulty, view distance, and maximum player count. |
+| `bukkit.yml` and `spigot.yml` | Contain additional server settings inherited from Bukkit and Spigot, the software that Paper was built upon. |
+| `config/` | Contains Paper-specific settings that control server behavior, performance, and default world settings. |
+| `plugins/` | Contains installed Paper plugin `.jar` files and folders containing their configurations and locally stored data. |
+| `logs/` | Contains records of server activity, including player connections, console messages, plugin errors, and warnings. |
+| `crash-reports/` | Contains diagnostic reports generated by certain server crashes. |
+| World folders | Contain Minecraft world data, including terrain, entities, and other information necessary to preserve each world. |
 
-!!! example "Why Testing exists"
-    A trainee Developer changes a plugin on Testing and the server fails to start. If Testing is properly isolated, 
-    Primary should remain running and its local files should be untouched. But if Testing points at a production database or 
-    shared service, the change could still affect live data. Always check dependencies before assuming a test is harmless.
+Plugin files and their management will be discussed further in [Module 2 · Plugins](mod2.md){ data-preview }.
+
+!!! example "Why separate server instances matter"
+    A Developer modifies a plugin on the `Testing` Server, causing the server to fail to start. Because the `Testing` and `Primary` 
+    Servers are separate instances, the `Primary` Server can continue operating without interruption.
+
+    However, separate server instances do not necessarily mean that all of their data is separate. If both servers are configured 
+    to use the same database or external service, changes made on the `Testing` Server could still affect information used by the `Primary` Server.
+
+    Developers should understand which resources are shared between servers before making changes.
 
 ---
 
@@ -267,64 +347,60 @@ Plugins add capabilities to Velocity or Paper without changing Minecraft's origi
 
 Not every plugin affects the same area:
 
-| Scope | Example of what it means |
-| --- | --- |
-| **One Paper backend** | A plugin installed only on Primary changes behavior there. |
-| **Proxy** | A Velocity plugin can affect connections or network-level behavior. |
+| Scope                                       | Example of what it means |
+|---------------------------------------------| --- |
+| **One Paper server**                        | A plugin installed only on `Primary` changes behavior there. |
+| **Proxy Server**                            | A Velocity plugin can affect connections or network-level behavior. |
 | **Multiple servers through shared storage** | Services using the same database may read or modify common data. |
-| **External service** | A Minecraft plugin may exchange information with Discord, SQL, Power Automate, or a hosted web service. |
+| **External service**                        | A Minecraft plugin may exchange information with Discord, SQL, Power Automate, or a hosted web service. |
 
-Some plugins integrate with other plugins on the same server through their APIs. Others communicate across a network or 
-through shared storage. Installing a plugin on several backends does not automatically make their data synchronized, and
-separating plugin folders does not automatically isolate their databases.
+Some plugins communicate through an API (Application Programming Interface), a defined way for software to interact 
+with other software. Others share information through a database or external service.
 
-For example, ERRSA's PlayerInitialization system interacts with external registration services. At this stage, 
-Developers only need to recognize that an in-game feature can depend on components outside the Paper server. The complete 
-PlayerInitialization flow comes in [Module 6](mod6.md){ data-preview }; plugin dependencies and configuration are covered in [Module 2](mod2.md){ data-preview }.
+For example, a plugin installed on multiple Paper servers may store player data independently until its configuration 
+is set to use a shared database. Conversely, a copied plugin configuration may still point to a live database. Before testing a 
+change on the `Testing` Server, verify the database and service connections so live player data is not affected.
 
-!!! important "Check the actual connection before changing data"
-    Never assume a database belongs only to Testing or that LuckPerms permissions apply only to the backend where you are 
-    standing. Verify the applicable server, storage configuration, and permission context first. Permission management is 
-    covered in [Module 7](mod7.md){ data-preview }.
+Plugin structure are discussed further in [Module 2 · Plugin Management](mod2.md){ data-preview }.
 
 ---
 
 ## Minecraft Versions & Player Compatibility
 
-There are three different kinds of 'Java version' that Developers should keep distinct:
+Developers should distinguish three separate version numbers:
 
-| Term | Meaning |
-| --- | --- |
-| **Minecraft Java Edition version** | The Minecraft protocol and features used by a Java client, such as Minecraft 1.21.4 or a newer release. |
-| **Paper server version** | The Minecraft release supported by the Paper executable running a backend. |
-| **Java runtime (JVM) version** | The programming runtime used to execute Paper, Velocity, and many plugins. This has its own version requirements. |
+| Term | Meaning                                                                                                           |
+| --- |-------------------------------------------------------------------------------------------------------------------|
+| **Minecraft Java Edition version** | The Minecraft protocol and features used by a Java client, such as Minecraft 1.21.4 or a newer release.           |
+| **Paper server version** | The Minecraft release supported by the Paper executable running a Paper server. |
+| **Java runtime (JVM) version** | The software that executes compiled Java code, including Paper, Velocity, and many plugins. This has its own version requirements. |
 
-A plugin can be compatible with the Minecraft server version but incompatible with its Java runtime, or vice versa. More 
-detailed compatibility checks come in [Module 2](mod2.md){ data-preview }.
+A plugin can be compatible with the Minecraft server version but incompatible with its Java runtime, or vice versa. More
+detailed compatibility checks come in [Module 2 · Plugin Management](mod2.md){ data-preview }.
 
 ### Java Edition: ViaVersion
 
-ERRSA uses ViaVersion to help supported newer Java Edition clients connect to an older Minecraft server version. On 
-ERRSA, ViaVersion is installed on Velocity. It works with network protocol compatibility; it does not upgrade the 
-backend's actual gameplay features to the player's client version, rather it translates to the server version.
+ERRSA MC uses a plugin called [ViaVersion](https://viaversion.com/) on the Velocity proxy server. It allows supported 
+newer Minecraft Java Edition clients to connect to an older Java Edition server by translating network packets between versions.
 
-> For example, a compatible newer Java client may be able to join a Paper 1.21.4 backend through ViaVersion, but that 
-> backend still runs 1.21.4 gameplay. A client-version update can introduce temporary compatibility issues until the 
-> supporting plugin is updated.
+For example, a server running Minecraft 1.18.2 could allow a player using Minecraft 1.21.11 to connect, provided the installed 
+ViaVersion release supports that combination. The server still runs its original gameplay version; newer blocks and features 
+are not added. ERRSA MC does not support older clients connecting to a newer server.
 
 ### Bedrock Edition: Geyser & Floodgate
 
 ERRSA also supports Bedrock players through two related tools:
-- Geyser translates the Bedrock protocol so players can connect to the Java-based network.
-- Floodgate supports Bedrock account access without requiring each Bedrock player to own or authenticate using a Java Edition account.
-  ERRSA runs the connection-facing components at the proxy, with additional backend Floodgate functionality where 
-needed. The precise placement matters when using backend integrations or Floodgate's API. This is a connection and 
-identity system, not just a version converter.
 
-!!! note "Compatibility has limits"
-    ViaVersion, Geyser, and Floodgate make cross-version or cross-edition connections possible, but they cannot guarantee 
-    identical behavior for every mechanic, item, skin, plugin feature, or client release. Investigate the affected connection 
-    path before assuming Paper itself is broken.
+- [Geyser](../../plugins/server-and-infrastructure/geyser-spigot.md){ data-preview } translates the Bedrock protocol so players can connect to the Java-based network.
+- [Floodgate](../../plugins/server-and-infrastructure/floodgate.md){ data-preview } supports Bedrock account access without requiring each Bedrock player to own or authenticate using a Java Edition account.
+  
+ERRSA runs the connection-facing components at the proxy, with additional Paper-side Floodgate functionality where
+  needed. The precise placement matters when using Paper-side integrations or Floodgate's API. This is a connection and
+  identity system, not just a version converter.
+
+Bedrock usernames are prefixed with `.` on ERRSA MC to distinguish them from Java usernames. These compatibility plugins 
+must be kept up to date. When Minecraft releases an update, players may temporarily be unable to connect until the relevant 
+plugin supports it. Some mechanics and plugin features may also behave differently across editions.
 
 ---
 
@@ -332,15 +408,8 @@ identity system, not just a version converter.
 
 Architecture matters because a Developer can accidentally affect more than the system currently being worked on.
 
-| Change or failure | Potential scope |
-| --- | --- |
-| A world configuration change on Primary | A particular world or gameplay feature on Primary. |
-| A Paper plugin failure on Events | Events players and features depending on that plugin. |
-| A Velocity routing or forwarding change | Connections or transfers across multiple backends. |
-| A shared database or permission change | Every connected server or service using the affected data. |
-| An Apex stop, reset, or file restore | The selected instance and any systems depending on it; a restore may overwrite later data. |
-
-Before changing anything, establish which instance you are accessing, what the change touches, whether it depends on shared resources, and who has approved it.
+Before changing anything, establish which server you are accessing, what the change touches, whether it depends on shared 
+resources, and who has approved it.
 
 !!! danger "Access is not authorization"
     A Developer's technical permissions may allow broad changes, but production actions still require judgment and the 
@@ -348,39 +417,8 @@ Before changing anything, establish which instance you are accessing, what the c
 
 ---
 
-## Check Your Understanding
-
-1. One backend or the whole network? A player can connect to Primary but receives an error when transferring to Events. 
-Is the entire ERRSA network necessarily offline? What systems would you investigate first?
-
-??? tip "Suggested approach"
-    No. The player reached the proxy and at least one backend. Begin with the Events backend's status and logs, Velocity's 
-    Events routing configuration, and relevant connection or permission errors. Do not restart Primary without evidence that it is involved.
-
-2. Separate servers, shared data. You are testing a LuckPerms change on Testing. The Testing server has its own plugin 
-files. Does that guarantee the change cannot affect Primary?
-
-??? tip "Suggested approach"
-    No. Local files are separate, but storage, proxy permissions, and other dependencies may be shared. Check the actual
-    storage configuration, contexts, and scope before modifying permissions.
-
-3. The Apex panel. You open the wrong server in Apex and see a configuration option that might fix a reported issue. 
-What should you do before using it?
-
-??? tip "Suggested approach"
-    Confirm the correct instance and impact, identify the relevant file or setting, check authorization and the required 
-    backup/test plan, and coordinate with the Server Lead as appropriate. Knowing how to use the setting does not make an 
-    unapproved production change safe.
-___
-
-!!! success "Module 1 complete"
-    You should now understand where ERRSA's major systems live, how they connect, and what a Developer can affect through 
-    Apex. The next module covers plugins in more detail, including compatibility, dependencies, configuration, 
-    file transfers, and safe updates.
-
 <nav class="handbook-next" aria-label="Continue reading">
-  <a href="../mod2.md">
-    <span class="handbook-next__copy"><small>Next section</small><strong>Module 2 · Plugins</strong><span>Learn how plugins fit together and how to manage them safely.</span></span>
+  <a href="../mod2/">
+    <span class="handbook-next__copy"><small>Next section</small><strong>Module 2 · Plugin Management</strong><span>Learn how plugins fit together and how to manage them safely.</span></span>
     <span class="handbook-next__arrow" aria-hidden="true">→</span>
   </a>
-</nav>
