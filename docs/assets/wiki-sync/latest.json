@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-10T00:12:50.074280+00:00",
+  "checkedAt": "2026-12-11T02:44:41.667900+00:00",
   "plugins": {
     "survival": {
       "coreprotect": {
@@ -16,16 +16,16 @@
         "gameVersion": "1.21.4"
       },
       "luckperms": {
-        "version": "v5.5.71-bukkit",
-        "url": "https://modrinth.com/plugin/luckperms/version/b0mk8uS6",
+        "version": "v5.5.95-bukkit",
+        "url": "https://modrinth.com/plugin/luckperms/version/kDV5uNjT",
         "source": "Modrinth",
         "gameVersion": "1.21.4"
       }
     },
     "velocity": {
       "luckperms": {
-        "version": "v5.5.71-velocity",
-        "url": "https://modrinth.com/plugin/luckperms/version/tamnmXad",
+        "version": "v5.5.95-velocity",
+        "url": "https://modrinth.com/plugin/luckperms/version/tjCAiB2t",
         "source": "Modrinth",
         "gameVersion": null
       },
@@ -36,8 +36,8 @@
         "gameVersion": null
       },
       "geyser": {
-        "version": "2.12.2-b1329",
-        "url": "https://modrinth.com/plugin/geyser/version/5lOt40wd",
+        "version": "2.12.2-b1333",
+        "url": "https://modrinth.com/plugin/geyser/version/9DWSFxCy",
         "source": "Modrinth",
         "gameVersion": null
       }
