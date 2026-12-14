@@ -7,6 +7,8 @@ hide:
 
 Read the latest documented server releases below. Staff can update this page using the [editor](#edit-changelog) at the end.
 
+## Version 1.3.4 - Released TBD
+
 ## Version 1.3.3 - Released 11/6/2026
 
 ### Major Additions
