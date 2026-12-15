@@ -15,22 +15,8 @@ gameplay, server performance, existing features, or other plugins.
 
 This module introduces how plugins function, how to evaluate changes, and how to manage them safely within ERRSA's infrastructure.
 
-It is not intended to teach custom plugin development or advanced troubleshooting. Those topics are covered in later modules.
-
-!!! info "Before you begin"
-        You should have completed [Module 1 · Server Architecture](mod1.md){ data-preview }, including an understanding of ERRSA's Velocity 
-        proxy, Paper backend servers, and Apex Hosting infrastructure.
-
-By the end of this module, you should be able to:
-
-- Understand how plugins are installed, configured, and managed.
-- Evaluate whether a proposed plugin change is necessary.
-- Identify plugin compatibility requirements and dependencies.
-- Recognize potential plugin conflicts.
-- Understand basic plugin configuration and permission nodes.
-- Safely plan plugin installations, updates, replacements, and removals.
-- Recognize when a change requires Server Lead approval.
-- Explain the importance of backups, testing, and rollback procedures.
+It is not intended to teach custom plugin development or advanced troubleshooting. 
+See [Module 3 · Plugin Development](mod3.md){ data-preview } and [Module 5 · Troubleshooting](mod5.md){ data-preview } for those topics.
 
 ---
 
@@ -38,8 +24,15 @@ By the end of this module, you should be able to:
 
 Plugins are software extensions that add functionality to a Minecraft server.
 
-Most plugins used by ERRSA are written in Java and distributed as compiled `.jar` files. These files contain the 
-code executed by the server or proxy.
+Most plugins used by ERRSA are written in Java. Before a plugin can be used on the server, its source code is compiled, 
+meaning it is converted into instructions that a computer can execute.
+
+The compiled code is then packaged into a `.jar` file, which can also contain configuration files, supporting code, 
+and other resources needed by the plugin.
+
+*[Java]: A programming language used to develop software.
+*[Source code]: Instructions written by a programmer that define how a program behaves.
+*[JAR]: A file format used to package Java programs and their associated resources.
 
 Plugins may introduce entirely new features or modify existing Minecraft behavior.
 
@@ -134,7 +127,7 @@ The purpose of this evaluation is not to reject new ideas. It is to ensure that 
 
 ### Implementation Options
 
-Once the problem is understood, investigate the possible solutions.
+Once the problem is understood, research the possible solutions.
 
 Common options include:
 
@@ -179,15 +172,15 @@ Custom development may be preferable when:
 Custom development also creates long-term responsibilities. ERRSA must maintain the code, address bugs, and evaluate 
 compatibility during future server updates.
 
-These responsibilities are introduced further in [Module 3](mod3.md){ data-preview }.
+These responsibilities are introduced further in [Module 3 · Plugin Development](mod3.md){ data-preview }.
 
 ### Researching Plugins
 
-When evaluating third-party plugins, developers should investigate more than the plugin's description.
+When evaluating third-party plugins, developers should research more than the plugin's description.
 
 Important considerations include:
 
-| Consideration | What to investigate |
+| Consideration | What to consider |
 | --- | --- |
 | Source | Is the plugin distributed by a trustworthy developer or organization? |
 | Compatibility | Does it support our server software and Minecraft version? |
@@ -219,7 +212,7 @@ Common sources for plugin information include:
 
 Developers do not independently determine the direction of the server.
 
-The Server Leads are responsible for approving changes that affect ERRSA's infrastructure, gameplay, and player experience.
+The Server Lead is responsible for approving changes that affect ERRSA's infrastructure, gameplay, and player experience.
 
 Before implementing a proposed change, communicate:
 
@@ -229,15 +222,9 @@ Before implementing a proposed change, communicate:
 4. **Risks:** What could break or behave differently?
 5. **Implementation:** How would the change be tested and deployed?
 
-Approval should be obtained before making changes that require authorization.
-
-Routine investigations, bug & exploit fixes, and other actions that are within a Developer's assigned permissions may not require separate approval 
-each time. However, developers should never assume that access to a system automatically grants permission to modify it.
-
-!!! danger "Production changes"
-    Do not add, remove, replace, or substantially modify plugins on production servers without the appropriate authorization.
-
-    When uncertain about whether a change requires approval, communicate with the Server Leads before proceeding.
+Routine bug and exploit fixes within a Developer's assigned responsibilities may not require separate approval each time. 
+However, consult the Server Lead before adding, removing, replacing, or substantially modifying production plugins, or 
+whenever the scope of your authority is unclear.
 
 ---
 
@@ -253,22 +240,27 @@ A plugin may satisfy one requirement while failing another.
 
 ### Server Software Compatibility
 
-As explained in Module 1, ERRSA operates both Paper backend servers and a Velocity proxy.
+As explained in [Module 1 · Server Architecture](mod1.md){ data-preview }, ERRSA operates both Paper servers and a Velocity proxy server.
 
 These platforms serve different purposes and use different plugin APIs.
 
-**Paper backend servers**
+**Paper servers**
 
-Paper plugins are designed to operate on the Minecraft backend.
+Paper plugins are designed to operate on the Paper server.
 
-Paper also provides compatibility with many Bukkit and Spigot plugins, although compatibility is not guaranteed for every plugin.
+Bukkit and Spigot are earlier Minecraft server projects that established much of the foundation upon which Paper was built. 
+Because Paper builds upon these projects, it supports most plugins originally developed for Bukkit and Spigot, although 
+compatibility is not guaranteed.
+
+Paper is not the only software available for running Minecraft servers. Other options, such as Fabric, Forge, NeoForge, 
+and Quilt, offer their own advantages and disadvantages and support different methods of extending Minecraft's functionality.
 
 | Plugin platform | Paper compatibility |
 | --- | --- |
 | Paper | Intended platform |
 | Bukkit / Spigot | Often compatible; verify individually |
 | Velocity | Not directly compatible |
-| Fabric / Forge / NeoForge / Quilt | Not standard Paper plugins |
+| Fabric / Forge / NeoForge / Quilt | Not directly compatible |
 
 **Velocity proxy**
 
@@ -278,18 +270,18 @@ Velocity requires plugins specifically developed to operate with its proxy API.
 | --- | --- |
 | Velocity | Intended platform |
 | Paper / Bukkit / Spigot | Not directly compatible |
-| Fabric / Forge / NeoForge / Quilt | Not standard Velocity plugins |
+| Fabric / Forge / NeoForge / Quilt | Not directly compatible |
 
 !!! warning "Know where a plugin belongs"
-    A plugin designed to manage player connections at the proxy cannot necessarily be installed on a Paper backend.
+    For example, a plugin designed to manage player connections at the proxy cannot necessarily be installed on a Paper server.
 
-    Similarly, a plugin that modifies world blocks or inventories will normally need to operate on the relevant backend rather than the proxy.
+    Similarly, a plugin that modifies world blocks or inventories will normally need to be installed on the relevant Paper server rather than the proxy.
 
 Before downloading anything, identify which part of ERRSA's infrastructure requires the functionality.
 
 ### Minecraft Version Compatibility
 
-Minecraft updates may modify internal systems, APIs, or behavior used by plugins.
+When new Minecraft versions are released, the game’s internal systems, APIs, behavior, or file structures may change.
 
 As a result, plugins may require updates to remain compatible.
 
@@ -297,23 +289,23 @@ However, plugins are not automatically incompatible simply because their adverti
 
 Some plugins support multiple Minecraft versions, while others rely on version-specific functionality.
 
-For example, ERRSA has used Paper 1.21.4.
+For example, if ERRSA MC were running Paper 1.21.4:
 
 A plugin advertised for Minecraft 1.21.4 is a reasonable candidate, but its compatibility should still be verified.
 
-A plugin advertised for another version requires further investigation rather than automatically being considered functional or broken.
+A plugin advertised for another version requires further research or testing rather than automatically being considered functional or broken.
 
 When evaluating compatibility:
 
 1. Check the plugin's supported Minecraft versions.
 2. Read its release notes and documentation.
-3. Confirm whether the installed server version is supported.
+3. Determine whether the installed server version is explicitly supported or requires additional compatibility testing.
 4. Review known incompatibilities.
-5. Test functionality before production deployment.
+5. Test functionality on the `Testing` Server and review console logs for warnings or errors before deploying to live servers.
 
 ### Java Runtime Compatibility
 
-Minecraft Java Edition servers and many plugins require a Java runtime.
+Minecraft Java Edition servers and many plugins require a Java runtime, the software that executes compiled Java code.
 
 Java runtime versions are separate from Minecraft versions.
 
@@ -338,7 +330,9 @@ Meeting the Java requirement does not guarantee that the plugin is compatible wi
 
 ### Multi-Version Support
 
-ERRSA uses ViaVersion and related compatibility systems to support players connecting from different Minecraft versions.
+As explained in [Module 1 · Server Architecture](mod1.md#minecraft-versions-player-compatibility){ data-preview }, 
+ViaVersion translates packets from newer clients into a format the server understands. It does not change the server 
+version or add newer gameplay content.
 
 These tools help clients communicate with the server, but they do not automatically make outdated plugins compatible with newer server software.
 
@@ -347,8 +341,6 @@ For example:
 > A player running a newer Minecraft client may successfully connect through ViaVersion.
 >
 > However, a plugin installed on Paper must still be compatible with the server software and its underlying Minecraft version.
-
-For more information about where these tools operate, review [Module 1](mod1.md){ data-preview }.
 
 ---
 
@@ -377,9 +369,10 @@ A server may start successfully while certain commands, events, or gameplay feat
 
 Suppose ERRSA wants to allow players to open containers during PvP combat.
 
-However, GriefPrevention provides combat restrictions designed to discourage players from escaping or protecting items during combat.
+However, [GriefPrevention](../../plugins/permissions-and-moderation/griefprevention.md){ data-preview } provides combat 
+restrictions designed to discourage players from escaping or protecting items during combat.
 
-A developer should investigate:
+A Developer should determine:
 
 - Which plugin is blocking the interaction?
 - Does the plugin offer a setting to change this behavior?
@@ -391,9 +384,9 @@ Installing another plugin that attempts to override the restriction may introduc
 
 The correct approach is to understand the interaction before selecting a solution.
 
-### Investigating Conflicts
+### Researching Conflicts
 
-A basic investigation may involve:
+A basic troubleshooting process may involve:
 
 1. Identifying the affected feature.
 2. Determining which plugins interact with that feature.
@@ -406,9 +399,9 @@ A basic investigation may involve:
 !!! tip "Do not assume the most recent plugin is responsible"
     An issue appearing after an update may involve multiple plugins, configuration changes, or previously unnoticed behavior.
 
-    Investigate the evidence before assigning a cause.
+     Review the evidence before assigning a cause.
 
-Advanced troubleshooting methods are covered in a later module.
+Advanced troubleshooting methods are covered in [Module 5 · Troubleshooting](mod5.md){ data-preview }.
 
 ---
 
@@ -454,7 +447,9 @@ Always consult the plugin documentation and metadata to understand its actual re
 
 ERRSA's economy involves several interconnected systems.
 
-A shop plugin such as QuickShop-Hikari may use Vault to communicate with the server's economy provider.
+[QuickShop-Hikari](../../plugins/gameplay-and-progression/quickshop-hikari.md){ data-preview } uses 
+[Vault](../../plugins/server-and-infrastructure/vault.md){ data-preview } to communicate with the server’s economy
+provider. Vault provides an API that allows economy-related plugins to access a common economy system.
 
 Vault acts as an intermediary between plugins and supported economy systems.
 
@@ -472,8 +467,8 @@ Economy Provider
 
 If an essential component of this integration is unavailable, shop transactions may stop functioning correctly.
 
-QuickShop-Hikari lists Protocolib as a soft dependency. Removing Protocolib, will still allow shops to function but at the
-cost of losing display items.
+QuickShop-Hikari lists [ProtocolLib](../../plugins/server-and-infrastructure/protocollib.md){ data-preview } as a soft dependency. 
+Removing ProtocolLib will still allow shops to function but at the cost of losing display items.
 
 However, the exact hard and soft dependencies depend on the installed plugin version and configuration.
 
@@ -493,6 +488,15 @@ For example, a network feature might involve:
 A plugin may appear to load successfully while its connection to another component is unavailable.
 
 This means a plugin's dependency requirements may extend beyond other `.jar` files.
+
+For example, [EventBridge](../../plugins/server-and-infrastructure/eventbridge.md){ data-preview } operates across 
+Velocity and Paper to manage events throughout the ERRSA MC Network.
+
+The Velocity component manages player access and transfers between servers, while the Paper component manages event 
+functionality within the Minecraft server itself.
+
+These components communicate with each other, allowing staff to manage events across multiple servers rather than being 
+limited to a single server.
 
 !!! warning "Dependencies affect removal"
     Removing a plugin without checking its dependencies can break unrelated features.
@@ -577,6 +581,7 @@ Before modifying a configuration:
 6. Back up the original configuration.
 7. Make the change in an appropriate environment.
 8. Validate the configuration and test the result.
+9. Document relevant changes in the [Server Changelog](../../changelog/releases.md){ data-preview }, as discussed in [Module 8 · Documentation & Version Control](mod8.md){ data-preview }.
 
 Some plugins support configuration reload commands, while others require a restart.
 
@@ -597,17 +602,18 @@ If the required setting does not exist, possible solutions include:
 
 - Using an alternative supported feature.
 - Requesting a change from the plugin developer.
-- Evaluating a maintained alternative or fork.
+- Evaluating a maintained alternative or fork (a separate copy of a project developed independently).
 - Modifying an ERRSA-owned plugin where appropriate.
 - Developing another solution with approval.
 
-Adding an undocumented setting to a configuration file does not guarantee the plugin will recognize it.
+Adding an arbitrary setting will not create new functionality unless the plugin is programmed to recognize it.
 
 ### Configuration Changes During Updates
 
 Plugin updates may introduce, rename, or remove settings in their config files.
 
-Not every plugin automatically inserts newly introduced options into an existing configuration file.
+Do not assume plugins automatically insert newly introduced options into an existing configuration file. You may need to 
+regenerate a default configuration in the Testing Server or a local environment, compare it with the original, and merge new options without losing ERRSA-specific settings.
 
 Developers should compare release notes, default configurations, and migration instructions when updating.
 
@@ -650,42 +656,7 @@ For example, a plugin may define permission nodes for:
 - Managing another player's information.
 - Modifying protected areas.
 
-ERRSA uses [LuckPerms](../../plugins/permissions-and-moderation/luckperms.md){ data-preview } to manage permissions and groups.
-
-![LuckPerms Example](../../assets/images/developer-training/Luckperms_example.png)
-
-### Understanding Permission Nodes
-
-An example plugin might define:
-
-```text
-example.use
-example.admin
-example.bypass
-```
-
-These permission nodes could control normal usage, administration, and bypass privileges.
-
-The actual permission nodes available depend on the installed plugin.
-
-### Permission Considerations
-
-When adding or updating plugins, developers should investigate:
-
-1. Which permission nodes the plugin introduces.
-2. Which roles should receive access.
-3. Whether any permissions allow administrative actions.
-4. Whether the plugin includes bypass permissions.
-5. Whether permission defaults could unintentionally grant access.
-
-!!! danger "Permission bypasses"
-                Some permissions can bypass protections or grant powerful administrative capabilities.
-
-    Do not assign new permissions simply because a plugin requires configuration. Determine who should receive access 
-and obtain approval when required.
-
-This module introduces permission nodes. LuckPerms groups, inheritance, weights, tracks, and advanced permission 
-management are covered separately.
+Permissions and their management are discussed further in [Module 7 · Permission Management](mod7.md){ data-preview }.
 
 ---
 
@@ -693,7 +664,7 @@ management are covered separately.
 
 Plugin management includes more than installation.
 
-A Developer may be responsible for investigating, updating, replacing, configuring, or removing plugins during their time with ERRSA.
+A Developer may be responsible for installing, updating, replacing, configuring, or removing plugins during their time with ERRSA.
 
 Each operation introduces different risks.
 
@@ -712,7 +683,7 @@ Before installing a plugin:
 
 Once the necessary checks are complete, the installation can be tested.
 
-A typical installation on a Paper backend involves:
+A typical installation on a Paper server involves:
 
 1. Stopping the appropriate testing server.
 2. Uploading the compatible `.jar` to its `plugins/` directory.
@@ -766,7 +737,9 @@ For a typical approved `.jar` replacement:
 8. Restart again if necessary.
 9. Verify the plugin and its integrations.
 
-Do not leave multiple incompatible versions of the same plugin in the plugins directory.
+!!! warning "Avoid conflicting plugin files"
+    Do not leave multiple versions of the same plugin in the `plugins/` directory. Preserve original data files in a 
+    separate backup and follow migration instructions rather than mixing incompatible data versions.
 
 ### Removing or Replacing Plugins
 
@@ -790,7 +763,7 @@ If replacing a plugin, review whether the replacement supports migration from th
 
     For example, replacing a claim-protection plugin does not automatically transfer existing claims.
 
-    Data migration must be investigated separately.
+    Data migration must be assessed separately.
 
 ---
 
@@ -816,11 +789,12 @@ The required backup depends on the affected system.
 
 ERRSA uses Apex Hosting to manage its server infrastructure.
 
-The availability and coverage of panel backups should be verified before relying on them.
+Apex panel backups are saved copies created through the hosting control panel, typically focused on world data. Check 
+their contents before relying on them; manually downloaded plugin files and database exports may also be needed.
 
 A backup of a server's files may not include external databases or services.
 
-For significant changes, additional backups may be required.
+When the full impact of a change is uncertain, back up all potentially affected files and data, not just the files you expect to edit.
 
 ### Using FTP Safely
 
@@ -834,15 +808,20 @@ Developers should:
 - Avoid unintentionally moving or renaming folders.
 - Verify upload and download destinations.
 - Preserve the existing file structure.
-- Prefer secure transfer methods supported by the hosting environment.
+- Use a dedicated FTP client, such as [FileZilla](https://filezilla-project.org/), over Apex's browser-based file manager, 
+particularly when transferring or moving multiple files and folders.
 - Check that downloaded backups are complete.
 
 !!! warning "Verify file operations"
-    Be especially careful when using drag-and-drop in file managers or FTP clients.
+    Apex's browser-based file manager can make it easy to unintentionally move files or folders into other directories, 
+    particularly when using drag-and-drop with expanded folders.
 
-    Accidentally moving an entire folder into another directory may prevent a server or plugin from functioning correctly.
+    Accidentally altering the server's file structure may prevent plugins or the server itself from functioning correctly.
 
-    Use an input method that provides reliable control and verify the result before restarting.
+    For this reason, Developers are encouraged to use a dedicated FTP client, such as FileZilla, which provides greater 
+    visibility and control over file transfers and their destinations.
+
+    Regardless of the tool used, verify that files and folders are in their intended locations before restarting the server.
 
 ### Rollback Planning
 
@@ -867,9 +846,9 @@ A rollback plan must account for any data migration or irreversible changes.
 
 ## Using the Testing Server
 
-ERRSA maintains a separate Testing backend to investigate changes before introducing them to the Primary server.
+ERRSA maintains a separate `Testing` Server to test changes before introducing them to the `Primary` Server.
 
-As explained in Module 1, the Testing server is intended to provide a controlled environment for evaluating changes.
+As explained in [Module 1 · Server Architecture](mod1.md){ data-preview }, the Testing server is intended to provide a controlled environment for evaluating changes.
 
 Testing is especially important because ERRSA operates multiple interconnected systems.
 
@@ -923,7 +902,7 @@ For example:
 
 > **Change:** Updated a plugin to resolve an interaction issue.
 >
-> **Environment:** Testing server.
+> **Environment:** `Testing` Server.
 >
 > **Results:** Plugin loaded successfully, intended functionality worked, and related features showed no issues during the tests performed.
 >
@@ -968,19 +947,7 @@ Possible alternatives might include:
 
 The appropriate solution depends on ERRSA's gameplay goals.
 
-### Step 3: Investigate Implementation Options
-
-Research whether existing plugins can provide the approved behavior.
-
-Determine whether they support:
-
-- Grave expiration.
-- Limits on active graves.
-- PvP-specific behavior.
-- Configurable item recovery.
-- Compatible server versions.
-
-### Step 4: Identify Risks
+### Step 3: Identify Risks
 
 Potential concerns include:
 
@@ -991,7 +958,12 @@ Potential concerns include:
 - Additional data storage.
 - Plugin maintenance and compatibility.
 
-### Step 5: Present the Recommendation
+### Step 4: Discuss the Proposal with the Server Lead
+
+Discuss the request, gameplay impact, and risks with the Server Lead before researching implementation options. 
+Proceed only if the Server Lead agrees the proposal is worth exploring.
+
+### Step 5: Research Implementation Options
 
 Explain the available options, expected benefits, and potential risks to the Server Leads.
 
@@ -1001,76 +973,6 @@ Only proceed with the approved solution.
     A Developer's responsibility is not limited to making software function.
 
     Developers should understand how technical decisions affect ERRSA's gameplay, infrastructure, maintainability, and community.
-
----
-
-## Check Your Understanding
-
-Consider the following scenarios before continuing.
-
-### Scenario 1 — Compatibility
-
-You find a plugin that provides a useful feature, but its download page only offers a Velocity build.
-
-The feature is intended to modify blocks in the Primary server's Survival world.
-
-**Questions:**
-
-- Can the Velocity `.jar` simply be uploaded to Paper?
-- What should you investigate before recommending the plugin?
-- Where would the appropriate implementation normally need to operate?
-
-### Scenario 2 — Dependencies
-
-A Developer suggests removing Vault because players do not directly interact with it.
-
-**Questions:**
-
-- Why might removing Vault affect other plugins?
-- What should be checked before removing it?
-- Why is the absence of player-facing commands not evidence that a plugin is unnecessary?
-
-### Scenario 3 — Configuration
-
-An updated plugin includes new settings in its documentation, but those settings do not appear in ERRSA's existing configuration.
-
-**Questions:**
-
-- Should the existing configuration be deleted immediately?
-- How would you determine whether the settings need to be added manually?
-- What should be backed up before making changes?
-
-### Scenario 4 — Plugin Conflicts
-
-Players report that an interaction fails only while they are engaged in PvP.
-
-Two installed plugins may be involved.
-
-**Questions:**
-
-- Why should you avoid immediately disabling one of the plugins?
-- How could configuration settings contribute to the issue?
-- How would you investigate the problem safely?
-
-### Scenario 5 — Testing
-
-A plugin works correctly on the Testing server but connects to a database also used by Primary.
-
-**Questions:**
-
-- Why could this be dangerous?
-- What should be verified before continuing?
-- Does successful plugin startup guarantee that the testing environment is safe?
-
-### Scenario 6 — Approval
-
-A Developer discovers a plugin that appears to solve a minor gameplay issue. The plugin is compatible and has positive reviews.
-
-**Questions:**
-
-- Does compatibility alone justify installing it?
-- What are the next steps before implementation?
-- Who should approve a change affecting production gameplay?
 
 ---
 
@@ -1089,28 +991,6 @@ The most important principles from this module are:
 7. **Document important changes.** Future developers should be able to understand what was modified and why.
 
 The goal is not simply to add more functionality to ERRSA. It is to maintain a reliable, manageable, and enjoyable Minecraft experience.
-
----
-
-## Resources
-
-### ERRSA Documentation
-
-- [Module 1 · Server Architecture](mod1.md){ data-preview }
-- [Module 3 · Plugin Development](mod3.md){ data-preview }
-- [LuckPerms](../../plugins/permissions-and-moderation/luckperms.md){ data-preview }
-- [GriefPrevention](../../plugins/permissions-and-moderation/griefprevention.md){ data-preview }
-- [Vault](../../plugins/server-and-infrastructure/vault.md){ data-preview }
-- [ERRSA-MC-Core](../../plugins/server-and-infrastructure/errsa-mc-core.md){ data-preview }
-
-### External Documentation
-
-- [PaperMC Documentation](https://docs.papermc.io/)
-- [Velocity Documentation](https://docs.papermc.io/velocity/)
-- [Modrinth](https://modrinth.com/plugins)
-- [Hangar](https://hangar.papermc.io/)
-- [SpigotMC Resources](https://www.spigotmc.org/resources/)
-- [YAML Introduction](https://yaml.org/)
 
 ---
 
