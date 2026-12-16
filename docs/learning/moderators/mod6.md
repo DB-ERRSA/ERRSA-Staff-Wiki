@@ -194,4 +194,9 @@ Before closing your incident, check: Is the history reviewed? Are factual claims
 
 ---
 
-For review, see the [Moderator Assessment](../assessments/moderator.md){ data-preview }.
+<nav class="handbook-next" aria-label="Continue to assessment">
+  <a href="../../assessments/moderator/">
+    <span class="handbook-next__copy"><small>Next step</small><strong>Moderator Assessment</strong><span>Review the assessment expectations and prepare to demonstrate your skills.</span></span>
+    <span class="handbook-next__arrow" aria-hidden="true">→</span>
+  </a>
+</nav>

@@ -976,24 +976,6 @@ Only proceed with the approved solution.
 
 ---
 
-## Key Takeaways
-
-Plugin management is a core responsibility of ERRSA Developers.
-
-The most important principles from this module are:
-
-1. **Understand the problem before selecting a solution.** Not every issue requires another plugin.
-2. **Evaluate compatibility and dependencies.** A compatible `.jar` may still conflict with other systems.
-3. **Protect existing functionality and data.** Configuration changes and plugin replacements can affect more than the intended feature.
-4. **Research and test before deployment.** Production servers should not be used for unnecessary experimentation.
-5. **Respect approval requirements.** Access to a system does not automatically authorize modifications.
-6. **Plan for failure.** Maintain appropriate backups and understand how changes can be reversed.
-7. **Document important changes.** Future developers should be able to understand what was modified and why.
-
-The goal is not simply to add more functionality to ERRSA. It is to maintain a reliable, manageable, and enjoyable Minecraft experience.
-
----
-
 <nav class="handbook-next" aria-label="Continue reading">
   <a href="../mod3/">
     <span class="handbook-next__copy"><small>Next section</small><strong>Module 3 · Plugin Development</strong><span>Learn about ERRSA-owned plugins and the development process.</span></span>

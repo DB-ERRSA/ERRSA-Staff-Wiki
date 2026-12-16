@@ -7,57 +7,28 @@ tags:
 
 # Module 4 · External Tools & Integrations
 
-ERRSA Minecraft is more than the Paper servers and Velocity proxy introduced in [Module 1 · Server Architecture](mod1.md). 
-Its plugins, community tools, websites, automation workflows, and databases also depend on services 
-operating **outside the Minecraft server files**.
+Plugin databases, community tools, websites, and automation workflows live outside the Minecraft server environment but 
+equally need to be maintained.
 
-As a Developer, you may need to investigate these connections, maintain an approved integration, or help resolve a 
-failure involving several systems. **Having technical access does not automatically grant permission to change a service.** 
-Production access and modifications must follow the Server Leads' direction and ERRSA's broader organizational rules.
-
-This module introduces the external services used by ERRSA, their roles, how they communicate, and the security 
-expectations for handling them. Advanced troubleshooting is covered in [Module 5](mod5.md); PlayerInitialization's 
-verification logic is covered in [Module 6](mod6.md).
-
-!!! info "Prerequisites"
-                Complete [Module 1 · Server Architecture](mod1.md), [Module 2 · Plugin Management](mod2.md), 
-                and [Module 3 · Plugin Development](mod3.md). You should already understand Paper and Velocity, plugin 
-                dependencies, configuration files, and why production changes require testing and authorization.
-
-**Learning objectives**
-
-By the end of this module, you should be able to:
-
-- Identify ERRSA's external tools and the functions they support.
-- Explain how Minecraft plugins exchange information with databases, bots, websites, and automation workflows.
-- Distinguish SQL, MySQL, and phpMyAdmin.
-- Recognize sensitive credentials and follow basic security and access-control practices.
-- Interpret the basic purpose of Render deployments, logs, metrics, and environment variables.
-- Understand how Power Automate supports verification and staff communications.
-- Describe APIs, HTTP requests, JSON, authentication, and common integration failures.
-- Know when to investigate, test, document, or escalate a change.
+Developers may troubleshoot integrations, expand the Staff Wiki, add content to the player website, update Fillout form 
+connections, or develop new features requested by the Server Lead that require external services. This module introduces 
+those tools, how they communicate, and how to protect the information they use.
 
 ---
 
 ## External Service Security & Credentials
 
-Before learning individual tools, understand how to protect the information that allows those tools to operate.
+External services may have access to player records, staff communications, databases, or hosted applications. 
+A **secret** is a private value, such as a password, API key, or bot token, that allows a person or application to access a 
+protected system.
 
-External services may have access to player records, staff communications, production databases, hosted 
-applications, or Discord features. A single exposed credential could give an unauthorized person access to more 
-than one system.
+Never commit, paste, or publish real secrets in repositories, wiki pages, Discord channels, logs, screenshots, or support 
+requests, including private repositories and staff-only channels. Limit transfers to situations where they are genuinely 
+required, use a secure direct channel to the intended recipient, and remove unnecessary copies after use.
 
-!!! danger "Tokens, passwords, and private information"
-    **Never commit, paste, screenshot, or share real passwords, API keys, Discord bot tokens, database credentials, 
-    session cookies, connection strings, webhook secrets, or other sensitive values** in GitHub repositories, wiki 
-    pages, Discord channels, public issue trackers, or support requests.
-
-    This applies even to **private repositories and staff-only channels**. Use an approved secret-management method 
-    and give access only to people who need it for an authorized task.
-
-    If a credential may have been exposed, **notify the Server Leads immediately**. The affected credentials
-    should be treated as compromised and revoked or rotated as appropriate; simply deleting the visible message or 
-    commit may not be sufficient.
+!!! danger "Possible credential exposure"
+    Notify the Server Lead immediately if a secret may have been exposed. Deleting a message or commit is not enough; 
+    the secret may need to be revoked or replaced.
 
 ### Common Credentials
 
@@ -106,14 +77,14 @@ Developers should have only the access needed for their assigned work.
 
 ### What To Do After a Possible Exposure
 
-1. Stop sharing the affected material and inform the Server Leads promptly.
+1. Stop sharing the affected material and inform the Server Lead promptly.
 2. Identify which credential and services may be affected without reposting the secret.
 3. Arrange for authorized revocation or rotation of the credential.
 4. Update the approved secret store and dependent services.
 5. Review access and logs for unexpected activity where appropriate.
 6. Document the incident and any follow-up actions through approved staff channels.
 
-Do not attempt to conceal a leak by deleting evidence or rewriting Git history without coordinating with the Server Leads.
+Do not attempt to conceal a leak by deleting evidence or rewriting Git history without coordinating with the Server Lead.
 
 ---
 
@@ -133,27 +104,26 @@ It connects player-facing information with Minecraft operations and staff workfl
 | Operational alerts | Staff action logs, plugin notifications, and important compatibility reports |
 | Connected workflows | Bot interactions with Minecraft, databases, and automation services |
 
-Some submission and staff processes are explained in the [Moderator Learning Module 4](../moderators/mod4.md){ data-preview } which focuses on the **systems that deliver those messages**.
+Some submission and staff processes are explained in the [Moderator Learning Module 4](../moderators/mod4.md){ data-preview }.
 
 ### Bots and Integrations
 
 ERRSA uses multiple bots or services with different responsibilities.
 
-| Bot or integration | ERRSA use                                                                                    |
-| --- |----------------------------------------------------------------------------------------------|
-| Carl-bot | Discord automation and moderation features                                                   |
-| Dyno | Discord activity & moderation logging                                                        |
-| Fillout integration | Routes submitted forms into staff-facing Discord notifications                               |
-| ERRSA MC Bot | Supports Minecraft staff communications, action logging, and connected operational workflows |
+| Bot or integration                                                    | ERRSA use                                                                                    |
+|-----------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
+| [Dyno](https://dyno.gg/)                                              | Discord activity & moderation logging                                                        |
+| [Fillout integration](https://www.fillout.com/)                       | Routes submitted forms into staff-facing Discord notifications                               |
+| [ERRSA MC Bot](https://github.com/DB-ERRSA/ERRSA-Minecraft-Handbook)  | Supports Minecraft staff communications, action logging, and connected operational workflows |
 
-The custom **ERRSA MC Bot** supports [staff command/activity records, staff communications](../moderators/mod6.md){ data-preview }, and Minecraft-related alerts. In ERRSA's current architecture, it also interacts with other services such as Render,
-MySQL, and Power Automate. The precise behavior of an individual command or automation should be checked in its 
-maintained documentation and source. STEPHEN MAKE DOCUMENTATION
+The custom [ERRSA MC Bot](https://github.com/DB-ERRSA/ERRSA-Minecraft-Handbook) supports [staff command/activity records, staff communications](../moderators/mod6.md){ data-preview }, and Minecraft-related alerts. In ERRSA's current architecture, it also interacts with other services such as Render,
+[MySQL](../../tools/phpmyadmin), and [Power Automate](../../tools/power-automate). The precise behavior of an individual command or automation should be checked in its 
+maintained documentation and source.
 
 ### Discord Access and Permissions
 
-The Discord server belongs to the **ERRSA Executive Board**. Minecraft developers and staff operate within its 
-established authority and rules.
+Although many members join Discord for Minecraft, it remains the official ERRSA organization server, operated and maintained 
+by the ERRSA Executive Board. Minecraft staff operate within its authority and rules.
 
 Three Discord functions to know:
 
@@ -161,13 +131,15 @@ Three Discord functions to know:
 - **Bot application permissions:** Determine which Discord actions a bot is authorized to perform.
 - **Bot tokens:** Credentials used to authenticate the application itself.
 
-A developer's ability to edit bot code does not automatically authorize modifying Discord roles, inviting applications, 
-or changing server-wide settings. Coordinate major changes with the Server Leads and any other required ERRSA leadership.
+A developer's ability to edit bot code does not automatically authorize modifying Discord roles, inviting applications,
+or changing server-wide settings. Coordinate major changes with the Server Lead and the ERRSA Executive Board where server-wide 
+changes require its involvement.
 
 ### Where the Code Lives
 
-The **ERRSA Minecraft Server Handbook GitHub repository** is the location of the 
-ERRSA MC Bot's source alongside handbook-related code, with the hosted application running through Render.
+The **ERRSA Minecraft Server Handbook GitHub repository** is the location of the
+ERRSA MC Bot's source alongside handbook-related code, with the hosted application running through Render so the bot can 
+operate continuously without relying on a Developer’s personal computer.
 
 - [ERRSA Minecraft Handbook repository](https://github.com/DB-ERRSA/ERRSA-Minecraft-Handbook) — private repository access 
 requires authorization to view.
@@ -205,7 +177,7 @@ For ERRSA, a shared external database can provide:
 
 - A central source of information for more than one server or service.
 - Access from approved plugins, websites, bots, or automation processes.
-- Structured querying and filtering for investigations or maintenance.
+- Structured querying and filtering for troubleshooting or maintenance.
 - Separation of persistent data from the files of one particular Minecraft instance.
 - Support for network-wide systems, such as shared permission data through LuckPerms.
 
@@ -214,15 +186,12 @@ risks. The appropriate storage method depends on the plugin and intended use.
 
 ### Production and Testing Database Separation
 
-The draft describes two principal database environments:
+ERRSA uses two principal database environments:
 
-1. **ERRSA MC Network / production data**, associated with the Primary server database infrastructure and shared by 
-   relevant live network systems.
-2. **Testing data**, kept separate so developers can reproduce issues and work on changes without unintentionally 
-   affecting live records.
-
-This separation is intentional. Developers in training should work within the permissions and isolated resources 
-assigned to them rather than receiving broad production access by default.
+1. **ERRSA MC Network / production data**, associated with the `Primary` server database infrastructure and shared by 
+   the `Proxy` and `Events` Servers.
+2. **Testing data**, kept separate so developers can reproduce issues and work on changes within the `Testing` Server
+   without unintentionally affecting live records.
 
 !!! danger "Testing isolation"
     Before starting a copied or mirrored plugin on the Testing server, **verify its database host, database name,
@@ -233,7 +202,7 @@ assigned to them rather than receiving broad production access by default.
 
 ### Reading and Modifying Data
 
-For example, a example table could be queried with:
+For example, imagine a table named `example_players`, containing `username` and `status` columns. To retrieve up to ten records:
 
 ```sql
 SELECT username, status
@@ -241,8 +210,10 @@ FROM example_players
 LIMIT 10;
 ```
 
-This is a **read-only example** against an imaginary table. It illustrates how `SELECT` retrieves records; the table 
-name is not an ERRSA production table.
+`SELECT` retrieves the two listed columns, `FROM` identifies the table, and `LIMIT 10` restricts the result to ten rows. 
+This fictional table is not an ERRSA production table.
+
+The following are common SQL operations you may encounter:
 
 | SQL operation | General purpose | Caution |
 | --- | --- | --- |
@@ -260,7 +231,7 @@ make appropriate backups, and understand how connected applications may cache or
     to stop the **affected Minecraft server** before editing plugin data. Follow that operational guidance and
     coordinate any additional connected services that may continue writing to the same records.
 
-    Not every database investigation requires a shutdown: distinguish read-only inspection from approved manual mutation, 
+    Read-only database inspection does not necessarily require a shutdown: distinguish read-only inspection from approved manual mutation,
     and verify the relevant system's requirements.
 
 ### Further Reading
@@ -288,7 +259,7 @@ supported services and APIs, allowing a workflow to respond to triggers and perf
 
 ### How ERRSA Uses It
 
-The existing ERRSA tools documentation identifies two primary areas:
+ERRSA uses Power Automate primarily for:
 
 - **PlayerInitialization:** Supports the process used to initialize and verify players.
 - **Discord communication logs:** Supports connected staff communication and logging workflows.
@@ -316,15 +287,15 @@ PlayerInitialization / Minecraft
    Status reflected in the system
 ```
 
-This is an **illustration of the participating systems**, the detailed verification states, approvals, denials, 
-timeouts, and error cases are reserved for [Module 6 · PlayerInitialization](mod6.md){ data-preview }.
+This is an **illustration of the participating systems**, the detailed verification states, approvals, denials,
+timeouts, and error cases can be found in [Module 6 · PlayerInitialization](mod6.md){ data-preview }.
 
 ### Why This Architecture Exists
 
-The challenges behind creating player initilization was creating an automatic, fast working, email validation & verification
-system from Minecraft that passes through ERAU's IT email security.
+PlayerInitialization was designed to automate student email validation and verification while working within ERAU’s email 
+security requirements.
 
-The earlier verification approach involved a continuously running local computer, 
+Before the current system was implemented, verification involved a continuously running local computer,
 Excel, Outlook macros, and database synchronization. ERRSA used that arrangement before moving toward a cloud-based 
 Power Automate workflow to reduce dependence on a single always-on local machine.
 
@@ -455,7 +426,7 @@ and Floodgate.
 | **Authentication** | Verifies the identity or authorization of the caller |
 | **Status code** | Indicates the result of an HTTP request |
 
-For example, a fictional monitoring API might return:
+For example, a fictional monitoring API might return this JSON response (a structured text message):
 
 ```json
 {
@@ -479,14 +450,14 @@ ERRSA's approved secret-handling practices.
 
 ### Common Integration Problems
 
-| Symptom | Possible cause to investigate |
-| --- | --- |
-| Request times out | Service outage, connectivity, or slow processing |
-| `401 Unauthorized` | Missing or invalid authentication |
-| `403 Forbidden` | Authenticated caller lacks permission |
-| `404 Not Found` | Incorrect endpoint or missing resource |
-| `429 Too Many Requests` | Rate limit exceeded |
-| `5xx` error | Server-side issue at the responding service |
+| Symptom | Possible cause to check                             |
+| --- |-----------------------------------------------------|
+| Request times out | Service outage, connectivity, or slow processing    |
+| `401 Unauthorized` | Missing or invalid authentication                   |
+| `403 Forbidden` | Authenticated caller lacks permission               |
+| `404 Not Found` | Incorrect endpoint or missing resource              |
+| `429 Too Many Requests` | Rate limit exceeded                                 |
+| `5xx` error | Server-side issue at the responding service         |
 | Unexpected response | Changed API schema or incorrect assumptions in code |
 
 Developers should understand **rate limits, timeouts, retries, and error handling**. Repeatedly retrying a failing 
@@ -505,8 +476,7 @@ destabilize the Minecraft server.
 - Document what data is sent, received, and stored.
 - Confirm ownership and approval before using a new external service.
 
-Detailed API programming is introduced in [Module 3](mod3.md){ data-preview } developer learning path. 
-This module focuses on how ERRSA operates and secures integrations.
+Detailed API programming is introduced in [optional Plugin Development Learning Path](plugin-development-learning-path.md#stage-8-plugin-integrations-apis){ data-preview }.
 
 ---
 
@@ -529,13 +499,20 @@ MySQL verification data
 Power Automate / email
         |
         v
-Verification outcome read by the system (then flows reverse -> Power Automate -> MySQL -> PlayerInitialization -> MC Server
+Verification outcome
+        |
+        v
+Power Automate → MySQL
+        |
+        v
+PlayerInitialization → Minecraft
 ```
 
 **What developers should understand:** A failure in player verification may originate from the Minecraft plugin,
 database access, automation run, service connection, or email step. It is not automatically a plugin bug.
 
-The diagram simplifies the process; [Module 6](mod6.md){ data-preview } explains the actual workflow in greater detail.
+The diagram simplifies the process; [Module 6 · Player Initialization](mod6.md#power-automate-flows){ data-preview } explains 
+the actual workflow in greater detail.
 
 ### Example B — Staff Logging and Handbook Services
 
@@ -562,91 +539,7 @@ on the feature.
 
 ---
 
-## Check Your Understanding
-
-Answer these questions before proceeding to [Module 5 · Troubleshooting](mod5.md).
-
-### Scenario 1 — Exposed Credential
-
-A developer accidentally commits a Discord bot token to a private GitHub repository.
-
-- Why is this still a security concern?
-- Who should be notified?
-- Why might removing the token from the latest version of the file be insufficient?
-
-### Scenario 2 — Testing Database
-
-A plugin starts successfully on the Testing server, but you discover that its MySQL credentials point to the 
-production database.
-
-- Should testing continue?
-- What connections should be corrected or verified?
-- Why is a copied configuration not automatically safe?
-
-### Scenario 3 — Render Deployment
-
-Render reports a successful deployment, but the ERRSA MC Bot is not responding in Discord.
-
-- Does deployment success prove the bot is working?
-- Which logs, permissions, environment settings, and connections might be relevant?
-- What should be reported before changing production configuration?
-
-### Scenario 4 — Power Automate
-
-A player reports that their verification email has not arrived.
-
-- Which systems may be involved?
-- Why shouldn't you immediately assume PlayerInitialization is broken?
-- Where could an authorized developer look for workflow errors without exposing personal information?
-
-### Scenario 5 — API Failure
-
-An external service begins returning `429 Too Many Requests` responses.
-
-- What does this response usually indicate?
-- Why might repeated immediate retries make the problem worse?
-- How could the integration handle temporary failures more safely?
-
-### Scenario 6 — Authority and Access
-
-A developer has administrative access to a tool but wants to add an unapproved bot integration to the ERRSA Discord.
-
-- Does technical access grant authorization to make the change?
-- Who must be consulted?
-- What security and data-sharing questions should be answered first?
-
----
-
-## Key Takeaways
-
-1. **ERRSA's Minecraft network includes external systems.** Discord, MySQL, Power Automate, Render, and APIs support
-functionality beyond the Paper and Velocity servers.
-2. **Protect credentials and player information.** Never expose secrets in code, screenshots, logs, or collaboration platforms.
-3. **Understand data storage and isolation.** Production and testing must not unintentionally share writable data or 
-live external connections.
-4. **A service can deploy successfully and still be broken.** Verify real functionality, not just dashboard status.
-5. **Integrations can fail at multiple points.** Trace the flow of information before deciding which component is responsible.
-6. **Follow approval requirements.** Access and technical capability are not the same as permission to change 
-production systems.
-7. **Document integrations clearly.** Future Developers should know where services run, what they connect to, and 
-how to investigate them safely.
-
----
-
 ## Resources
-
-### ERRSA Documentation
-
-- [Discord](../../tools/discord/index.md){ data-preview }
-- [phpMyAdmin / MySQL](../../tools/phpmyadmin/index.md){ data-preview }
-- [Power Automate](../../tools/power-automate/index.md){ data-preview }
-- [Render](../../tools/render/index.md){ data-preview }
-- [GitHub](../../tools/github/index.md){ data-preview }
-- [ERRSA-MC-Core](../../plugins/server-and-infrastructure/errsa-mc-core.md){ data-preview }
-- [Module 5 · Troubleshooting](mod5.md){ data-preview }
-- [Module 6 · PlayerInitialization](mod6.md){ data-preview }
-
-### External Documentation
 
 - [Discord Developer Documentation](https://discord.com/developers/docs/intro)
 - [MySQL Documentation](https://dev.mysql.com/doc/)

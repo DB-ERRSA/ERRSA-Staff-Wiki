@@ -141,9 +141,11 @@ Several players report identical unusual items appearing after a possible duplic
 !!! success "You finished Admin Training!"
     Congratulations on completing all seven modules! You have made it through the reading. Now it is time to prove you can put it into practice. Head to the [Admin Assessment](../assessments/admin.md){ data-preview } under **Learning → Assessments** to work through realistic staff situations. Yes, there is a test. No, you cannot skip it!
 
-<nav class="handbook-next" aria-label="Continue reading">
+---
+
+<nav class="handbook-next" aria-label="Continue to assessment">
   <a href="../../assessments/admin/">
-    <span class="handbook-next__copy"><small>Next section</small><strong>Admin Assessment</strong><span>Apply what you learned to five realistic staff situations.</span></span>
+    <span class="handbook-next__copy"><small>Next step</small><strong>Admin Assessment</strong><span>Review the assessment expectations and prepare to demonstrate your skills.</span></span>
     <span class="handbook-next__arrow" aria-hidden="true">→</span>
   </a>
 </nav>

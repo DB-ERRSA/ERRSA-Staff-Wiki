@@ -6,8 +6,8 @@ tags:
 
 # Documentation & Version Control
 
-Arguably the most important of all the Developer learning modules is Documentation & Version Control. You have already 
-heard this plenty of times, and it won't be your last:
+Documentation and version control are among the most important responsibilities of a Developer. You have likely already 
+heard this, and it will not be your last time:
 
 > **"Assume you will not be the last to work on this system."**
 
@@ -99,7 +99,8 @@ systems they may also be responsible for maintaining.
 
 ## Testing Changes
 
-As discussed in [Module 2](mod2.md){ data-preview } and [Module 5](mod5.md){ data-preview }, changes should be 
+As discussed in [Module 2 · Plugin Management](mod2.md#using-the-testing-server){ data-preview } 
+and [Module 5 · Troubleshooting](mod5.md#using-the-testing-server){ data-preview }, changes should be
 appropriately tested before being implemented on the Primary Server.
 
 Version control and the Test Server serve two different purposes. Branches allow us to work on changes without modifying 
@@ -178,7 +179,7 @@ repository should be up to date, including a release with the corresponding down
 
 All custom plugins should have a README containing up-to-date information appropriate to the complexity of the plugin.
 
-As discussed in [Module 3](mod3.md){ data-preview }, this information should include:
+As discussed in [Module 3 · Plugin Development](mod3.md#documentation-is-part-of-development){ data-preview }, this information should include:
 
 - Plugin purpose and functionality.
 - Commands and permissions.
@@ -224,7 +225,8 @@ maintain them or how staff operate staff-only functionality.
 
 ### Discord Bot & Staff Records
 
-The Discord Staff Bot is used to maintain historical records of plugin issues, investigations, and other operational matters.
+The Discord Staff Bot is used to maintain historical records of plugin issues, technical findings, player administrative actions, 
+and other operational matters.
 
 These records allow future Developers to understand previous issues, what was done to resolve them, and why certain 
 decisions were made.
@@ -268,9 +270,6 @@ already maintained elsewhere, provide a reference to it.
 
 - [ERRSA GitHub Organization](https://github.com/DB-ERRSA)
 - [GitHub Tool Page](../../tools/github/index.md){ data-preview }
-- [Module 2 · Plugin Management](mod2.md){ data-preview }
-- [Module 3 · Plugin Development](mod3.md){ data-preview }
-- [Module 5 · Troubleshooting](mod5.md){ data-preview }
 - [Staff Handbook · Server Versions](../../documentation/server-version.md){ data-preview }
 - [Staff Handbook · Staff Actions & Records](../../documentation/logging-documentation.md){ data-preview }
 - [Plugin Page Template](../../plugins/template.md){ data-preview }
@@ -284,7 +283,15 @@ already maintained elsewhere, provide a reference to it.
 
 ---
 
-!!! note "Before you finish the Developer Learning Modules"
-    Being a Developer is not just about making systems work. It is about making systems that others can understand, maintain, and continue to improve.
+!!! success "Developer Learning Modules complete"
+    Congratulations on completing the Developer Learning Modules! Being a Developer is not just about making systems work. 
+    It is about making systems that others can understand, maintain, and continue to improve.
 
-    Always leave a system in a state that you would appreciate inheriting from another Developer.
+---
+
+<nav class="handbook-next" aria-label="Continue to assessment">
+  <a href="../../assessments/developer/">
+    <span class="handbook-next__copy"><small>Next step</small><strong>Developer Assessment</strong><span>Review the assessment expectations and prepare to demonstrate your skills.</span></span>
+    <span class="handbook-next__arrow" aria-hidden="true">→</span>
+  </a>
+</nav>

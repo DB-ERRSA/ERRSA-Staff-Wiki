@@ -133,6 +133,8 @@ nav:
             - Module 6 · Player Initialization: learning/developers/mod6.md
             - Module 7 · Permission Management: learning/developers/mod7.md
             - Module 8 · Documentation & Version Control: learning/developers/mod8.md
+            - Additional Learning:
+                - Plugin Development Learning Path: learning/developers/plugin-development-learning-path.md
         - Server Lead:
             - Coming Soon: learning/soon.md
             #- Introduction: learning/lead/into.md
