@@ -4,7 +4,7 @@ tags:
   - SERVER LEAD
 ---
 
-# Player Initialization
+# Module 6 · Player Initialization
 
 Player initialization is the process used to verify that new players are actual Embry-Riddle students, staff, faculty, or alumni. This is done by linking a player's Minecraft account usernames with a valid ERAU email address before they can gain access the server. This ensures that access remains limited to eligible Embry-Riddle affiliates, in accordance with our agreements with [Housing and Residence Life](https://erau.edu/student-experience/campus-community/housing "Click here to view the official HRL website") and [SGA](https://campusgroups.erau.edu/sga/home/  "Click here to view the official SGA website"), who provide much of the server's funding.
 

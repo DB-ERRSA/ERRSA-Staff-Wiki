@@ -4,7 +4,7 @@ tags:
   - SERVER LEAD
 ---
 
-# Permission Management
+# Module 7 · Permission Management
 
 Managing permissions is an important part of operating ERRSA MC. Permissions allow different groups of players to have different levels of access across the server.
 

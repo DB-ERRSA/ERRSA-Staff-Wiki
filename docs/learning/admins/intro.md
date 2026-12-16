@@ -99,7 +99,7 @@ By completing the seven modules, you should know:
 
 The [Documentation](../../documentation/index.md){ data-preview } section remains the authority for rules and procedures. These modules teach you how to apply them.
 
-Each module ends with a short knowledge check. After Module 7, continue to the [Admin Assessment](../assessments/admin.md){ data-preview }. The [Assessment Process](../assessments/process.md){ data-preview } explains supervised practice, the reviewer, and Server Lead approval. Completing training does not automatically grant a promotion or permission to perform independent restorations.
+After Module 7, continue to the [Admin Assessment](../assessments/admin.md){ data-preview }. The [Assessment Process](../assessments/process.md){ data-preview } explains supervised practice, the reviewer, and Server Lead approval. Completing training does not automatically grant a promotion or permission to perform independent restorations.
 
 !!! warning "Practice before changing live player data"
     Do not use player accounts or property to test commands. Before attempting independent rollback, inventory recovery, or similar high-impact actions, complete supervised practice and obtain any separate authorization the [Assessment Process](../assessments/process.md){ data-preview } requires. The CoreProtect screenshots in these modules show actual ERRSA tests; diagrams elsewhere may be illustrative.

@@ -104,7 +104,8 @@ It connects player-facing information with Minecraft operations and staff workfl
 | Operational alerts | Staff action logs, plugin notifications, and important compatibility reports |
 | Connected workflows | Bot interactions with Minecraft, databases, and automation services |
 
-Some submission and staff processes are explained in the [Moderator Learning Module 4](../moderators/mod4.md){ data-preview }.
+Some submission and staff processes are explained in the [Moderator Module 2 · Handling Player Reports](../moderators/mod2.md){ data-preview }
+and [Moderator Module 6 · Moderation Records & Disciplinary Actions](../moderators/mod6.md){ data-preview }.
 
 ### Bots and Integrations
 
@@ -116,9 +117,10 @@ ERRSA uses multiple bots or services with different responsibilities.
 | [Fillout integration](https://www.fillout.com/)                       | Routes submitted forms into staff-facing Discord notifications                               |
 | [ERRSA MC Bot](https://github.com/DB-ERRSA/ERRSA-Minecraft-Handbook)  | Supports Minecraft staff communications, action logging, and connected operational workflows |
 
-The custom [ERRSA MC Bot](https://github.com/DB-ERRSA/ERRSA-Minecraft-Handbook) supports [staff command/activity records, staff communications](../moderators/mod6.md){ data-preview }, and Minecraft-related alerts. In ERRSA's current architecture, it also interacts with other services such as Render,
-[MySQL](../../tools/phpmyadmin), and [Power Automate](../../tools/power-automate). The precise behavior of an individual command or automation should be checked in its 
-maintained documentation and source.
+The custom [ERRSA MC Bot](https://github.com/DB-ERRSA/ERRSA-Minecraft-Handbook) supports [staff command/activity records, staff communications](../moderators/mod6.md){ data-preview }, 
+and Minecraft-related alerts. In ERRSA's current architecture, it also interacts with other services such as [Render](../../tools/render/index.md){ data-preview },
+[MySQL](../../tools/phpmyadmin/index.md){ data-preview }, and [Power Automate](../../tools/power-automate/index.md){ data-preview }. 
+The precise behavior of an individual command or automation should be checked in its maintained documentation and source.
 
 ### Discord Access and Permissions
 
@@ -137,7 +139,8 @@ changes require its involvement.
 
 ### Where the Code Lives
 
-The **ERRSA Minecraft Server Handbook GitHub repository** is the location of the
+Due to the ERRSA MC Bot and the ERRSA Minecraft Server Handbook requiring Render services (which only permits 1 free repository), 
+both live in the same repository. The **ERRSA Minecraft Server Handbook GitHub repository** is the location of the
 ERRSA MC Bot's source alongside handbook-related code, with the hosted application running through Render so the bot can 
 operate continuously without relying on a Developer’s personal computer.
 
@@ -155,8 +158,8 @@ requires authorization to view.
 
 ## [MySQL and phpMyAdmin](../../tools/phpmyadmin/index.md){ data-preview }
 
-ERRSA uses relational databases to store persistent information and allow authorized systems to share data. 
-You will encounter three related terms:
+ERRSA uses relational databases to store persistent information and allow authorized systems to share data.
+The following terms are important to understand,
 
 | Term | Meaning |
 | --- | --- |
@@ -535,7 +538,7 @@ how it is transmitted, which service processes it, and where the result should a
 on the feature.
 
 !!! tip "Follow the information"
-    When investigating an integration issue, ask: **Where did the information originate? Which components handled it? Where should it appear?** That reasoning is more useful than checking systems at random.
+    When troubleshooting an integration issue, ask: **Where did the information originate? Which components handled it? Where should it appear?** That reasoning is more useful than checking systems at random.
 
 ---
 
@@ -555,7 +558,7 @@ on the feature.
 <nav class="handbook-next" aria-label="Continue reading">
   <a href="../mod5/">
     <span class="handbook-next__copy"><small>Next section</small><strong>Module 5 · Troubleshooting</strong>
-    <span>Learn how to investigate logs, reproduce problems, and test fixes safely.</span></span>
+    <span>Learn how to troubleshoot logs, reproduce problems, and test fixes safely.</span></span>
     <span class="handbook-next__arrow" aria-hidden="true">→</span>
   </a>
 </nav>

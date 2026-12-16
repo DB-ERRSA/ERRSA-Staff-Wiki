@@ -14,14 +14,6 @@ This module introduces that architecture and provides a practical tour of Apex H
 will use regularly. It is not a guide to installing plugins, modifying databases, or fixing every error. Those skills 
 are covered in later modules.
 
-By the end, you should be able to:
-
-- Identify the proxy and three Paper servers, and explain what each one does.
-- Find the major Apex controls and distinguish the controls that provide information vs those that will make production changes
-- Recognize the difference between a server, a world, a plugin, and a shared service.
-- Explain where Java and Bedrock connections enter the network.
-- Identify which systems a change or failure could affect, and when approval is required.
-
 ---
 
 ## The ERRSA MC Network
@@ -42,8 +34,7 @@ Follow a player's connection:
 
 > 1. A Java player connects to the ERRSA address
 > 2. reaches Velocity
-> 3. sent to the 
-appropriate Paper server. 
+> 3. sent to the appropriate Paper server. 
 >
 > If the player later moves from `Primary` to `Events`, Velocity handles the transfer. 
 > 
@@ -60,7 +51,7 @@ hardware, Apex provides hosted servers, network connectivity, technical support,
 
 ### The Network Dashboard
 
-![Dashboard example](../../assets/images/developer-training/Server_Control_Panel.png) { width="320" }
+![Dashboard example](../../assets/images/developer-training/Server_Control_Panel.png){ width="320" }
 
 The dashboard lists the servers your Apex account can access. Select the correct server before taking any action. 
 Issuing a console command, uploading a file, restarting a server, or changing a scheduled task acts on the selected server. 
@@ -125,9 +116,9 @@ Resource graphs below the console show CPU and memory usage; they can indicate u
     Logs, command output, and panel records can expose player information or internal infrastructure. 
     Do not post them in public channels. Use approved staff communication and redact credentials or private information.
 
-### Server Configuration:
+### Server Configuration
 
-![Server Configuration options](../../assets/images/developer-training/apex-configuration.png){ width="320" }
+![Server Configuration options](../../assets/images/developer-training/apex_configuration.png){ width="320" }
 
 | Option | Purpose                                                                                                                                                                                     |
 | --- |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -142,7 +133,7 @@ changes without a Developer present.
 
 ### File Management & Backups
 
-![File Management & Backups options](../../assets/images/developer-training/apex-files.png){ width="320" }
+![File Management & Backups options](../../assets/images/developer-training/apex_files.png){ width="320" }
 
 Most changes Developers make involve editing, modifying, moving, and deleting server files (i.e. configuration files, plugin `.jar` files, logs, and other server files).
 This section is especially important because mistakes here can
@@ -169,7 +160,7 @@ previously needed Apex support to recover additional files, but recovery is not 
 
 ### Network & Databases
 
-![Network & Databases options](../../assets/images/developer-training/apex-network.png){ width="320" }
+![Network & Databases options](../../assets/images/developer-training/apex_network.png){ width="320" }
 
 | Option | Purpose |
 | --- | --- |
@@ -185,7 +176,7 @@ Databases, SQL, and database management through [phpMyAdmin](../../tools/phpmyad
 
 ### Support & Monetization
 
-![Support & Monetization options](../../assets/images/developer-training/apex-support.png){ width="320" }
+![Support & Monetization options](../../assets/images/developer-training/apex_support.png){ width="320" }
 
 | Option | Purpose |
 | --- | --- |
@@ -204,8 +195,6 @@ unrestricted permission to make changes. Confirm the server and intended impact 
 actions, production plugin changes, and restores with the Server Lead. Protect private information in logs and maintain records of changes.
  
 ---
-
-## Velocity: The Network's Entry Point
 
 ## Velocity: The Network's Entry Point
 
@@ -380,7 +369,7 @@ detailed compatibility checks come in [Module 2 · Plugin Management](mod2.md){ 
 
 ### Java Edition: ViaVersion
 
-ERRSA MC uses a plugin called [ViaVersion](https://viaversion.com/) on the Velocity proxy server. It allows supported 
+ERRSA MC uses a plugin called [ViaVersion](../../plugins/i) on the Velocity proxy server. It allows supported 
 newer Minecraft Java Edition clients to connect to an older Java Edition server by translating network packets between versions.
 
 For example, a server running Minecraft 1.18.2 could allow a player using Minecraft 1.21.11 to connect, provided the installed 
@@ -413,7 +402,7 @@ resources, and who has approved it.
 
 !!! danger "Access is not authorization"
     A Developer's technical permissions may allow broad changes, but production actions still require judgment and the 
-    approvals defined by ERRSA leadership. Protect credentials, document approved changes, and stop to ask when the impact is uncertain.
+    approvals defined by the Server Lead. Protect credentials, document approved changes, and stop to ask when the impact is uncertain.
 
 ---
 

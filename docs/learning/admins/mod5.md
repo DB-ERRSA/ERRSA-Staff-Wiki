@@ -171,15 +171,6 @@ You can still help by collecting symptoms, preserving evidence, and coordinating
 
 ---
 
-## Check Your Understanding
-
-Two players in Survival report block delays, but another player reports only low FPS. You run `/spark tps` and see low TPS. What should you record, and what should you avoid doing?
-
-??? tip "Suggested approach"
-    Record the affected server, time, TPS/MSPT readings, and what players experienced. The low FPS may be a separate client problem. Escalate with those findings instead of randomly clearing entities or restarting the server.
-
----
-
 <nav class="handbook-next" aria-label="Continue reading">
   <a href="../mod6/">
     <span class="handbook-next__copy"><small>Next section</small><strong>Module 6 · Claims, Worlds & Player Management</strong><span>Learn how claims, plots, and protected worlds affect player issues.</span></span>

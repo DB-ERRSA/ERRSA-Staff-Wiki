@@ -25,7 +25,7 @@ The lessons below are called **Stages 1–11**.
 5. **Advance:** Move on after satisfying the completion requirements.
 
 !!! tip "Competency matters more than hours"
-The times below are planning estimates for beginners, not deadlines. If you already know a subject, demonstrate the completion requirements rather than repeating introductory exercises unnecessarily.
+  The times below are planning estimates for beginners, not deadlines. If you already know a subject, demonstrate the completion requirements rather than repeating introductory exercises unnecessarily.
 
 ### Curriculum Overview
 
@@ -285,8 +285,8 @@ and avoids unnecessary coupling between plugins.
 **Submit:** Integration code and test results both **with** and **without** the optional dependency.
 
 !!! warning "Cross-server communication"
-Network messages and integrations can cross security boundaries. Never trust client-originated or
-unverified messages as though they came from the proxy. More detailed integration architecture belongs in [Module 4](mod4.md){ data-preview }.
+  Network messages and integrations can cross security boundaries. Never trust client-originated or
+  unverified messages as though they came from the proxy. More detailed integration architecture belongs in [Module 4](mod4.md){ data-preview }.
 
 ### Stage 9 — Databases & Advanced Systems
 
@@ -319,8 +319,8 @@ handled safely, and credentials never enter Git history.
 **Submit:** Database schema, safe sample configuration without real credentials, and evidence of restart and failure testing.
 
 !!! danger "Use practice credentials and isolated databases"
-Never connect practice plugins to ERRSA's production databases, live verification systems, payment
-workflows, or other real user data. [Module 4](mod4.md){ data-preview } covers ERRSA's external tools and services in greater detail.
+  Never connect practice plugins to ERRSA's production databases, live verification systems, payment
+  workflows, or other real user data. [Module 4](mod4.md){ data-preview } covers ERRSA's external tools and services in greater detail.
 
 ### Stage 10 — Testing, Security & Release Workflow
 
@@ -351,9 +351,9 @@ and the release process can be followed by another developer.
 **Submit:** CI workflow, test results, a draft release, and complete installation documentation.
 
 !!! info "Module 8 covers ERRSA's Git workflow"
-This stage gives you practical experience with branches, pull requests, and releases.
-Follow [**Module 8 · Documentation & Version Control**](mod8.md){ data-preview }for the team's official repository
-practices, review requirements, versioning, and deployment workflow.
+  This stage gives you practical experience with branches, pull requests, and releases.
+  Follow [**Module 8 · Documentation & Version Control**](mod8.md){ data-preview }for the team's official repository
+  practices, review requirements, versioning, and deployment workflow.
 
 ### Stage 11 — Final ERRSA Plugin Project
 
@@ -393,8 +393,8 @@ Be prepared to explain the architecture, dependencies, security choices, and any
 | **Total** | **100%** |
 
 !!! success "Completing the learning path"
-Finishing the capstone demonstrates a foundation in Paper plugin development. It does not automatically
-grant authorization to deploy changes or modify every ERRSA system. Production responsibilities and access
-remain subject to staff leadership and review.
+  Finishing the capstone demonstrates a foundation in Paper plugin development. It does not automatically
+  grant authorization to deploy changes or modify every ERRSA system. Production responsibilities and access
+  remain subject to staff leadership and review.
 
 ---

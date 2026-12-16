@@ -4,7 +4,7 @@ tags:
 - SERVER LEAD
 ---
 
-# Documentation & Version Control
+# Module 8 · Documentation & Version Control
 
 Documentation and version control are among the most important responsibilities of a Developer. You have likely already 
 heard this, and it will not be your last time:
@@ -257,7 +257,7 @@ is best maintained.
 | Staff Wiki | ERRSA-specific functionality, staff operations, and references to technical documentation. |
 | GitHub | Source code, version history, release files, and technical documentation. |
 | Server Changelog | Documented updates to ERRSA MC. |
-| Discord Staff Bot | Historical records of issues, investigations, and operational decisions. |
+| Discord Staff Bot | Historical records of technical issues, player administrative actions, and operational decisions. |
 
 Documentation should complement other documentation rather than unnecessarily duplicate it. Where information is 
 already maintained elsewhere, provide a reference to it.
@@ -265,15 +265,6 @@ already maintained elsewhere, provide a reference to it.
 ---
 
 ## Resources
-
-### ERRSA Documentation
-
-- [ERRSA GitHub Organization](https://github.com/DB-ERRSA)
-- [GitHub Tool Page](../../tools/github/index.md){ data-preview }
-- [Staff Handbook · Server Versions](../../documentation/server-version.md){ data-preview }
-- [Staff Handbook · Staff Actions & Records](../../documentation/logging-documentation.md){ data-preview }
-- [Plugin Page Template](../../plugins/template.md){ data-preview }
-- [Server Changelog](../../changelog/releases.md){ data-preview }
 
 ### External Resources
 

@@ -40,12 +40,12 @@ For example:
 
 | Plugin | Purpose |
 | --- | --- |
-| EssentialsX | Provides common server commands and utilities. |
-| GriefPrevention | Protects player claims and helps prevent griefing. |
-| LuckPerms | Manages groups and permission assignments. |
-| Multiverse-Core | Allows multiple worlds to exist on a Paper server. |
-| Geyser | Translates Bedrock protocol traffic for Java-based servers. |
-| ERRSA-MC-Core | Provides custom functionality developed for ERRSA. |
+| [EssentialsX](../../plugins/server-and-infrastructure/essentials.md){ data-preview } | Provides common server commands and utilities. |
+| [GriefPrevention](../../plugins/permissions-and-moderation/griefprevention.md){ data-preview } | Protects player claims and helps prevent griefing. |
+| [LuckPerms](../../plugins/permissions-and-moderation/luckperms.md){ data-preview } | Manages groups and permission assignments. |
+| [Multiverse-Core](../../plugins/worlds-and-building/multiverse-core.md){ data-preview } | Allows multiple worlds to exist on a Paper server. |
+| [Geyser](../../plugins/server-and-infrastructure/geyser-spigot.md){ data-preview } | Translates Bedrock protocol traffic for Java-based servers. |
+| [ERRSA-MC-Core](../../plugins/server-and-infrastructure/errsa-mc-core.md){ data-preview } | Provides custom functionality developed for ERRSA. |
 
 Some plugins operate independently, while others depend on additional plugins, shared services, 
 databases, or network communication.
@@ -58,7 +58,7 @@ A plugin will commonly involve several types of files.
 
 | File or folder | Purpose |
 | --- | --- |
-| `plugins/PluginName.jar` | Contains the compiled plugin code. |
+| `plugins/PluginName.jar` | Contains the compiled plugin configuration files, supporting code, and other resources. |
 | `plugins/PluginName/config.yml` | Contains configurable settings, if provided. |
 | `plugins/PluginName/` | May contain additional configuration, data, or generated files. |
 | External database | May store information outside the server's file system. |
@@ -697,7 +697,7 @@ A typical installation on a Paper server involves:
 Velocity plugins follow a similar general process but must use compatible Velocity builds and their own documentation.
 
 !!! info "One server does not represent the whole network"
-    Installing a plugin on the Primary backend does not automatically install it on Events, Testing, or Velocity.
+    Installing a plugin on the `Primary` Sever does not automatically install it on `Events`, `Testing`, or `Proxy` Servers.
 
     Confirm exactly where each component needs to operate.
 
@@ -848,7 +848,7 @@ A rollback plan must account for any data migration or irreversible changes.
 
 ERRSA maintains a separate `Testing` Server to test changes before introducing them to the `Primary` Server.
 
-As explained in [Module 1 · Server Architecture](mod1.md){ data-preview }, the Testing server is intended to provide a controlled environment for evaluating changes.
+As explained in [Module 1 · Server Architecture](mod1.md){ data-preview }, the `Testing` Servers is intended to provide a controlled environment for evaluating changes.
 
 Testing is especially important because ERRSA operates multiple interconnected systems.
 
@@ -878,7 +878,7 @@ Important considerations include:
 - External integrations.
 - Permission behavior.
 
-However, the Testing server must remain appropriately isolated from production.
+However, the `Testing` Server must remain appropriately isolated from production.
 
 !!! danger "Testing isolation"
     A test environment should not unintentionally modify live player data, production databases, or external services.
@@ -965,9 +965,15 @@ Proceed only if the Server Lead agrees the proposal is worth exploring.
 
 ### Step 5: Research Implementation Options
 
-Explain the available options, expected benefits, and potential risks to the Server Leads.
+Research potential plugins or custom development approaches that could satisfy the proposed feature.
 
-Only proceed with the approved solution.
+Consider compatibility, dependencies, configuration options, and potential conflicts with existing server systems.
+
+### Step 6: Present the Recommendation
+
+Present the available options, expected benefits, potential risks, and your technical recommendation to the Server Lead.
+
+Proceed with implementation once the Server Lead has determined how to move forward.
 
 !!! tip "Think beyond whether something works"
     A Developer's responsibility is not limited to making software function.

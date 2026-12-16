@@ -78,13 +78,6 @@ Use the ERRSA [InvSee++ plugin reference](../../plugins/permissions-and-moderati
 
 Document the reported items, what logs and inventory inspection established, whether originals were found, the approved restoration method, who made the change, and whether anything remains disputed. Never use `/give` or `/item` merely to estimate compensation.
 
-## Check Your Understanding
-
-A player reports a lost enchanted shulker, but the log only proves one shulker was removed. What can you restore immediately?
-
-??? tip "Suggested approach"
-    Nothing beyond what the evidence and approved recovery procedure justify. First establish whether the original can be located and whether its contents can be independently verified. Escalate custom-data reconstruction instead of guessing.
-
 ---
 
 <nav class="handbook-next" aria-label="Continue reading">

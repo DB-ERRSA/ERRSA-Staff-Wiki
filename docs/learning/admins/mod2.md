@@ -206,15 +206,6 @@ Document the sources checked, findings, uncertainty, and any further work in the
 
 ---
 
-## Check Your Understanding
-
-A player reports stolen items, but you only know which chest was affected and approximately when. Where would you start, and what would you check before calling it theft?
-
-??? tip "Suggested approach"
-    Go to the reported chest, run `/co i`, and **right-click that exact chest** to read its Container Transactions. Check the time, account, item, quantity, and any removals. If there are more pages, use the clickable arrows or `/co l <page#>`; turn the inspector off when finished. If you need to filter by time or search nearby containers, use `/co lookup t:2h r:10 a:container` while standing near the chest, then confirm the coordinates belong to the correct container. Finally, check who was allowed to use it before treating the removal as theft.
-
----
-
 <nav class="handbook-next" aria-label="Continue reading">
   <a href="../mod3/">
     <span class="handbook-next__copy"><small>Next section</small><strong>Module 3 · Land & Build Restoration</strong><span>Learn how to restore verified damaged builds without affecting nearby legitimate work.</span></span>

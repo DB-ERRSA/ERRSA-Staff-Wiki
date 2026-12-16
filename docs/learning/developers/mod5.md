@@ -124,8 +124,8 @@ Remember that ERRSA MC is made up of many interconnected systems. A solution tha
 
 Once a solution has been implemented, verify that the issue has been resolved and monitor for any unintended behavior.
 
-!!!warning "Always keep the Server Leads updated"
-    Being assigned to a troubleshooting task does not give the power to decide if or which solution should be implemented in order to fix the issue. Always keep the Server Leads updated and make changes when given authorization.
+!!! warning "Keep the Server Lead informed"
+    Being assigned to a troubleshooting task does not automatically authorize you to implement a solution. Keep the Server Lead informed of your findings and proposed changes.
 
 ---
 

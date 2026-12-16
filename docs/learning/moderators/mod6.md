@@ -189,7 +189,7 @@ Before closing your incident, check: Is the history reviewed? Are factual claims
 
 ---
 
-!!! success "Moderator section complete"
+!!! success "Moderator Learning Modules complete"
     You have completed the core Moderator learning section. Continue using Staff Documentation for policy, and Plugin, Tool, and Troubleshooting references as needed.
 
 ---

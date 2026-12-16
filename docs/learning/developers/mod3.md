@@ -33,8 +33,6 @@ up to date in ERRSA's GitHub organization.
 ### Core Systems and Integrations
 
 === "ERRSA-MC-Core"
-
-    [Plugin documentation](../../plugins/server-and-infrastructure/errsa-mc-core.md){ data-preview }
  
     **Purpose:** Combines smaller ERRSA-specific functions into a shared plugin instead of maintaining many separate 
     plugins for simple features.
@@ -46,8 +44,6 @@ up to date in ERRSA's GitHub organization.
     **References:** [ERRSA-MC-Core documentation](https://github.com/DB-ERRSA/ERRSAMCCore)
 
 === "PlayerInitialization"
-
-    [Plugin documentation](../../plugins/server-and-infrastructure/playerinitialization.md){ data-preview }
  
     **Purpose:** Supports the player verification process, including the ability to associate a player with a student 
     identity when required for conduct-related cases.
@@ -57,8 +53,6 @@ up to date in ERRSA's GitHub organization.
     **Reference:** [Module 6 · PlayerInitialization](mod6.md){ data-preview }
 
 === "EventBridge"
-
-    [Plugin documentation](../../plugins/server-and-infrastructure/eventbridge.md){ data-preview }
  
     **Purpose:** Simplifies network access and event management for ERRSA MC staff.
  
@@ -67,8 +61,6 @@ up to date in ERRSA's GitHub organization.
     **References:** [EventBridge documentation](https://github.com/DB-ERRSA/EventBridge)
 
 === "VIPBridge"
-
-    [Plugin documentation](../../plugins/server-and-infrastructure/vipbridge.md){ data-preview }
  
     **Purpose:** Automates VIP-related perks and purchase workflows.
  
@@ -80,8 +72,6 @@ up to date in ERRSA's GitHub organization.
 ### Gameplay and Progression
 
 === "Rank Progression"
-
-    [Plugin documentation](../../plugins/gameplay-and-progression/rank-progression.md){ data-preview }
  
     **Purpose:** Encourages longer-term participation through playtime-based progression.
  
@@ -90,8 +80,6 @@ up to date in ERRSA's GitHub organization.
     **References:** [Rank Progression documentation](../../plugins/gameplay-and-progression/rank-progression.md){ data-preview }
 
 === "Guilds"
-
-    [Plugin documentation](../../plugins/gameplay-and-progression/guilds.md){ data-preview }
  
     **Purpose:** Encourages players to collaborate and participate in community activities.
  
@@ -100,8 +88,6 @@ up to date in ERRSA's GitHub organization.
     **References:** [Guilds documentation](https://github.com/DB-ERRSA/Guilds)
 
 === "PlayerQuests"
-
-    [Plugin documentation](../../plugins/gameplay-and-progression/playerquests.md){ data-preview }
  
     **Purpose:** Allows players to offer in-game currency in exchange for tasks completed by other players.
  
@@ -111,8 +97,6 @@ up to date in ERRSA's GitHub organization.
     **References:** [PlayerQuests documentation](https://github.com/DB-ERRSA/PlayerQuests)
 
 === "BannerBuilder"
-
-    [Plugin documentation](../../plugins/gameplay-and-progression/bannerbuilder.md){ data-preview }
  
     **Purpose:** Extends banner customization beyond vanilla limits.
  
@@ -145,7 +129,7 @@ to production.
 2. **Coordinate.** Confirm scope, priorities, and any required Server Lead approval.
 3. **Research.** Read the existing code, documentation, logs, and relevant APIs.
 4. **Make a focused change.** Work in a Git branch (a separate line of changes) and avoid changing unrelated features.
-5. **Build and test.** Coordinate access and use of the shared `Testing` Server with the Server Lead.
+5. **Build and test.** Build the project and test its functionality in a local development environment. Coordinate with the Server Lead when using the shared `Testing` Server.
 6. **Review.** Document what changed, testing results, and possible risks.
 7. **Release and document.** Follow the approved deployment process and update technical and player-facing documentation.
 
@@ -255,7 +239,7 @@ to use other dedicated learning resources if they suit you better.
 
 ## Transitioning to ERRSA Development
 
-Once you can demonstrate the necessary programming skills, begin with smaller supervised tasks in an
+Once you can demonstrate the necessary programming skills, begin with smaller supervised tasks in an existing ERRSA-owned repository.
 
 A sensible progression is:
 
@@ -274,20 +258,16 @@ working JAR once.
 
 ## Resources
 
-### Custom Plugin Documentation
-
-- [ERRSA-MC-Core documentation](../../plugins/server-and-infrastructure/errsa-mc-core.md){ data-preview }
-- [PlayerInitialization documentation](../../plugins/server-and-infrastructure/playerinitialization.md){ data-preview }
-- [VIPBridge documentation](../../plugins/server-and-infrastructure/vipbridge.md){ data-preview }
-
 ### External Development Resources
 
 - [IntelliJ IDEA Documentation](https://www.jetbrains.com/help/idea/)
 - [Gradle User Manual](https://docs.gradle.org/current/userguide/userguide.html)
+- [Maven](https://maven.apache.org/guides/)
 - [PaperMC Plugin Development](https://docs.papermc.io/paper/dev/)
 - [PaperMC Velocity Development](https://docs.papermc.io/velocity/dev/)
 - [GitHub Skills](https://skills.github.com/)
 - [GitHub Actions Documentation](https://docs.github.com/en/actions)
+- [Udemy Plugin Development Course](https://www.udemy.com/share/101Xs23@Iqtpo6lM4HsDyURdDU4GQJZil8AtcSvQRTq3N1Ml1GqyVHoZsoN07XuNTmi_lOk3lQ==/)
 
 ### Learning & Courses
 
@@ -302,7 +282,7 @@ maintaining any code you submit, including AI-generated code.
 
 <nav class="handbook-next" aria-label="Continue reading">
   <a href="../mod4/">
-    <span class="handbook-next__copy"><small>Next section</small><strong>Module 4 · External Tools</strong>
+    <span class="handbook-next__copy"><small>Next section</small><strong>Module 4 · External Tools & Integrations</strong>
     <span>Learn how ERRSA plugins communicate with databases, Discord, APIs, and other systems.</span></span>
     <span class="handbook-next__arrow" aria-hidden="true">→</span>
   </a>

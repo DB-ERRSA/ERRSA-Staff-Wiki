@@ -141,15 +141,6 @@ An approved event, staff WorldEdit mistake, or plugin problem can also require a
 
 Record the report, evidence, exact world/region, CoreProtect filters, preview decision, approval, actual changes, and unresolved questions in the incident record. Verify nearby legitimate builds were not altered.
 
-## Check Your Understanding
-
-A verified griefing report includes nearby legitimate construction by the same player. Your first rollback preview selects both. Should you apply it?
-
-??? tip "Suggested approach"
-    No. Use `/co cancel`, narrow the query and preview again, and seek a second review if you still cannot isolate the damage. Never apply a preview that includes legitimate work.
-
----
-
 <nav class="handbook-next" aria-label="Continue reading">
   <a href="../mod4/">
     <span class="handbook-next__copy"><small>Next section</small><strong>Module 4 · Item & Inventory Recovery</strong><span>Learn how to verify missing items without duplicating property.</span></span>

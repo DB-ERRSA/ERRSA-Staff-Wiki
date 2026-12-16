@@ -60,7 +60,7 @@ Moderator training already explains ordinary warnings, temporary punishments, an
 When an investigation spans several players or staff members, use `/staff case` to find or create the shared case. 
 Link separate Player logs and approved communications, assign ownership, and use case notes for handoffs. Preserve each
 original record and use the case overview to coordinate outstanding work. 
-See [Moderator Module 6](../moderators/mod6.md#case-management-and-related-records){ data-preview } for the workflow.
+See [Moderator Module 6 · Moderation Records & Disciplinary Actions](../moderators/mod6.md#case-references-and-related-records){ data-preview } for the workflow.
 
 ### EssentialsX: Main Admin Commands
 
@@ -132,15 +132,6 @@ For example, two theft reports might look similar, but one could involve a share
 **Example: An escalated theft report.** A Moderator forwards a theft report with a location and approximate time but no proof of the accused player's involvement. Review the claim, available logs, and involved players' statements before deciding whether theft occurred. Do not ban based only on the reporter's confidence.
 
 Keep one primary Player record updated with the findings and decision. The [Staff Actions & Records](../../documentation/logging-documentation.md){ data-preview } section explains what belongs in the record.
-
----
-
-## Check Your Understanding
-
-A Moderator reports a player for cheating after one Themis alert. No video, exploit report, or other relevant behavior has been verified. Should you immediately issue a ban or jail?
-
-??? tip "Suggested approach"
-    Start by checking the alert and gathering context. Do not treat it as proof of guilt. If evidence identifies a specific suspect and containment becomes appropriate under Section 3.2.6, follow the procedure and document it; involve the Server Lead when the threshold is unclear.
 
 ---
 

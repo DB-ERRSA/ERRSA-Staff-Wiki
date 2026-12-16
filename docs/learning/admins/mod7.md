@@ -122,23 +122,14 @@ Use `/staff log` and `/staff search` in Discord to maintain the relevant **Playe
 
 For major incidents involving multiple records, use `/staff case` to coordinate ownership, related logs and handoffs.
 Review the case Activity and Linked Records before closing, and document the resolution. 
-See [Moderator Module 6](../moderators/mod6.md#case-management-and-related-records){ data-preview }.
+See [Moderator Module 6 · Moderation Records & Disciplinary Actions](../moderators/mod6.md#case-references-and-related-records){ data-preview }.
 
 !!! example "A network-wide problem"
     Players report that they cannot join the network, but there is no evidence yet of a player-caused incident. First establish which servers are unreachable and notify a Developer. Record the symptoms and help with approved communications. Do not accuse players, issue bans, or reset anything without evidence connecting it to the outage.
 
 ---
 
-## Check Your Understanding
-
-Several players report identical unusual items appearing after a possible duplication exploit. What should happen first: clear their inventories, publish the suspected method, or preserve evidence and coordinate containment?
-
-??? tip "Suggested approach"
-    Preserve reliable evidence, identify the affected players and worlds, and notify a Developer or Server Lead. Do not wipe inventories, publish the method, or attempt a network-wide fix on your own.
-
----
-
-!!! success "You finished Admin Training!"
+!!! success "Admin Learning Modules complete"
     Congratulations on completing all seven modules! You have made it through the reading. Now it is time to prove you can put it into practice. Head to the [Admin Assessment](../assessments/admin.md){ data-preview } under **Learning → Assessments** to work through realistic staff situations. Yes, there is a test. No, you cannot skip it!
 
 ---
