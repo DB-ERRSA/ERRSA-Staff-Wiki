@@ -31,7 +31,7 @@ Together, these three components create an automated registration process that r
 
 The registration process begins when a player first joins the server.
 
-The PlayerInitialization plugin checks the player's assigned permission group (covered further in [Module 7 · Permission Management](mod7.md)). If the player has the `default` group, they have not yet completed registration, and the plugin begins the registration process. Players with any other assigned group are assumed to have already registered and are allowed to continue normally.
+The PlayerInitialization plugin checks the player's assigned permission group (covered further in [Module 7 · Permission Management](mod7.md){ data-preview }). If the player has the `default` group, they have not yet completed registration, and the plugin begins the registration process. Players with any other assigned group are assumed to have already registered and are allowed to continue normally.
 
 ### Registration world
 

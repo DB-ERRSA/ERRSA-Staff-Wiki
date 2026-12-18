@@ -267,7 +267,6 @@ working JAR once.
 - [PaperMC Velocity Development](https://docs.papermc.io/velocity/dev/)
 - [GitHub Skills](https://skills.github.com/)
 - [GitHub Actions Documentation](https://docs.github.com/en/actions)
-- [Udemy Plugin Development Course](https://www.udemy.com/share/101Xs23@Iqtpo6lM4HsDyURdDU4GQJZil8AtcSvQRTq3N1Ml1GqyVHoZsoN07XuNTmi_lOk3lQ==/)
 
 ### Learning & Courses
 
@@ -276,6 +275,7 @@ but it cannot replace understanding programming fundamentals. You are responsibl
 maintaining any code you submit, including AI-generated code.
 
 - [Optional ERRSA Plugin Development Learning Path](plugin-development-learning-path.md){ data-preview }
+- [Udemy Plugin Development Course](https://www.udemy.com/share/101Xs23@Iqtpo6lM4HsDyURdDU4GQJZil8AtcSvQRTq3N1Ml1GqyVHoZsoN07XuNTmi_lOk3lQ==/)
 - [Dev.java — Learn Java](https://dev.java/learn/)
 
 ---

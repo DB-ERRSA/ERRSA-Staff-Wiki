@@ -21,7 +21,7 @@ are covered in later modules.
 ERRSA uses four hosted server instances: one Velocity proxy server and three Paper servers. A server instance is a separately
 managed running service with its own configuration, files, and console. Multiple Minecraft worlds can exist inside one Paper server.
 
-![Velocity Proxy Example](../../assets/images/developer-training/Velocity_Proxy.png){ width="320" }
+![Velocity Proxy Example](../../assets/images/developer-training/Velocity_Proxy.png){ width="500" }
 
 | Server | Software | Main purpose                                                                                                  |
 | --- | --- |---------------------------------------------------------------------------------------------------------------|
@@ -51,7 +51,7 @@ hardware, Apex provides hosted servers, network connectivity, technical support,
 
 ### The Network Dashboard
 
-![Dashboard example](../../assets/images/developer-training/Server_Control_Panel.png){ width="320" }
+![Dashboard example](../../assets/images/developer-training/Server_Control_Panel.png){ width="1000" }
 
 The dashboard lists the servers your Apex account can access. Select the correct server before taking any action. 
 Issuing a console command, uploading a file, restarting a server, or changing a scheduled task acts on the selected server. 
@@ -66,7 +66,7 @@ Packages and locations may change.
 Selecting a server opens its dedicated control panel. Its main screen provides a status overview, common controls, 
 and server settings.
 
-![Server panel Example](../../assets/images/developer-training/Server_Panel.png){ width="320" }
+![Server panel Example](../../assets/images/developer-training/Server_Panel.png){ width="1000" }
 
 | Panel item | What it means                                                                                                      |
 | --- |--------------------------------------------------------------------------------------------------------------------|
