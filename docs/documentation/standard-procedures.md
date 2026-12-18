@@ -186,13 +186,27 @@ Use these procedures to respond consistently to player reports and server incide
 
     - Continue the investigation, speak with involved players directly for their side of the story, and put evidence together to determine the full picture.
 
+    - **Minor Offense** → Non-game-breaking cheating, hacking, or exploiting that provides a limited unfair advantage with minimal impact on other players, the server economy, or normal gameplay.
+
+    - **Major Offense** → Cheating, hacking, or exploiting that provides a substantial unfair advantage, significantly disrupts gameplay, compromises the server economy, or negatively impacts other players on a significant scale.
+
     - Issue a temporary ban to any players found guilty and send formal communications following [Section 4.3](logging-documentation.md#43-send-a-disciplinary-action-notice){ data-preview }.
 
-        - First offense, 1 week
+        - **Minor Offense:**
 
-        - Second offense, 1 month
+            - First offense, 24 hour 
 
-        - Third offense, permanent
+            - Second offense, 1 week 
+
+            - Third offense, permanent
+
+        - **Major Offense:**
+
+            - First offense, 1 week 
+
+            - Second offense, 1 month
+
+            - Third offense, permanent
 
     !!! warning "Repeated Offenses"
         Only prior mutes or bans under this category advance the listed durations; warnings do not. **Example:** A prior language mute does not make first-time confirmed cheating a second ban offense. See [Repeated Offenses](#repeated-offenses){ data-preview }.
