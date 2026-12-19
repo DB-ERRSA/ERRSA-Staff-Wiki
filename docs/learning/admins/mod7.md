@@ -38,9 +38,6 @@ When a serious incident is discovered, focus on these steps:
 5. **Coordinate the response.** Clarify who is investigating, communicating with players, and performing technical work.
 6. **Track the outcome.** Maintain an incident record until recovery and follow-up are complete.
 
-!!! important "Containment is not the same as punishment"
-    Temporary containment must follow the [Admin jailing guidance](mod1.md#temporary-investigative-jailing){ data-preview }. Evidence and release requirements depend on the circumstances; containment does not establish guilt.
-
 ---
 
 ## Major Exploits & Economy Abuse
@@ -123,26 +120,23 @@ For the internal record, keep a timeline that includes:
 
 Use `/staff log` and `/staff search` in Discord to maintain the relevant **Player**, **Plugin**, or **General** records. Avoid duplicate records for the same issue; reference related records when different workstreams are necessary. See [Staff Actions & Records](../../documentation/logging-documentation.md#44-incident-records){ data-preview } for the authoritative process.
 
+For major incidents involving multiple records, use `/staff case` to coordinate ownership, related logs and handoffs.
+Review the case Activity and Linked Records before closing, and document the resolution. 
+See [Moderator Module 6 · Moderation Records & Disciplinary Actions](../moderators/mod6.md#case-references-and-related-records){ data-preview }.
+
 !!! example "A network-wide problem"
     Players report that they cannot join the network, but there is no evidence yet of a player-caused incident. First establish which servers are unreachable and notify a Developer. Record the symptoms and help with approved communications. Do not accuse players, issue bans, or reset anything without evidence connecting it to the outage.
 
 ---
 
-## Check Your Understanding
-
-Several players report identical unusual items appearing after a possible duplication exploit. What should happen first: clear their inventories, publish the suspected method, or preserve evidence and coordinate containment?
-
-??? tip "Suggested approach"
-    Preserve reliable evidence, identify the affected players and worlds, and notify a Developer or Server Lead. Do not wipe inventories, publish the method, or attempt a network-wide fix on your own.
+!!! success "Admin Learning Modules complete"
+    Congratulations on completing all seven modules! You have made it through the reading. Now it is time to prove you can put it into practice. Head to the [Admin Assessment](../assessments/admin.md){ data-preview } under **Learning → Assessments** to work through realistic staff situations. Yes, there is a test. No, you cannot skip it!
 
 ---
 
-!!! success "You finished Admin Training!"
-    Congratulations on completing all seven modules! You have made it through the reading. Now it is time to prove you can put it into practice. Head to the [Admin Assessment](../assessments/admin.md){ data-preview } under **Learning → Assessments** to work through realistic staff situations. Yes, there is a test. No, you cannot skip it!
-
-<nav class="handbook-next" aria-label="Continue reading">
+<nav class="handbook-next" aria-label="Continue to assessment">
   <a href="../../assessments/admin/">
-    <span class="handbook-next__copy"><small>Next section</small><strong>Admin Assessment</strong><span>Apply what you learned to five realistic staff situations.</span></span>
+    <span class="handbook-next__copy"><small>Next step</small><strong>Admin Assessment</strong><span>Review the assessment expectations and prepare to demonstrate your skills.</span></span>
     <span class="handbook-next__arrow" aria-hidden="true">→</span>
   </a>
 </nav>

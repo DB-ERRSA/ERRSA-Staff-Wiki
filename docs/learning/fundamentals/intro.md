@@ -29,9 +29,13 @@ More technical details of the server will be discussed in the [next module](mod1
 
 ## What staff are expected to understand?
 
-Staff are both guides and enforcers.
+Staff serve two primary roles within the community: **guides** and **enforcers**.
 
-As a staff member, you are both a **guide** and an **enforcer**. You should be familiar with the systems appropriate to your role so that you can answer questions, help players, and enforce server rules fairly and accurately.
+As a guide, you should understand the server's features, systems, and resources well enough to answer questions, help players navigate the experience, and point them in the right direction when they need assistance.
+
+As an enforcer, you are responsible for upholding server rules and maintaining a fair, welcoming environment. This means understanding the rules, recognizing when they apply, and responding to issues consistently and appropriately.
+
+The knowledge expected of you depends on your role. You are not expected to know everything, but you should be familiar with the systems and responsibilities relevant to your position, know where to find additional information, and recognize when an issue needs to be passed to someone with more experience or authority.
 
 ---
 

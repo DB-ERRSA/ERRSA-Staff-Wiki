@@ -50,6 +50,18 @@ You will learn the relevant commands in the modules where they are actually used
 !!! danger "Access is not authorization"
     Just because you have access to a command does not mean you can use it without a legitimate reason. A working command is not automatically an approved action. Creating items, moving players with `/sudo`, editing inventories, changing server state, or bypassing protection must have a legitimate staff purpose. Some available commands can cause serious damage when used outside the correct procedure.
 
+### Recommended Client-Side Mods
+
+Although not required, the following client-side mods can make investigations, evidence collection, and item inspections easier for Admins using Minecraft Java Edition.
+
+| Mod | Administrative Benefit |
+| --- | --- |
+| [ReplayMod](https://modrinth.com/mod/replaymod) | Records gameplay for later review, allowing staff to revisit incidents and collect evidence from different perspectives. |
+| [NBT Tooltip](https://modrinth.com/mod/nbttooltip) | Displays additional item data when advanced tooltips (`F3 + H`) are enabled, useful for investigating custom or suspicious items. |
+| [ShulkerBoxTooltip](https://modrinth.com/mod/shulkerboxtooltip) | Allows staff to preview the contents of shulker boxes without placing or opening them. |
+
+These mods supplement existing administrative tools but do not replace server-side records or established investigation procedures. Ensure that installed mods are compatible with your Minecraft version and comply with server rules.
+
 ---
 
 ## Escalating to the Right Role
@@ -87,7 +99,7 @@ By completing the seven modules, you should know:
 
 The [Documentation](../../documentation/index.md){ data-preview } section remains the authority for rules and procedures. These modules teach you how to apply them.
 
-Each module ends with a short knowledge check. After Module 7, continue to the [Admin Assessment](../assessments/admin.md){ data-preview }. The [Assessment Process](../assessments/process.md){ data-preview } explains supervised practice, the reviewer, and Server Lead approval. Completing training does not automatically grant a promotion or permission to perform independent restorations.
+After Module 7, continue to the [Admin Assessment](../assessments/admin.md){ data-preview }. The [Assessment Process](../assessments/process.md){ data-preview } explains supervised practice, the reviewer, and Server Lead approval. Completing training does not automatically grant a promotion or permission to perform independent restorations.
 
 !!! warning "Practice before changing live player data"
     Do not use player accounts or property to test commands. Before attempting independent rollback, inventory recovery, or similar high-impact actions, complete supervised practice and obtain any separate authorization the [Assessment Process](../assessments/process.md){ data-preview } requires. The CoreProtect screenshots in these modules show actual ERRSA tests; diagrams elsewhere may be illustrative.

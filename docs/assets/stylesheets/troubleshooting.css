@@ -99,3 +99,45 @@
   .md-typeset .trouble-wizard__footer .trouble-wizard__restart { transition: none; }
   .md-typeset .trouble-wizard__footer .trouble-wizard__restart:not(:disabled):hover { transform: none; }
 }
+
+/* Keep linked questions and local answers consistent across Material themes. */
+.md-typeset .trouble-wizard { scroll-margin-top: 6rem; }
+.md-typeset .trouble-wizard__footer[hidden] { display: none; }
+.md-typeset .trouble-wizard__eyebrow { text-transform: uppercase; }
+.md-typeset .trouble-wizard__progress { flex: none; }
+.md-typeset .trouble-wizard__content h2:focus { outline: none; }
+.md-typeset .trouble-answers a.trouble-answer { text-decoration: none; }
+.md-typeset .trouble-answer:focus-visible { outline: 2px solid var(--md-accent-fg-color); }
+.md-typeset .trouble-resources { display: flex; flex-wrap: wrap; gap: .4rem; margin: .9rem 0; }
+.md-typeset .trouble-resources a {
+  padding: .25rem .55rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .35rem;
+  font-size: .78rem;
+  font-weight: 600;
+}
+.md-typeset .trouble-resources a:is(:hover, :focus-visible) { border-color: currentColor; }
+@media (max-width: 480px) {
+  .md-typeset .trouble-wizard__top { flex-wrap: wrap; gap: .3rem; padding: .8rem 1rem; }
+  .md-typeset .trouble-wizard__footer { gap: .3rem; padding: .6rem; }
+  .md-typeset .trouble-wizard__footer button { font-size: .72rem; }
+}
+
+/* Shared reference and wizard content */
+.md-typeset :is(.trouble-case, .trouble-option) {scroll-margin-top:6rem; overflow-wrap:anywhere}
+.md-typeset .trouble-case {font-size:.81rem; margin:.55rem 0}
+.md-typeset .trouble-case summary {cursor:pointer}
+.md-typeset .trouble-option {border-top:1px solid var(--md-default-fg-color--lightest); padding-top:.35rem}
+.md-typeset .trouble-option:target {border-left:3px solid var(--md-accent-fg-color);padding-left:.75rem}
+.md-typeset .trouble-notes {background:var(--md-code-bg-color);border-radius:.5rem;padding:.4rem .9rem;margin:1rem 0 .5rem;overflow-wrap:anywhere}
+.md-typeset .trouble-notes p:last-child {margin-bottom:.45rem}
+.md-typeset .trouble-find {display:flex;align-items:center;gap:.75rem;margin:1rem 0}
+.md-typeset .trouble-find input {min-width:0;flex:1;background:var(--md-code-bg-color);color:inherit;padding:.65rem .8rem;border-radius:.4rem;border:1px solid var(--md-default-fg-color--lightest);font:inherit}
+.md-typeset .trouble-find span {font-size:.75rem}
+.md-typeset .trouble-wizard__progress {flex:0 1 auto;text-align:right}
+.md-typeset .trouble-wizard__content {overflow-wrap:anywhere;overflow-x:auto}
+.md-typeset :is(.trouble-wizard,.trouble-case,.trouble-find,.trouble-find ~ h3)[hidden] {display:none!important}
+.md-typeset :is(.trouble-case,.trouble-wizard) blockquote {color:inherit;border-inline-start:.18rem solid #eaa040;padding:.1rem 0 .1rem .75rem}
+.md-typeset :is(.trouble-case,.trouble-wizard) .further {font-weight:650}
+@media(min-width:720px) {.md-typeset .trouble-answers:has(>:nth-child(7)) {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px) {.md-typeset .trouble-wizard__progress {text-align:left}}

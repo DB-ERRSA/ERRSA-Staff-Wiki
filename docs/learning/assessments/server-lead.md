@@ -5,7 +5,16 @@ tags:
 
 # Server Lead Assessment
 
-Candidates complete this assessment as part of the [Server Lead selection process](../../documentation/6-staff-advancement-and-governance.md#64-server-lead-selection){ data-preview }. Passing an assessment does not replace the required election.
+!!! info "Assessment Guidelines"
+    These scenarios evaluate your understanding of the role and how you would approach real situations, not your ability to memorize commands or procedures. Use the wiki as a reference, explain your reasoning, and identify when you would seek additional help.
+
+    The questions below are not an exhaustive list of what may be asked. They are intended to provide a general idea of the topics and situations that may be covered during the assessment. Your reviewer may ask additional questions or explore other scenarios relevant to the role.
+
+    Complete the assessment through a discussion with the current Server Lead. Any practical exercises involving changes to the server, player data, or permissions must take place in an approved test environment or under authorized supervision.
+
+Candidates complete this assessment as part of the [Server Lead selection process](../../documentation/6-staff-advancement-and-governance.md#64-server-lead-selection){ data-preview }. Passing an assessment is only one part of the required election process.
+
+---
 
 ## 1. Staff Disagreement
 
@@ -23,4 +32,12 @@ A staff member requests unrestricted permissions for a specific task. Explain ho
 
 Describe how you would delegate work, support a struggling staff member, and prepare a handover for the next Server Lead.
 
-Results are reviewed and recorded privately under the [Assessment Process](process.md){ data-preview }.
+---
+
+## Assessment Completion
+
+Once you have worked through the scenarios, review any uncertain answers or practical exercises with your reviewer. The reviewer will evaluate your understanding, identify areas for improvement, and provide feedback within one week.
+
+Assessment results, feedback, and promotion decisions follow the [Assessment Process](process.md){ data-preview }. Completing an assessment or receiving a satisfactory result does not automatically grant a promotion or additional permissions.
+
+Continue referring to the wiki and applicable staff procedures whenever you need guidance. Knowing where to find the correct information and how to apply it is more important than memorizing it.

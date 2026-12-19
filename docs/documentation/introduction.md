@@ -58,7 +58,7 @@ The network consists of the following components:
 - **Events** — Runs Paper software and provides a separate environment for temporary events and activities.
 - **Backup** — Runs Paper software and provides a separate environment for development, testing, and troubleshooting.
 
-The network also uses [Geyser]("../plugins/server-and-infrastructure/geyser-spigot.md"){ data-preview } and [Floodgate]("../plugins/server-and-infrastructure/floodgate.md"){ data-preview } plugins to allow players using Minecraft Bedrock Edition to connect.
+The network also uses [Geyser](../plugins/server-and-infrastructure/geyser-spigot.md#purpose){ data-preview } and [Floodgate](../plugins/server-and-infrastructure/floodgate.md#what-is-floodgate){ data-preview } plugins to allow players using Minecraft Bedrock Edition to connect.
 
 Players connect through the network's public server address, which directs them to the Main server by default. The server browser allows players to move between available servers while remaining connected to the network.
 

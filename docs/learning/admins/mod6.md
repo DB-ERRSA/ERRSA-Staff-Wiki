@@ -137,15 +137,6 @@ For theft or griefing, use [Module 2](mod2.md){ data-preview } for the investiga
 
 ---
 
-## Check Your Understanding
-
-A player reports that their friend cannot open a chest in Survival. The claim owner has given the friend AccessTrust only. What would you recommend?
-
-??? tip "Suggested approach"
-    Explain that AccessTrust does not allow access to protected containers. The claim owner can grant `/containertrust <friend>` for the correct claim.
-
----
-
 <nav class="handbook-next" aria-label="Continue reading">
   <a href="../mod7/">
     <span class="handbook-next__copy"><small>Next section</small><strong>Module 7 · Handling Major Incidents</strong><span>Learn to contain serious issues and coordinate with the rest of the staff team.</span></span>

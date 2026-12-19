@@ -5,23 +5,36 @@ hide:
 
 # Troubleshooting
 
-Find the right guide based on **what is going wrong**. You do not need technical knowledge to get started.
-
-<div class="trouble-intro"><strong>How to use these guides</strong><span>1. Choose the issue below. &nbsp; 2. Answer a few simple questions. &nbsp; 3. Follow the suggested action or ask the right staff member for help.</span></div>
+Ask **“What was the last thing that worked?”** Pick the closest match for steps, references and who can help.
 
 ## Player help
 
 <div class="trouble-grid">
-<a class="trouble-tile" href="player-registration/"><span class="trouble-tile__eyebrow">INTERACTIVE GUIDE · NEW PLAYERS</span><strong>Player registration &amp; verification</strong><span>Player cannot join, is stuck in registration, cannot verify, or still lacks access.</span><span class="trouble-tile__link">Start troubleshooting →</span></a>
-<a class="trouble-tile trouble-tile--quiet" href="common-issues/"><span class="trouble-tile__eyebrow">REFERENCE</span><strong>Connection &amp; common issues (COMING SOON)</strong><span>General problems that do not involve registration. Detailed guides will be added here.</span><span class="trouble-tile__link">View topic →</span></a>
+<a class="trouble-tile" href="player-registration/"><span class="trouble-tile__eyebrow">NEW PLAYERS</span><strong>Player registration &amp; verification</strong><span>Help a new player accept the rules, verify their ERAU email or leave PlayerInit after approval.</span><span class="trouble-tile__link">Check registration →</span></a>
+<a class="trouble-tile" href="common-issues/"><span class="trouble-tile__eyebrow">JOINING &amp; GAMEPLAY</span><strong>Connection &amp; common issues</strong><span>Check Java or Bedrock login, kicks, lag, world transfers, missing items and gameplay problems.</span><span class="trouble-tile__link">Check a player issue →</span></a>
 </div>
 
 ## Staff & technical help
 
 <div class="trouble-grid">
-<a class="trouble-tile trouble-tile--quiet" href="permissions/"><span class="trouble-tile__eyebrow">REFERENCE</span><strong>Commands &amp; permissions (COMING SOON)</strong><span>Find where to start when access to a command or feature seems wrong.</span><span class="trouble-tile__link">View topic →</span></a>
-<a class="trouble-tile trouble-tile--quiet" href="plugin-issues/"><span class="trouble-tile__eyebrow">REFERENCE</span><strong>Plugins &amp; integrations  (COMING SOON)</strong><span>Technical problems that need investigation by staff with the right access.</span><span class="trouble-tile__link">View topic →</span></a>
+<a class="trouble-tile" href="permissions/"><span class="trouble-tile__eyebrow">PLAYER &amp; STAFF ACCESS</span><strong>Commands &amp; permissions</strong><span>Check missing commands, denied actions, world restrictions and unexpected access.</span><span class="trouble-tile__link">Check access →</span></a>
+<a class="trouble-tile" href="plugin-issues/"><span class="trouble-tile__eyebrow">PLUGINS &amp; SERVICES</span><strong>Plugins &amp; integrations</strong><span>Find the plugin or service behind a broken menu, missing Discord notification or console error.</span><span class="trouble-tile__link">Trace the failure →</span></a>
 </div>
 
-!!! tip "Can't find a guide?"
-    Ask another staff member or a Server Lead. Do not guess at a fix or change live configuration to experiment. [Staff actions & records](../documentation/logging-documentation.md) explains how to document an unresolved issue.
+!!! warning "Server down, data at risk or unexpected staff access?"
+    Alert a Developer or Server Lead immediately. Preserve what you saw and stop any action that could repeat the damage. Follow the [standard procedures](../documentation/standard-procedures.md#32-situation-specifics) and keep sensitive evidence in restricted staff channels.
+
+## Handoff checklist
+
+For an unresolved issue, send one clear example through the [staff chain of command](../documentation/staff-roles-responsibilities.md#21-chain-of-command). Omit private account details and redact screenshots. Use [Staff Actions & Records](../documentation/logging-documentation.md) for the incident record when needed.
+
+```text
+Player or service affected and scope:
+Edition and game version, if relevant:
+Server, world and location:
+Time and time zone:
+Last successful step:
+Expected result and actual message:
+Checks already tried and their results:
+Who is following up:
+```

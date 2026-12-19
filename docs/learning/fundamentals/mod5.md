@@ -131,7 +131,7 @@ You should now have a general understanding of:
 
 ---
 
-!!! success "Next steps"
+!!! success "Server Fundamentals complete"
     You are now ready to continue into the learning sections for your staff role. Remember, these modules are sequential and each section builds off of the last, so it's recommend to start with moderator.
 
 <nav class="handbook-next" aria-label="Continue reading">

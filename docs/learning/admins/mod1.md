@@ -46,28 +46,21 @@ Before deciding on a punishment:
 4. **Follow procedure.** Use [Section 3.2 of Standard Procedures](../../documentation/standard-procedures.md#32-situation-specifics){ data-preview } for the correct action and duration.
 5. **Document the decision.** Include the evidence, reasoning, staff involved, and any remaining work.
 
-In some cases, the first action is simply to stop ongoing harm while an investigation continues. For example, the cheating and theft procedures permit jailing suspects while evidence is reviewed. This is a temporary measure, not a finding of guilt.
-
 !!! warning "Do not punish based on an accusation alone"
     Reports, anticheat alerts, and suspicious inventories can justify an investigation. They do not by themselves establish that a player broke the rules.
-
-### Temporary Investigative Jailing
-
-Admins may jail a player when a specific, credible concern warrants immediate containment while a case is investigated. Use reasonable judgment, explain the reason, and do not treat jail as punishment or proof of a violation.
-
-- Verify what is known: observations, relevant logs, time, location, account, and alternative explanations. A report or single Themis alert alone is not grounds to jail.
-- When evidence is **not yet sufficient**, release the player within **one hour of the first jail**, or sooner once containment is no longer necessary. Re-jailing or switching staff does not restart the clock.
-- If verified evidence establishes the violation, determine whether continued containment is still needed and proceed under [Standard Procedures](../../documentation/standard-procedures.md#32-situation-specifics){ data-preview }. Jail does not replace the disciplinary decision or an appropriate temporary ban.
-- Review Moderator interventions promptly. For alleged cheating/exploits, investigate the alert and context rather than accepting an automated detection as a finding. Involve a Developer or Server Lead for serious technical incidents.
-- Document who authorized and issued the jail, the grounds, evidence, start time, applicable deadline, review outcome, and release. Unjail when no longer needed, including if the player has been banned, and verify release.
-
-When an Admin authorizes someone else to carry out a hold, the Admin remains responsible for explaining its purpose and arranging timely review. See [Moderator Module 1](../moderators/mod1.md#4-jailing){ data-preview } for the narrower Moderator authority.
 
 ---
 
 ## Admin Commands Used in Escalated Cases
 
 Moderator training already explains ordinary warnings, temporary punishments, and standard jail/release commands. Admins also have tools for authorized investigations and interventions; **having a command does not give permission to use it for an unrelated purpose**.
+
+## Organizing Escalated Cases
+
+When an investigation spans several players or staff members, use `/staff case` to find or create the shared case. 
+Link separate Player logs and approved communications, assign ownership, and use case notes for handoffs. Preserve each
+original record and use the case overview to coordinate outstanding work. 
+See [Moderator Module 6 · Moderation Records & Disciplinary Actions](../moderators/mod6.md#case-references-and-related-records){ data-preview } for the workflow.
 
 ### EssentialsX: Main Admin Commands
 
@@ -88,7 +81,7 @@ Other useful tools include `/vanish` for quiet observation and `/tp` for reachin
 
 ### Jailing and Release: Recap
 
-Moderator training covers the basic jail commands in [Module 1](../moderators/mod1.md#4-jailing){ data-preview }. Use the [Temporary Investigative Jailing](#temporary-investigative-jailing){ data-preview } guidance above to determine authority, review, and release.
+Moderator training covers the basic jail commands in [Module 1](../moderators/mod1.md#4-jailing){ data-preview }. 
 
 ??? question "Supervised practice: containment and release"
     With another Admin and a consenting test player, practice recording a mock jail decision, jailing, releasing, and verifying the final state. Explain which parts of the policy you would check in a real incident.
@@ -139,15 +132,6 @@ For example, two theft reports might look similar, but one could involve a share
 **Example: An escalated theft report.** A Moderator forwards a theft report with a location and approximate time but no proof of the accused player's involvement. Review the claim, available logs, and involved players' statements before deciding whether theft occurred. Do not ban based only on the reporter's confidence.
 
 Keep one primary Player record updated with the findings and decision. The [Staff Actions & Records](../../documentation/logging-documentation.md){ data-preview } section explains what belongs in the record.
-
----
-
-## Check Your Understanding
-
-A Moderator reports a player for cheating after one Themis alert. No video, exploit report, or other relevant behavior has been verified. Should you immediately issue a ban or jail?
-
-??? tip "Suggested approach"
-    Start by checking the alert and gathering context. Do not treat it as proof of guilt. If evidence identifies a specific suspect and containment becomes appropriate under Section 3.2.6, follow the procedure and document it; involve the Server Lead when the threshold is unclear.
 
 ---
 

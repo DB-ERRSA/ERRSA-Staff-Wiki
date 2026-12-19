@@ -29,8 +29,9 @@ A useful timeline separates three types of information:
 
 Work from the smallest relevant time window and location. Widen the search only when the evidence indicates that you should.
 
-!!! tip "Record times clearly"
-    Console events, plugin logs, and Discord reports may use different timestamps or time zones. Record the time zone when it matters so later staff members do not accidentally compare unrelated events.
+!!! tip "Recording Player Activity"
+    [ReplayMod](intro.md#recommended-client-side-mods){ data-preview } can be particularly useful when observing suspected misconduct. Consider enabling automatic recording so that unexpected incidents can be reviewed afterward.
+    Recordings are limited to information received by your client and should be considered alongside other available evidence.
 
 ---
 
@@ -202,15 +203,6 @@ Once enough information is available, distinguish between:
 ERRSA uses a "what most likely happened" approach for certain property disputes, but that does not mean inventing missing evidence or treating a suspicion as certainty.
 
 Document the sources checked, findings, uncertainty, and any further work in the existing Player record. If you need to restore anything, proceed to [Module 3](mod3.md){ data-preview } for land or [Module 4](mod4.md){ data-preview } for items after preserving the investigation results.
-
----
-
-## Check Your Understanding
-
-A player reports stolen items, but you only know which chest was affected and approximately when. Where would you start, and what would you check before calling it theft?
-
-??? tip "Suggested approach"
-    Go to the reported chest, run `/co i`, and **right-click that exact chest** to read its Container Transactions. Check the time, account, item, quantity, and any removals. If there are more pages, use the clickable arrows or `/co l <page#>`; turn the inspector off when finished. If you need to filter by time or search nearby containers, use `/co lookup t:2h r:10 a:container` while standing near the chest, then confirm the coordinates belong to the correct container. Finally, check who was allowed to use it before treating the removal as theft.
 
 ---
 
