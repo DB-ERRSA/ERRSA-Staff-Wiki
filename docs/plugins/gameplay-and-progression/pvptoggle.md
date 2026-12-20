@@ -1,8 +1,8 @@
 # PvPToggle
 
-<div class="errsa-plugin-role-tags md-tags" data-root="../../../assets/wiki-sync/" data-plugin="PvPToggle" data-server="survival" aria-live="polite"></div>
+<div class="errsa-plugin-role-tags md-tags" data-root="../../../assets/wiki-sync/" data-plugin="PVPToggle" data-server="survival" aria-live="polite"></div>
 
-<div class="errsa-plugin-status" data-root="../../../assets/wiki-sync/" data-plugin="PvPToggle" data-server="survival" aria-live="polite"></div>
+<div class="errsa-plugin-status" data-root="../../../assets/wiki-sync/" data-plugin="PVPToggle" data-server="survival" aria-live="polite"></div>
 
 ## What Is PvPToggle?
 
@@ -18,7 +18,7 @@ ERRSA uses opt-in PvP controls with cooldowns and protections.
 
     Commands, permissions, and staff access are populated from Wiki Sync.
 
-    <div class="errsa-plugin-commands" data-root="../../../assets/wiki-sync/" data-plugin="PvPToggle" data-server="survival" aria-live="polite">Loading synced commands…</div>
+    <div class="errsa-plugin-commands" data-root="../../../assets/wiki-sync/" data-plugin="PVPToggle" data-server="survival" aria-live="polite">Loading synced commands…</div>
 
 ---
 
@@ -56,7 +56,7 @@ ERRSA uses opt-in PvP controls with cooldowns and protections.
 
     Access is populated from the latest LuckPerms Wiki Sync snapshot.
 
-    <div class="errsa-plugin-permissions" data-root="../../../assets/wiki-sync/" data-plugin="PvPToggle" data-server="survival" aria-live="polite">Loading synced permissions…</div>
+    <div class="errsa-plugin-permissions" data-root="../../../assets/wiki-sync/" data-plugin="PVPToggle" data-server="survival" aria-live="polite">Loading synced permissions…</div>
 
 ---
 

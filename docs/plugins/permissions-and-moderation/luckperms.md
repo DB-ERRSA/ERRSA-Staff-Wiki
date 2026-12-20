@@ -4,13 +4,15 @@
 
 <div class="errsa-plugin-status" data-root="../../../assets/wiki-sync/" data-plugin="LuckPerms" data-server="survival" aria-live="polite"></div>
 
+**Primary Server · Paper** · [Proxy Server · LuckPerms](../proxy/luckperms.md)
+
 ## What Is LuckPerms?
 
 LuckPerms is the permission-management system that controls which players and staff groups can use plugin features and commands.
 
 ## ERRSA's Use
 
-ERRSA uses LuckPerms as the central source of staff and player permission assignments. The Staff Wiki also uses LuckPerms data from Wiki Sync to determine live role access on plugin pages.
+ERRSA uses LuckPerms as the central source of staff and player permission assignments. The Staff Wiki also uses LuckPerms data from Wiki Sync to display role access as of the last Primary startup. For a proxy command, check [LuckPerms on Velocity](../proxy/luckperms.md).
 
 
 ## Required By

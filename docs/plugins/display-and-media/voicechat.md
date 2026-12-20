@@ -4,6 +4,8 @@
 
 <div class="errsa-plugin-status" data-root="../../../assets/wiki-sync/" data-plugin="voicechat" data-server="survival" aria-live="polite"></div>
 
+**Primary Server · Paper** · [Proxy Server · Simple Voice Chat](../proxy/voicechat.md)
+
 ## What Is Simple Voice Chat?
 
 Simple Voice Chat adds proximity and group voice communication to Minecraft for players using the compatible client mod.

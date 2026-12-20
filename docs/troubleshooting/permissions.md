@@ -191,7 +191,7 @@ Record the username, rank or staff role, server, world, exact command, arguments
 
 **Developer Troubleshooting**
 
-- Verify which LuckPerms instance you are reviewing, especially when connecting to Test through Velocity. The proxy editor can point to live permissions.
+- Verify which [LuckPerms](../plugins/proxy/luckperms.md) instance you are reviewing, especially when connecting to Test through Velocity. The proxy editor can point to live permissions.
 - Review server and world contexts on group inheritance and nodes. Check direct grants, inherited access and explicit denials.
 - Compare effective permissions across environments. Use LuckPerms verbose logging to identify failed checks.
 

@@ -1,6 +1,6 @@
 (function () {
   const scriptUrl = document.currentScript && document.currentScript.src;
-  const metadataUrl = new URL('../assets/plugin-previews.json', scriptUrl);
+  const metadataUrl = new URL('../plugin-previews.json', scriptUrl);
   let metadataPromise;
   let popup;
   let hideTimer;
@@ -10,8 +10,8 @@
   }
   function slugFromLink(link) {
     const url = new URL(link.href, location.href);
-    const found = url.pathname.match(/\/documentation\/plugins\/([^/]+)\/(?:index\/|commands\/|references\/)?$/);
-    return found && found[1];
+    const found = url.pathname.match(/\/plugins\/([^/]+)\/([^/]+)\/$/);
+    return found && (found[1] === 'proxy' ? 'proxy/' : '') + found[2];
   }
   function close() { if (popup) popup.hidden = true; }
   function scheduleClose() { clearTimeout(hideTimer); hideTimer = setTimeout(close, 600); }
@@ -49,10 +49,10 @@
     document.querySelectorAll(".tool-remote-logo").forEach(img => {
       img.addEventListener("error", () => { img.hidden = true; });
     });
-    document.querySelectorAll('.md-nav__link[href*="/plugins/"]').forEach(link => {
+    document.querySelectorAll('a.md-nav__link[href]').forEach(link => {
       if (link.dataset.wikiPreview) return;
       const slug = slugFromLink(link);
-      if (!slug) return;
+      if (!slug || link.closest('.md-nav--secondary')) return;
       link.dataset.wikiPreview = 'true';
       link.addEventListener('pointerenter', async () => {
         try { const info = (await getData())[slug]; if (link.matches(':hover') && info) show(link, info); } catch (_) { /* Native links remain usable. */ }

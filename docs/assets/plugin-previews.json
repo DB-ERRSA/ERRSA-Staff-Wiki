@@ -2,307 +2,404 @@
   "luckperms": {
     "name": "LuckPerms",
     "summary": "LuckPerms is the core permission management system for ERRSA MC. It controls all ranks, roles, and access to commands across the entire server.",
-    "category": "Survival · Permissions and moderation",
+    "category": "Primary Server · Permissions and Moderation",
     "external": "https://luckperms.net/wiki/Home"
   },
   "coreprotect": {
     "name": "CoreProtect",
     "summary": "CoreProtect logs player interactions with the world (block breaks, placements, container access, etc.) so staff can investigate grief, identify who made…",
-    "category": "Survival · Permissions and moderation",
+    "category": "Primary Server · Permissions and Moderation",
     "external": "https://docs.coreprotect.net/"
   },
   "griefprevention": {
     "name": "GriefPrevention",
     "summary": "GriefPrevention allows players to claim land and protect their builds, chests, and structures from modification by other players.",
-    "category": "Survival · Permissions and moderation",
+    "category": "Primary Server · Permissions and Moderation",
     "external": "https://docs.griefprevention.com/"
   },
   "chatfilter": {
     "name": "ChatFilter",
-    "summary": "This plugin supports the listed server category.",
-    "category": "Survival · Permissions and moderation",
+    "summary": "Filters chat messages using the server’s configured rules.",
+    "category": "Primary Server · Permissions and Moderation",
     "external": null
   },
   "themis": {
     "name": "Themis",
     "summary": "Themis is an anti-cheat plugin that detects and prevents common hacks such as fly, speed, reach, and combat cheats.",
-    "category": "Survival · Permissions and moderation",
+    "category": "Primary Server · Permissions and Moderation",
     "external": null
   },
   "pvptoggle": {
     "name": "PVPToggle",
     "summary": "PvPToggle allows players to manually enable or disable PvP, preventing unwanted combat while still allowing opt-in PvP gameplay.",
-    "category": "Survival · Permissions and moderation",
+    "category": "Primary Server · Gameplay and Progression",
     "external": null
   },
   "tabcompletefilter": {
     "name": "TabCompleteFilter",
     "summary": "TABCompleteFilter controls which commands appear in tab-complete for players, helping reduce clutter and prevent exposure of sensitive or admin-only commands.",
-    "category": "Survival · Permissions and moderation",
+    "category": "Primary Server · Server and Infrastructure",
     "external": null
   },
   "eventbridge": {
     "name": "EventBridge",
-    "summary": "Installed Survival plugin in server and infrastructure. Detailed purpose has not been verified yet.",
-    "category": "Survival · Server and infrastructure",
-    "external": null
+    "summary": "Manages in-game event registration, world navigation and game add-ons on Paper.",
+    "category": "Primary Server · Server and Infrastructure",
+    "external": "https://github.com/DB-ERRSA/EventBridge",
+    "download": "https://github.com/DB-ERRSA/EventBridge/releases/latest"
   },
   "protocollib": {
     "name": "ProtocolLib",
     "summary": "ProtocolLib is a low-level packet API that allows other plugins to intercept, modify, and listen to Minecraft network packets.",
-    "category": "Survival · Server and infrastructure",
+    "category": "Primary Server · Server and Infrastructure",
     "external": null
   },
   "placeholderapi": {
     "name": "PlaceholderAPI",
     "summary": "PlaceholderAPI provides a unified system for dynamic placeholders (e.g., %playername%, %vaultbalance%) used across plugins like TAB, scoreboards, chat, holograms, and GUIs.",
-    "category": "Survival · Server and infrastructure",
+    "category": "Primary Server · Server and Infrastructure",
     "external": null
   },
   "vault": {
     "name": "Vault",
     "summary": "Vault acts as a bridge layer between plugins, allowing systems like economy, permissions, and chat to communicate consistently without direct dependencies.",
-    "category": "Survival · Server and infrastructure",
+    "category": "Primary Server · Server and Infrastructure",
     "external": null
   },
   "floodgate": {
-    "name": "floodgate",
-    "summary": "Floodgate enables Bedrock Edition players to join the ERRSA MC Java server through Geyser.",
-    "category": "Survival · Server and infrastructure",
+    "name": "Floodgate",
+    "summary": "Makes Bedrock player identities available to Paper integrations.",
+    "category": "Primary Server · Server and Infrastructure",
     "external": null
   },
   "minimotd": {
     "name": "MiniMOTD",
-    "summary": "MiniMOTD controls the server list display shown in the Minecraft multiplayer menu, including the MOTD text, server icon, and displayed max player count for ERRSA MC.",
-    "category": "Survival · Server and infrastructure",
+    "summary": "Controls the message and icon returned by the Paper server.",
+    "category": "Primary Server · Server and Infrastructure",
     "external": null
   },
   "automessage": {
     "name": "AutoMessage",
     "summary": "Automatically sends scheduled informational chat messages to players on ERRSA MC, such as server tips, Discord links, reporting links, and campus resources.",
-    "category": "Survival · Server and infrastructure",
+    "category": "Primary Server · Display and Media",
     "external": null
   },
   "chunky": {
     "name": "Chunky",
     "summary": "Chunky is a performance utility plugin used to pre-generate world chunks ahead of time.",
-    "category": "Survival · Worlds and building",
+    "category": "Primary Server · Worlds and Building",
     "external": null
   },
   "chunkyborder": {
     "name": "ChunkyBorder",
     "summary": "ChunkyBorder enforces hard world boundaries using Chunky-generated regions.",
-    "category": "Survival · Worlds and building",
+    "category": "Primary Server · Worlds and Building",
     "external": null
   },
   "fastasyncvoxelsniper": {
     "name": "FastAsyncVoxelSniper",
     "summary": "FastAsyncVoxelSniper (FAVS) is a high-performance terrain editing tool built on FAWE.",
-    "category": "Survival · Worlds and building",
+    "category": "Primary Server · Worlds and Building",
     "external": null
   },
   "fastasyncworldedit": {
     "name": "FastAsyncWorldEdit",
     "summary": "FastAsyncWorldEdit (FAWE) is the high-performance world editing engine used on ERRSA MC for large terrain edits, schematic work, mass block operations, undo…",
-    "category": "Survival · Worlds and building",
+    "category": "Primary Server · Worlds and Building",
     "external": null
   },
   "multiverse-core": {
     "name": "Multiverse-Core",
     "summary": "Multiverse-Core manages multiple worlds on ERRSA MC, including world loading, world-specific gameplay rules, respawn behavior, teleport handling, and…",
-    "category": "Survival · Worlds and building",
+    "category": "Primary Server · Worlds and Building",
     "external": null
   },
   "multiverse-inventories": {
     "name": "Multiverse-Inventories",
-    "summary": "Installed Survival plugin in worlds and building. Detailed purpose has not been verified yet.",
-    "category": "Survival · Worlds and building",
+    "summary": "Separates or shares player inventories between configured world groups.",
+    "category": "Primary Server · Worlds and Building",
     "external": null
   },
   "multiverse-portals": {
     "name": "Multiverse-Portals",
     "summary": "Multiverse-Portals provides custom portal creation and routing between worlds using Multiverse-Core.",
-    "category": "Survival · Worlds and building",
+    "category": "Primary Server · Worlds and Building",
     "external": null
   },
   "plotsquared": {
     "name": "PlotSquared",
-    "summary": "Installed Survival plugin in worlds and building. Detailed purpose has not been verified yet.",
-    "category": "Survival · Worlds and building",
+    "summary": "Manages creative plots, ownership and build access.",
+    "category": "Primary Server · Worlds and Building",
     "external": null
   },
   "worldguard": {
     "name": "WorldGuard",
     "summary": "WorldGuard protects regions from griefing and controls player interactions (building, PvP, explosions, etc.) within defined areas on ERRSA MC.",
-    "category": "Survival · Worlds and building",
+    "category": "Primary Server · Worlds and Building",
     "external": null
   },
   "worldguardextraflags": {
     "name": "WorldGuardExtraFlags",
-    "summary": "Installed Survival plugin in worlds and building. Detailed purpose has not been verified yet.",
-    "category": "Survival · Worlds and building",
+    "summary": "Adds region flags for custom behavior in protected areas.",
+    "category": "Primary Server · Worlds and Building",
     "external": null
   },
   "armorstandtools": {
     "name": "ArmorStandTools",
     "summary": "Armor Stand Tools (AST) gives trusted staff a safe, in-game GUI/toolset to pose, customize, and manage armor stands for builds, displays, and lobby…",
-    "category": "Survival · Worlds and building",
+    "category": "Primary Server · Display and Media",
     "external": "https://www.spigotmc.org/resources/armor-stand-tools.2237/"
   },
   "guilds": {
     "name": "Guilds",
-    "summary": "Installed Survival plugin in gameplay and progression. Detailed purpose has not been verified yet.",
-    "category": "Survival · Gameplay and progression",
-    "external": null
+    "summary": "Manages player guilds, membership and guild progression.",
+    "category": "Primary Server · Gameplay and Progression",
+    "external": "https://github.com/DB-ERRSA/Guilds",
+    "download": "https://github.com/DB-ERRSA/Guilds/releases"
   },
   "playerquests": {
     "name": "PlayerQuests",
-    "summary": "Installed Survival plugin in gameplay and progression. Detailed purpose has not been verified yet.",
-    "category": "Survival · Gameplay and progression",
-    "external": null
+    "summary": "Tracks player quests, objectives and rewards.",
+    "category": "Primary Server · Gameplay and Progression",
+    "external": "https://github.com/DB-ERRSA/PlayerQuests",
+    "download": "https://github.com/DB-ERRSA/PlayerQuests/releases"
   },
   "rank-progression": {
     "name": "Rank-Progression",
-    "summary": "Installed Survival plugin in gameplay and progression. Detailed purpose has not been verified yet.",
-    "category": "Survival · Gameplay and progression",
+    "summary": "Provides the in-game rank menu, playtime commands and rank rewards.",
+    "category": "Primary Server · Gameplay and Progression",
     "external": null
   },
   "errsa-mc-core": {
     "name": "ERRSA-MC-Core",
-    "summary": "ERRSA-MC-Core is our in-house, all-in-one, plugin that provides essential server commands players actually use: selling diamonds for money, quick links to…",
-    "category": "Survival · Gameplay and progression",
-    "external": null
+    "summary": "Provides ERRSA commands, integrations and Primary Wiki Sync.",
+    "category": "Primary Server · Server and Infrastructure",
+    "external": "https://github.com/DB-ERRSA/ERRSAMCCore",
+    "download": "https://github.com/DB-ERRSA/ERRSAMCCore/releases"
   },
   "bannerbuilder": {
     "name": "BannerBuilder",
-    "summary": "Installed Survival plugin in gameplay and progression. Detailed purpose has not been verified yet.",
-    "category": "Survival · Gameplay and progression",
-    "external": null
+    "summary": "Lets players design custom banners.",
+    "category": "Primary Server · Gameplay and Progression",
+    "external": "https://github.com/DB-ERRSA/BannerBuilder",
+    "download": "https://github.com/DB-ERRSA/BannerBuilder/releases"
   },
   "headdb": {
     "name": "HeadDB",
-    "summary": "Installed Survival plugin in gameplay and progression. Detailed purpose has not been verified yet.",
-    "category": "Survival · Gameplay and progression",
+    "summary": "Provides decorative heads for building.",
+    "category": "Primary Server · Gameplay and Progression",
     "external": null
   },
   "quickshop-hikari": {
     "name": "QuickShop-Hikari",
-    "summary": "This plugin supports the listed server category.",
-    "category": "Survival · Gameplay and progression",
+    "summary": "Manages player chest shops and trades.",
+    "category": "Primary Server · Gameplay and Progression",
     "external": null
   },
   "tebex": {
     "name": "Tebex",
-    "summary": "Installed Survival plugin in gameplay and progression. Detailed purpose has not been verified yet.",
-    "category": "Survival · Gameplay and progression",
+    "summary": "Connects store purchases to server actions.",
+    "category": "Primary Server · Server and Infrastructure",
     "external": null
   },
   "warpgui": {
     "name": "WarpGUI",
-    "summary": "Installed Survival plugin in gameplay and progression. Detailed purpose has not been verified yet.",
-    "category": "Survival · Gameplay and progression",
+    "summary": "Provides a menu of warp destinations.",
+    "category": "Primary Server · Gameplay and Progression",
     "external": null
   },
   "wild": {
     "name": "Wild",
     "summary": "WildernessTP allows players to teleport to a random safe location in the survival world using the /wild command.",
-    "category": "Survival · Gameplay and progression",
+    "category": "Primary Server · Gameplay and Progression",
     "external": null
   },
   "essentials": {
     "name": "Essentials",
-    "summary": "EssentialsX is the primary core plugin on ERRSA MC, handling:",
-    "category": "Survival · Gameplay and progression",
+    "summary": "Provides common player commands and staff tools.",
+    "category": "Primary Server · Server and Infrastructure",
     "external": null
   },
   "essentialschat": {
     "name": "EssentialsChat",
     "summary": "EssentialsX Chat handles chat formatting, prefixes/suffixes, and message structure for players on ERRSA MC, integrating with LuckPerms for rank-based chat display.",
-    "category": "Survival · Gameplay and progression",
+    "category": "Primary Server · Display and Media",
     "external": null
   },
   "essentialsspawn": {
     "name": "EssentialsSpawn",
     "summary": "EssentialsX Spawn handles player spawn management, including join spawn, /spawn, and respawn behavior.",
-    "category": "Survival · Gameplay and progression",
+    "category": "Primary Server · Server and Infrastructure",
     "external": null
   },
   "playerinitialization": {
     "name": "PlayerInitialization",
-    "summary": "Installed Survival plugin in gameplay and progression. Detailed purpose has not been verified yet.",
-    "category": "Survival · Gameplay and progression",
+    "summary": "Handles registration and the checks that grant new players access.",
+    "category": "Primary Server · Server and Infrastructure",
     "external": null
   },
   "vipbridge": {
     "name": "VIPBridge",
-    "summary": "Installed Survival plugin in gameplay and progression. Detailed purpose has not been verified yet.",
-    "category": "Survival · Gameplay and progression",
-    "external": null
+    "summary": "Connects VIP purchases with in-game benefits and token redemption.",
+    "category": "Primary Server · Server and Infrastructure",
+    "external": "https://github.com/DB-ERRSA/VIPBridge",
+    "download": "https://github.com/DB-ERRSA/VIPBridge/releases"
   },
   "silkspawners-v2": {
     "name": "SilkSpawners_v2",
     "summary": "SilkSpawners allows mob spawners to be broken and picked up, then placed again later as items.",
-    "category": "Survival · Gameplay and progression",
+    "category": "Primary Server · Gameplay and Progression",
     "external": null
   },
   "dragondropelytra": {
     "name": "DragonDropElytra",
-    "summary": "This plugin detects when a player kills the End Dragon, and drops an Elyta based on configuration.",
-    "category": "Survival · Gameplay and progression",
+    "summary": "Drops an elytra when a player kills the Ender Dragon.",
+    "category": "Primary Server · Gameplay and Progression",
     "external": "https://www.spigotmc.org/resources/dragondropelytra2.71235/"
   },
   "hurricane": {
     "name": "Hurricane",
-    "summary": "Installed Survival plugin in gameplay and progression. Detailed purpose has not been verified yet.",
-    "category": "Survival · Gameplay and progression",
+    "summary": "Supports Bedrock compatibility on Paper alongside Geyser on Velocity.",
+    "category": "Primary Server · Server and Infrastructure",
     "external": null
   },
   "fancyholograms": {
     "name": "FancyHolograms",
     "summary": "FancyHolograms is used to create advanced floating holograms (text, items, and blocks) for navigation, NPC labeling, and immersive decoration across ERRSA MC.",
-    "category": "Survival · Display and media",
+    "category": "Primary Server · Display and Media",
     "external": null
   },
   "fancynpcs": {
     "name": "FancyNpcs",
     "summary": "FancyNPCs is used to create interactive NPCs that guide players, teach mechanics, and act as immersive interfaces for server systems (economy, claims, shops, etc.) across ERRSA MC.",
-    "category": "Survival · Display and media",
+    "category": "Primary Server · Display and Media",
     "external": null
   },
   "dynmap": {
-    "name": "dynmap",
-    "summary": "Installed Survival plugin in display and media. Detailed purpose has not been verified yet.",
-    "category": "Survival · Display and media",
+    "name": "Dynmap",
+    "summary": "Displays a web map of Minecraft worlds.",
+    "category": "Primary Server · Display and Media",
     "external": null
   },
   "imageframe": {
     "name": "ImageFrame",
-    "summary": "Installed Survival plugin in display and media. Detailed purpose has not been verified yet.",
-    "category": "Survival · Display and media",
+    "summary": "Displays images on in-game maps and item frames.",
+    "category": "Primary Server · Display and Media",
     "external": null
   },
   "invisibleframes": {
     "name": "InvisibleFrames",
     "summary": "Allows players to toggle item frames between visible and invisible using a simple in-game interaction.",
-    "category": "Survival · Display and media",
+    "category": "Primary Server · Display and Media",
     "external": null
   },
   "tab": {
     "name": "TAB",
     "summary": "TAB manages the tablist, nametags, prefixes, header/footer, and player sorting to display ranks and server information cleanly on ERRSA MC.",
-    "category": "Survival · Display and media",
+    "category": "Primary Server · Display and Media",
     "external": null
   },
   "urlcustomdiscs": {
     "name": "URLCustomDiscs",
-    "summary": "Installed Survival plugin in display and media. Detailed purpose has not been verified yet.",
-    "category": "Survival · Display and media",
+    "summary": "Supports custom music discs using audio URLs.",
+    "category": "Primary Server · Display and Media",
     "external": null
   },
   "voicechat": {
-    "name": "voicechat",
+    "name": "Simple Voice Chat",
     "summary": "Simple Voice Chat adds proximity-based voice communication to the Minecraft server using a separate UDP voice service.",
-    "category": "Survival · Display and media",
+    "category": "Primary Server · Display and Media",
     "external": null
+  },
+  "invseeplusplus": {
+    "external": "https://github.com/Jannyboy11/InvSee-plus-plus/blob/master/README.md",
+    "name": "InvSee++",
+    "category": "Primary Server · Permissions and Moderation",
+    "summary": "Inspect player inventories and ender chests for investigations and approved recovery."
+  },
+  "autoupdategeyser": {
+    "summary": "Checks for updates to the Bedrock integration on Paper.",
+    "name": "AutoUpdateGeyser",
+    "category": "Primary Server · Server and Infrastructure"
+  },
+  "mclogs": {
+    "summary": "Shares Paper logs and reports with authorized staff through mclo.gs.",
+    "name": "mclogs",
+    "category": "Primary Server · Server and Infrastructure"
+  },
+  "exploitfixer": {
+    "summary": "Checks for exploit attempts on the Primary server.",
+    "name": "ExploitFixer",
+    "category": "Primary Server · Permissions and Moderation"
+  },
+  "hamsterapi": {
+    "summary": "A supporting API loaded on the Primary server.",
+    "name": "HamsterAPI",
+    "category": "Primary Server · Server and Infrastructure"
+  },
+  "ultimateantiillegals": {
+    "summary": "Checks items against configured restrictions, including enchantments and materials.",
+    "name": "UltimateAntiIllegals",
+    "category": "Primary Server · Permissions and Moderation"
+  },
+  "proxy/autoupdategeyser": {
+    "name": "AutoUpdateGeyser",
+    "summary": "Checks for updates to the Bedrock connection plugins on Velocity.",
+    "category": "Proxy Server · Velocity"
+  },
+  "proxy/errsa-velocity-core": {
+    "name": "ERRSA Velocity Core",
+    "summary": "Runs ERRSA’s proxy integrations, including the Wiki Sync module that publishes this inventory.",
+    "category": "Proxy Server · Velocity"
+  },
+  "proxy/eventbridge": {
+    "name": "EventBridge",
+    "summary": "Controls access and transfers between servers on the ERRSA network.",
+    "category": "Proxy Server · Velocity"
+  },
+  "proxy/floodgate": {
+    "name": "Floodgate",
+    "summary": "Handles Bedrock identity and authentication at the proxy alongside Geyser.",
+    "category": "Proxy Server · Velocity"
+  },
+  "proxy/geyser": {
+    "name": "Geyser",
+    "summary": "Translates Bedrock connections for the Java network at the Velocity proxy.",
+    "category": "Proxy Server · Velocity"
+  },
+  "proxy/luckperms": {
+    "name": "LuckPerms",
+    "summary": "Checks permissions for commands and actions handled by Velocity.",
+    "category": "Proxy Server · Velocity"
+  },
+  "proxy/maintenance": {
+    "name": "Maintenance",
+    "summary": "Restricts connections during maintenance and displays a maintenance message in the server list.",
+    "category": "Proxy Server · Velocity"
+  },
+  "proxy/mclogs": {
+    "name": "mclo.gs",
+    "summary": "Shares logs from Velocity for staff investigations.",
+    "category": "Proxy Server · Velocity"
+  },
+  "proxy/minimotd": {
+    "name": "MiniMOTD",
+    "summary": "Controls the message and branding players see when they ping the network address.",
+    "category": "Proxy Server · Velocity"
+  },
+  "proxy/rank-progression-proxy": {
+    "name": "Rank Progression Proxy",
+    "summary": "Tracks playtime and rank progression across the network.",
+    "category": "Proxy Server · Velocity"
+  },
+  "proxy/voicechat": {
+    "name": "Simple Voice Chat",
+    "summary": "Routes voice traffic through a shared public port for players on multiple servers.",
+    "category": "Proxy Server · Velocity"
+  },
+  "proxy/viaversion": {
+    "name": "ViaVersion",
+    "summary": "Allows supported newer Java clients to join servers running an older Minecraft version.",
+    "category": "Proxy Server · Velocity"
   }
 }

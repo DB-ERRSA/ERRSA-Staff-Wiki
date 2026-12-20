@@ -9,5 +9,6 @@ See which plugins each staff rank has permissions for. Select a plugin to view i
 
 <div id="errsa-staff-permissions" data-root="../../assets/wiki-sync/" aria-live="polite">Loading startup snapshots…</div>
 
-??? info "Original September 26, 2026 permission export"
-    [View the archived export](staff-permissions-snapshot.md). This is historical and does not change automatically.
+Wiki Sync exports these groups from Primary. For proxy commands, verify the active context in [LuckPerms on Velocity](proxy/luckperms.md).
+
+

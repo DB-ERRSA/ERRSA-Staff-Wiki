@@ -19,7 +19,7 @@ ERRSA MC is a Minecraft server network built around a vanilla-focused survival e
 !!! info "Server architecture"
     ERRSA MC currently runs **Minecraft Java Edition 1.21.4** using [Paper]("Paper is a high-performance server software for Minecraft") servers connected through a [proxy]("A Minecraft proxy is a server that acts as a middleman between players and the actual paper servers, allowing you to link multiple servers together under one network") running on [Velocity]("Velocity is a high-performance proxy server software for Minecraft").
     
-    The server also utilizes the [plugins]("A plugin is a server-side extension that adds or changes the games functionality without requiring players to install a separate mod on their own computer") known as [Geyser](../../plugins/server-and-infrastructure/geyser-spigot.md){ data-preview } and [Floodgate](../../plugins/server-and-infrastructure/floodgate.md){ data-preview } to allow Bedrock Edition players to connect.
+    The server also utilizes the [plugins]("A plugin is a server-side extension that adds or changes the games functionality without requiring players to install a separate mod on their own computer") known as [Geyser](../../plugins/proxy/geyser.md){ data-preview } and [Floodgate](../../plugins/proxy/floodgate.md){ data-preview } to allow Bedrock Edition players to connect.
 
 The network consists of:
 
