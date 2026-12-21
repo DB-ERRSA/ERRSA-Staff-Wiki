@@ -4,9 +4,11 @@
 
 <div class="errsa-plugin-status" data-root="../../../assets/wiki-sync/" data-plugin="floodgate" data-server="survival" aria-live="polite"></div>
 
+**Primary Server · Paper** · [Proxy Server · Floodgate](../proxy/floodgate.md)
+
 ## What Is Floodgate?
 
-Floodgate allows Bedrock Edition players to authenticate and join a Java Edition server through Geyser without requiring a Java account for the Bedrock connection.
+Floodgate allows Bedrock Edition players to authenticate and join a Java Edition server through [Geyser](../proxy/geyser.md) without requiring a Java account for the Bedrock connection.
 
 ## ERRSA's Use
 

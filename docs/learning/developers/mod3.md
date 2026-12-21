@@ -38,10 +38,10 @@ up to date in ERRSA's GitHub organization.
     plugins for simple features.
  
     **Key features:** Diamond selling, form commands, Discord-bot compatibility related to 
-    Geyser/Floodgate/ViaVersion, server-handbook webhooks, inventory auditing for possible duplication, exploit-related 
+    [Geyser](../../plugins/proxy/geyser.md), [Floodgate](../../plugins/proxy/floodgate.md) and [ViaVersion](../../plugins/proxy/viaversion.md), server-handbook webhooks, inventory auditing for possible duplication, exploit-related
     logging, End-portal rerouting, and spawn portals.
  
-    **References:** [ERRSA-MC-Core documentation](https://github.com/DB-ERRSA/ERRSAMCCore)
+    **References:** [ERRSA Velocity Core](../../plugins/proxy/errsa-velocity-core.md) · [ERRSA-MC-Core documentation](https://github.com/DB-ERRSA/ERRSAMCCore)
 
 === "PlayerInitialization"
  
@@ -58,7 +58,7 @@ up to date in ERRSA's GitHub organization.
  
     **Key features:** Server/world travel access, whitelists, permissions, automated event operation, and cleanup.
  
-    **References:** [EventBridge documentation](https://github.com/DB-ERRSA/EventBridge)
+    **References:** [EventBridge on Velocity](../../plugins/proxy/eventbridge.md) · [EventBridge on Paper](../../plugins/server-and-infrastructure/eventbridge.md) · [EventBridge documentation](https://github.com/DB-ERRSA/EventBridge)
 
 === "VIPBridge"
  
@@ -77,7 +77,7 @@ up to date in ERRSA's GitHub organization.
  
     **Key features:** Earnable ranks based on playtime, cosmetics, and additional commands.
  
-    **References:** [Rank Progression documentation](../../plugins/gameplay-and-progression/rank-progression.md){ data-preview }
+    **References:** [Rank Progression Proxy](../../plugins/proxy/rank-progression-proxy.md) · [Rank Progression documentation](../../plugins/gameplay-and-progression/rank-progression.md){ data-preview }
 
 === "Guilds"
  

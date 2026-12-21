@@ -10,31 +10,15 @@
     if (parent) parent.appendChild(node);
     return node;
   };
-  async function load(root, server) {
+  async function load(server) {
     const url = new URL(server + '.json', inventoryBase).href;
     if (!snapshots.has(url)) snapshots.set(url, fetch(url).then(async r => {
       if (!r.ok) throw Error('HTTP ' + r.status);
-      return r.json();
+      const data = await r.json();
+      if (server !== 'latest' && (data?.server !== server || !Array.isArray(data.plugins))) return null;
+      return data;
     }).catch(() => null));
     return snapshots.get(url);
-  }
-  function latestLookup(data, name, server) {
-    const id = norm(name);
-    const aliases = {quickshophikari:'quickshop', essentialschat:'essentialsxchat', essentials:'essentialsx', simplevoicechat:'voicechat', wildernesstp:'wild'};
-    const key = (aliases[id] || id);
-    return data?.plugins?.[server]?.[key] || data?.plugins?.[server]?.[id] || null;
-  }
-  function compareVersions(installed, latest) {
-    const parse = value => {
-      const match = String(value || '').match(/^(?:v)?(\d+(?:\.\d+){1,3})(?:[-+]b?(\d+))?/i);
-      return match ? [...match[1].split('.').map(Number), Number(match[2] || 0)] : null;
-    };
-    const a = parse(installed), b = parse(latest);
-    if (!a || !b) return false;
-    for (let i = 0; i < Math.max(a.length,b.length); i++) {
-      if ((b[i] || 0) !== (a[i] || 0)) return (b[i] || 0) > (a[i] || 0);
-    }
-    return false;
   }
   function lookup(data, name) {
     const id = norm(name);
@@ -44,14 +28,15 @@
   }
 
   function badge(parent, data, name, server, expanded, latest) {
-    const valid = data && data.capturedAt && Array.isArray(data.plugins);
+    const valid = Boolean(data?.capturedAt);
+    const label = server === 'velocity' ? 'Proxy' : 'Primary';
     const plugin = valid && lookup(data, name);
 
     const txt = !valid
-      ? 'Awaiting ' + server + ' startup sync'
+      ? 'Awaiting ' + label + ' sync'
       : !plugin
-        ? 'No longer installed on ' + server
-        : plugin.enabled === 'false'
+        ? 'Missing from ' + label + ' snapshot'
+        : [false, 'false'].includes(plugin.enabled)
           ? 'Installed but disabled · v' + (plugin.version || '?')
           : 'Installed · v' + (plugin.version || '?');
 
@@ -62,7 +47,7 @@
       'errsa-sync-badge ' +
         (!valid
           ? 'errsa-sync-pending'
-          : !plugin || plugin.enabled === 'false'
+          : !plugin || [false, 'false'].includes(plugin.enabled)
             ? 'errsa-sync-missing'
             : 'errsa-sync-installed')
     );
@@ -71,7 +56,7 @@
       const releases = latest.plugins[server];
 
       const releaseKey = Object.keys(releases).find(
-        key => norm(key) === norm(name)
+        key => [name, plugin.id, plugin.name].some(value => norm(key) === norm(value))
       );
 
       const release = releaseKey && releases[releaseKey];
@@ -101,7 +86,7 @@
 
         if (
           plugin.version &&
-          norm(plugin.version) !== norm(release.version)
+          norm(plugin.version.split(' (')[0]) !== norm(release.version)
         ) {
           element(
             'span',
@@ -181,7 +166,7 @@
     quickshophikari: ['quickshop'], wildernesstp: ['wildernesstp'], wildrtp: ['wildernesstp'], wild: ['wildernesstp'],
     armorstandtools: ['astools'], silkspawnersv2: ['silkspawners'],
     tabcompletefilter: ['tcf'], simplevoicechat: ['voicechat'],
-    playerinitialization: ['playerinit'], rankprogression: ['rankprogression']
+    ultimateantiillegals: ['antiillegal'], playerinitialization: ['playerinit'], rankprogression: ['rankprogression']
   };
   function matchingLuckPermsNodes(data, pluginName) {
     const normalized = norm(pluginName);
@@ -259,7 +244,7 @@
     for (const root of document.querySelectorAll('.errsa-plugin-role-tags')) {
       root.replaceChildren();
       const server = root.dataset.server || 'survival';
-      const [data, mapping] = await Promise.all([load(root.dataset.root, server), loadCommandMap(root.dataset.root)]);
+      const [data, mapping] = await Promise.all([load(server), loadCommandMap(root.dataset.root)]);
       if (!data?.capturedAt) { element('span', 'Awaiting permission sync', root, 'errsa-sync-note'); continue; }
       const { roles } = pluginRoleAccess(data, root.dataset.plugin, mapping);
       if (!roles.length) {
@@ -273,7 +258,7 @@
     for (const root of document.querySelectorAll('.errsa-plugin-commands')) {
       root.replaceChildren();
       const server = root.dataset.server || 'survival';
-      const [data, mapping] = await Promise.all([load(root.dataset.root, server), loadCommandMap(root.dataset.root)]);
+      const [data, mapping] = await Promise.all([load(server), loadCommandMap(root.dataset.root)]);
       if (!data?.capturedAt) { element('p', 'Awaiting command and permission sync.', root, 'errsa-sync-note'); continue; }
       const plugin = lookup(data, root.dataset.plugin);
       if (!plugin) { element('p', 'Plugin is not present in the latest ' + server + ' snapshot.', root, 'errsa-sync-note'); continue; }
@@ -304,7 +289,7 @@
     for (const root of document.querySelectorAll('.errsa-plugin-permissions')) {
       root.replaceChildren();
       const server = root.dataset.server || 'survival';
-      const [data, mapping] = await Promise.all([load(root.dataset.root, server), loadCommandMap(root.dataset.root)]);
+      const [data, mapping] = await Promise.all([load(server), loadCommandMap(root.dataset.root)]);
       if (!data?.capturedAt) { element('p', 'Awaiting permission sync.', root, 'errsa-sync-note'); continue; }
       const { plugin, roles } = pluginRoleAccess(data, root.dataset.plugin, mapping);
       if (!plugin) { element('p', 'Plugin is not present in the latest ' + server + ' snapshot.', root, 'errsa-sync-note'); continue; }
@@ -346,41 +331,34 @@
   }
 
   async function render() {
-    const rootForReleases = document.querySelector('.errsa-plugin-status, #errsa-plugin-directory');
-    const releases = rootForReleases ? await load(rootForReleases.dataset.root, 'latest') : null;
+    const rootForReleases = document.querySelector('.errsa-plugin-status, .plugin-grid');
+    const releases = rootForReleases ? await load('latest') : null;
 
     for (const root of document.querySelectorAll('.errsa-plugin-status')) {
       root.replaceChildren();
 
       const server = root.dataset.server || 'survival';
 
-      const data = await load(root.dataset.root, server);
-      const latest = await load(root.dataset.root, 'latest');
-
-      badge(
-        root,
-        data,
-        root.dataset.plugin,
-        server,
-        true,
-        latest
-      );
+      const data = await load(server);
+      badge(root, data, root.dataset.plugin, server, true, releases);
     }
 
-    const directory = document.getElementById('errsa-plugin-directory');
-    if (directory) {
-      const data = await load(directory.dataset.root, 'survival');
-      directory.replaceChildren();
-      if (!data?.capturedAt) element('p', 'Awaiting first Survival startup sync; installed status is not yet known.', directory, 'errsa-sync-note');
-      for (const item of document.querySelectorAll('.plugin-item')) {
-        item.querySelectorAll('.errsa-sync-badge').forEach(n => n.remove());
-        const anchor = item.querySelector('.plugin-name'); if (anchor) badge(item, data, anchor.textContent, 'survival', false, releases);
+    const cards = [...document.querySelectorAll('.plugin-grid .plugin-item')];
+    const servers = new Set(cards.map(card => card.dataset.server));
+    await Promise.all([...servers].map(async server => {
+      const data = await load(server);
+      for (const card of cards) {
+        if (card.dataset.server !== server) continue;
+        const version = card.querySelector('.plugin-version');
+        version.replaceChildren();
+        badge(version, data, card.dataset.plugin, server, false, releases);
       }
-    }
+    }));
+
     const permissions = document.getElementById('errsa-staff-permissions');
     if (permissions) {
       permissions.replaceChildren();
-      const data = await load(permissions.dataset.root, 'survival');
+      const data = await load('survival');
       if (!data?.capturedAt) { element('p', 'Awaiting first Survival startup sync. The historical export is available below.', permissions, 'errsa-sync-note'); return; }
       const groups = data.luckPermsGroups;
       const staffOrder = ['mod', 'admin', 'dev', 'server-lead'];
@@ -388,9 +366,14 @@
       if (!Array.isArray(groups)) { element('p', 'This snapshot predates LuckPerms group synchronization. Restart Survival after installing the updated plugin.', permissions, 'errsa-sync-note'); return; }
       if (!groups.length) { element('p', 'No LuckPerms groups were available at server startup. The group list is not verified.', permissions, 'errsa-sync-note'); return; }
       const pluginDocs = {
+        invseeplusplus: ['InvSee++','permissions-and-moderation/invseeplusplus/'],
+        maintenance: ['Maintenance (Proxy)','proxy/maintenance/'],
+        mclogs: ['mclogs','server-and-infrastructure/mclogs/'],
+        luckperms: ['LuckPerms','permissions-and-moderation/luckperms/'],
+        antiillegal: ['UltimateAntiIllegals','permissions-and-moderation/ultimateantiillegals/'],
         essentials: ['EssentialsX','server-and-infrastructure/essentials/'],
         griefprevention: ['GriefPrevention','permissions-and-moderation/griefprevention/'],
-        silkspawners: ['SilkSpawners V2','gameplay-and-progression/silkspawners/'],
+        silkspawners: ['SilkSpawners V2','gameplay-and-progression/silkspawners-v2/'],
         themis: ['Themis','permissions-and-moderation/themis/'],
         wildernesstp: ['WildRTP','gameplay-and-progression/wild/'],
         astools: ['Armor Stand Tools','display-and-media/armorstandtools/'],
@@ -428,7 +411,7 @@
             const node = String(assignment.node || '');
             const prefix = node.split('.')[0].toLowerCase();
             if (['displayname','prefix','suffix','weight'].includes(prefix)) continue;
-            if (node === '*' || prefix === 'minecraft' || prefix === 'velocity' || prefix === 'maintenance' || prefix === 'grim' || !pluginDocs[prefix]) {
+            if (node === '*' || prefix === 'minecraft' || prefix === 'velocity' || prefix === 'grim' || !pluginDocs[prefix]) {
               special.push(node);
               continue;
             }

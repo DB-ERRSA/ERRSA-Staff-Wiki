@@ -1,6 +1,41 @@
 # Plugin Page Template (Authoring Reference)
 
-This is a reference for wiki editors, not a live plugin page. Copy the example below into a new plugin Markdown file and replace the sample values before publishing. The template is available in the plugin navigation for staff editors. It is an authoring reference, not an installed plugin.
+## Choose the server
+
+Add the Markdown file to the matching section in `mkdocs.yml`. The directory and inventory links are generated from that navigation and the guide’s status block. A plugin installed on both servers needs two guides. Link them to each other.
+
+| Server | Guide location | Wiki Sync key |
+| --- | --- | --- |
+| Proxy Server | `docs/plugins/proxy/` | Use the plugin’s **id** from `velocity.json`. |
+| Primary Server | An existing category under `docs/plugins/` | Use the exact **name** from `survival.json`. |
+
+The heading can use a friendly name. For example, **InvSee++** uses `data-plugin="InvSeePlusPlus"`. Add a short summary in `docs/assets/plugin-previews.json` using the filename without the extension, prefixed with `proxy/` for Velocity.
+
+## Proxy Server
+
+The Velocity snapshot reports versions. It does not provide Paper command tables or staff role grants. Use [Geyser](proxy/geyser.md) as an example.
+
+```markdown
+# ExamplePlugin · Proxy Server
+
+**Velocity**
+
+<div class="errsa-plugin-status" data-root="../../../assets/wiki-sync/" data-plugin="example-id" data-server="velocity" aria-live="polite"></div>
+
+## What Is ExamplePlugin?
+
+Explain what the proxy handles.
+
+## ERRSA's Use
+
+Describe where this plugin fits in a connection or transfer.
+
+## Staff checks
+
+Explain which logs and settings to check.
+```
+
+## Primary Server
 
 ```markdown
 # ExamplePlugin

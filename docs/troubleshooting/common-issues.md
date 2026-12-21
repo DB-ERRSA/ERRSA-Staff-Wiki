@@ -195,7 +195,7 @@ Confirm the Java address <span data-entry="java">[Java address](../learning/deve
 
 **C. Newer than the server’s Minecraft version**
 
-1. Check `#staff-logs` for ViaVersion compatibility notifications.
+1. Check `#staff-logs` for [ViaVersion](../plugins/proxy/viaversion.md) compatibility notifications.
 2. Have the player temporarily switch to the server’s native Minecraft version.
 3. Report the result to a Developer. If the native version works, flag a possible compatibility issue.
 
@@ -214,7 +214,7 @@ Confirm the Java address <span data-entry="java">[Java address](../learning/deve
 
 **Developer Troubleshooting**
 
-- Verify which ViaVersion build is running on Velocity and whether it supports the player’s Minecraft version.
+- Verify which [ViaVersion](../plugins/proxy/viaversion.md) build is running on Velocity and whether it supports the player’s Minecraft version.
 - Check whether the automatic updater downloaded the latest compatible release. Confirm that it actually loaded.
 - Review Velocity console logs for compatibility errors. Coordinate required updates or restarts with the Server Lead.
 
@@ -520,7 +520,7 @@ Confirm the Java address <span data-entry="java">[Java address](../learning/deve
 
 **Developer Troubleshooting**
 
-- Verify the Maintenance plugin’s status on Velocity and whether staff enabled it intentionally.
+- Verify the [Maintenance](../plugins/proxy/maintenance.md) plugin’s status on Velocity and whether staff enabled it intentionally.
 - Review console activity and staff communications. Coordinate with the Server Lead before disabling maintenance mode.
 
 **Handled by** · Moderator → Developer / Server Lead
@@ -638,7 +638,7 @@ Request the exact message or a redacted screenshot. Record edition, version, app
 **Developer Troubleshooting**
 
 - Review Velocity and Paper logs to identify the failing login stage.
-- Check ViaVersion for Java or Geyser and Floodgate for Bedrock.
+- Check [ViaVersion](../plugins/proxy/viaversion.md) for Java or [Geyser](../plugins/proxy/geyser.md) and [Floodgate](../plugins/proxy/floodgate.md) for Bedrock.
 - Investigate authentication, forwarding and plugin errors.
 
 **Handled by** · Moderator → Developer
@@ -700,7 +700,7 @@ Request the exact message or a redacted screenshot. Record edition, version, app
 
 **A. When switching servers through /servers**
 
-1. Record the original server and destination. Check whether the destination is online and accessible through EventBridge.
+1. Record the original server and destination. Check whether the destination is online and accessible through [EventBridge](../plugins/proxy/eventbridge.md).
 2. Ask whether other players can transfer successfully. Record the exact disconnect message.
 3. Escalate unresolved issues to a Developer.
 
@@ -723,14 +723,14 @@ Request the exact message or a redacted screenshot. Record edition, version, app
 
 **Developer Troubleshooting**
 
-- Compare Velocity and Paper logs during the transfer. Verify destination availability and EventBridge configuration.
+- Compare Velocity and Paper logs during the transfer. Verify destination availability and [EventBridge](../plugins/proxy/eventbridge.md) configuration.
 - Check Multiverse world status and portal configuration as applicable.
 - Investigate player forwarding, teleportation and inventory synchronization errors.
-- Check Geyser and Floodgate compatibility if only Bedrock is affected.
+- Check [Geyser](../plugins/proxy/geyser.md) and [Floodgate](../plugins/proxy/floodgate.md) compatibility if only Bedrock is affected.
 
 **Handled by** · Moderator → Developer
 
-**References** · [EventBridge](../plugins/server-and-infrastructure/eventbridge.md) · [Multiverse-Core](../plugins/worlds-and-building/multiverse-core.md) · [Multiverse-Portals](../plugins/worlds-and-building/multiverse-portals.md)
+**References** · [EventBridge on Velocity](../plugins/proxy/eventbridge.md) · [EventBridge on Paper](../plugins/server-and-infrastructure/eventbridge.md) · [Multiverse-Core](../plugins/worlds-and-building/multiverse-core.md) · [Multiverse-Portals](../plugins/worlds-and-building/multiverse-portals.md)
 
 </div>
 
@@ -804,7 +804,7 @@ Request the exact message or a redacted screenshot. Record edition, version, app
 
 <div class="trouble-option" id="q30-b" markdown="1">
 
-**B. ExploitFixer**
+**B. [ExploitFixer](../plugins/permissions-and-moderation/exploitfixer.md)**
 
 1. Record the exact message, time, edition and version. Identify the item, inventory interaction or action involved.
 2. Advise the player to avoid repeating the action. Escalate to a Developer.
@@ -824,7 +824,7 @@ Request the exact message or a redacted screenshot. Record edition, version, app
 **Developer Troubleshooting**
 
 - Review violation logs and console messages. Identify the check that triggered and review its configuration.
-- Check for conflicts with ViaVersion, Geyser or other plugins. Distinguish legitimate detection from a possible false positive.
+- Check for conflicts with [ViaVersion](../plugins/proxy/viaversion.md), [Geyser](../plugins/proxy/geyser.md) or other plugins. Distinguish legitimate detection from a possible false positive.
 - Test proposed changes on the Testing Server.
 
 **Handled by** · Moderator → Developer
@@ -896,7 +896,7 @@ Request the exact message or a redacted screenshot. Record edition, version, app
 
 **B. Only Java players are affected**
 
-1. Record affected versions. Check `#staff-logs` for ViaVersion notifications. Escalate to a Developer.
+1. Record affected versions. Check `#staff-logs` for [ViaVersion](../plugins/proxy/viaversion.md) notifications. Escalate to a Developer.
 
 </div>
 
@@ -905,7 +905,7 @@ Request the exact message or a redacted screenshot. Record edition, version, app
 **C. Only Bedrock players are affected**
 
 1. Confirm <span data-entry="bedrock">[Bedrock address and port](../changelog/releases.md)</span>. Ask whether Bedrock recently updated.
-2. Check `#staff-logs` for Geyser or Floodgate notifications. Escalate to a Developer.
+2. Check `#staff-logs` for [Geyser](../plugins/proxy/geyser.md) or [Floodgate](../plugins/proxy/floodgate.md) notifications. Escalate to a Developer.
 
 </div>
 
@@ -914,7 +914,7 @@ Request the exact message or a redacted screenshot. Record edition, version, app
 **D. Only a specific server is inaccessible**
 
 1. Identify the affected server and confirm whether others remain accessible.
-2. Check whether EventBridge intentionally restricts access. Escalate unexpected outages to a Developer or Server Lead.
+2. Check whether [EventBridge](../plugins/proxy/eventbridge.md) intentionally restricts access. Escalate unexpected outages to a Developer or Server Lead.
 
 </div>
 
@@ -997,7 +997,7 @@ Confirm <span data-entry="bedrock">[Bedrock address and port](../changelog/relea
 
 **Handled by** · Moderator
 
-**References** · [Version compatibility](../learning/developers/mod1.md#minecraft-versions-player-compatibility) · [Floodgate](../plugins/server-and-infrastructure/floodgate.md)
+**References** · [Version compatibility](../learning/developers/mod1.md#minecraft-versions-player-compatibility) · [Floodgate](../plugins/proxy/floodgate.md)
 
 </div>
 
@@ -1030,8 +1030,8 @@ Confirm <span data-entry="bedrock">[Bedrock address and port](../changelog/relea
 
 **C. Newer than the supported versions**
 
-1. Check `#staff-logs` for Geyser notifications. Ask whether other Bedrock players are affected.
-2. Explain that a recent Bedrock update may require a corresponding Geyser update. Escalate to a Developer.
+1. Check `#staff-logs` for [Geyser](../plugins/proxy/geyser.md) notifications. Ask whether other Bedrock players are affected.
+2. Explain that a recent Bedrock update may require a corresponding [Geyser](../plugins/proxy/geyser.md) update. Escalate to a Developer.
 
 </div>
 
@@ -1040,7 +1040,7 @@ Confirm <span data-entry="bedrock">[Bedrock address and port](../changelog/relea
 **D. The player is unsure**
 
 1. Open Minecraft and locate the version on the main menu.
-2. Compare it with the running Geyser build’s supported versions. Ask a Developer if uncertain.
+2. Compare it with the running [Geyser](../plugins/proxy/geyser.md) build’s supported versions. Ask a Developer if uncertain.
 
 </div>
 
@@ -1048,13 +1048,13 @@ Confirm <span data-entry="bedrock">[Bedrock address and port](../changelog/relea
 
 **Developer Troubleshooting**
 
-- Verify running Geyser and Floodgate versions and Geyser support for the affected Bedrock client.
+- Check the running [Geyser](../plugins/proxy/geyser.md) and [Floodgate](../plugins/proxy/floodgate.md) versions. Confirm that the Geyser build supports the affected Bedrock client.
 - Check whether the automatic updater downloaded compatible releases. Verify that the updates loaded.
 - Review Velocity compatibility errors and coordinate required updates or restarts with the Server Lead.
 
 **Handled by** · Moderator → Developer if unresolved
 
-**References** · [Version compatibility](../learning/developers/mod1.md#minecraft-versions-player-compatibility) · [Floodgate](../plugins/server-and-infrastructure/floodgate.md) · [Apex Hosting](../tools/apex-hosting/index.md)
+**References** · [Version compatibility](../learning/developers/mod1.md#minecraft-versions-player-compatibility) · [Floodgate](../plugins/proxy/floodgate.md) · [Apex Hosting](../tools/apex-hosting/index.md)
 
 </div>
 
@@ -1093,13 +1093,13 @@ Confirm <span data-entry="bedrock">[Bedrock address and port](../changelog/relea
 
 **Developer Troubleshooting**
 
-- Review Geyser and Floodgate messages and determine whether the attempt reaches Velocity.
+- Review [Geyser](../plugins/proxy/geyser.md) and [Floodgate](../plugins/proxy/floodgate.md) messages and determine whether the attempt reaches Velocity.
 - Verify Bedrock configuration and NetherNet connectivity. Check recent game and plugin updates.
 - Investigate authentication or connection errors.
 
 **Handled by** · Moderator → Developer
 
-**References** · [Version compatibility](../learning/developers/mod1.md#minecraft-versions-player-compatibility) · [Floodgate](../plugins/server-and-infrastructure/floodgate.md)
+**References** · [Version compatibility](../learning/developers/mod1.md#minecraft-versions-player-compatibility) · [Floodgate](../plugins/proxy/floodgate.md)
 
 </div>
 
@@ -1197,12 +1197,12 @@ Use <span data-entry="bedrock">[Bedrock address and port](../changelog/releases.
 
 **Developer Troubleshooting**
 
-- Review Geyser and Floodgate authentication logs. Verify Floodgate on Velocity and relevant Paper servers.
+- Review [Geyser](../plugins/proxy/geyser.md) and [Floodgate](../plugins/proxy/floodgate.md) authentication logs. Check [Floodgate on Velocity](../plugins/proxy/floodgate.md) and [Floodgate on Primary](../plugins/server-and-infrastructure/floodgate.md).
 - Check authentication and forwarding errors, then Microsoft and Xbox service disruptions.
 
 **Handled by** · Moderator → Developer or Microsoft Support
 
-**References** · [Xbox status](https://support.xbox.com/en-US/xbox-live-status) · [Microsoft Support](https://support.microsoft.com/) · [Floodgate](../plugins/server-and-infrastructure/floodgate.md)
+**References** · [Xbox status](https://support.xbox.com/en-US/xbox-live-status) · [Microsoft Support](https://support.microsoft.com/) · [Floodgate](../plugins/proxy/floodgate.md)
 
 </div>
 
@@ -1329,7 +1329,7 @@ Record their current server and world, destination, command, portal or menu and 
 
 **A. The destination is missing**
 
-1. Identify the server. Confirm whether it should be publicly visible and whether EventBridge hides or restricts it intentionally.
+1. Identify the server. Confirm whether it should be publicly visible and whether [EventBridge](../plugins/proxy/eventbridge.md) hides or restricts it intentionally.
 2. Escalate an unexpected omission to a Developer.
 
 </div>
@@ -1368,13 +1368,13 @@ Record their current server and world, destination, command, portal or menu and 
 
 **Developer Troubleshooting**
 
-- Check destination status in Apex Hosting and visibility and access in EventBridge.
+- Check destination status in Apex Hosting and visibility and access in [EventBridge](../plugins/proxy/eventbridge.md).
 - Verify Velocity’s server configuration. Review Velocity and destination server logs.
-- Check applicable LuckPerms permissions and contexts.
+- Check applicable [LuckPerms](../plugins/proxy/luckperms.md) permissions and contexts.
 
 **Handled by** · Moderator → Developer
 
-**References** · [EventBridge](../plugins/server-and-infrastructure/eventbridge.md) · [Apex Hosting](../tools/apex-hosting/index.md) · [LuckPerms](../plugins/permissions-and-moderation/luckperms.md)
+**References** · [EventBridge on Velocity](../plugins/proxy/eventbridge.md) · [EventBridge on Paper](../plugins/server-and-infrastructure/eventbridge.md) · [Apex Hosting](../tools/apex-hosting/index.md) · [LuckPerms](../plugins/permissions-and-moderation/luckperms.md)
 
 </div>
 
@@ -1541,13 +1541,13 @@ Record their current server and world, destination, command, portal or menu and 
 
 **Developer Troubleshooting**
 
-- Review EventBridge configuration, event status, registration and participation records.
+- Review [EventBridge on Paper](../plugins/server-and-infrastructure/eventbridge.md) for event status, registration and participation records.
 - Check destination server and world access. Review the applicable game add-on configuration.
-- Investigate Velocity and Paper console errors. Check EventBridge and add-on documentation.
+- Investigate Velocity and Paper console errors. Check [EventBridge on Velocity](../plugins/proxy/eventbridge.md) for transfer issues and the Paper add-on documentation for game issues.
 
 **Handled by** · Moderator → Event organizer / Developer
 
-**References** · [EventBridge](../plugins/server-and-infrastructure/eventbridge.md) · [Plugin development](../learning/developers/mod3.md)
+**References** · [EventBridge on Velocity](../plugins/proxy/eventbridge.md) · [EventBridge on Paper](../plugins/server-and-infrastructure/eventbridge.md) · [Plugin development](../learning/developers/mod3.md)
 
 </div>
 
@@ -2426,7 +2426,7 @@ Confirm the username and any recent account transfer. Compare recorded playtime 
 **Developer Troubleshooting**
 
 - Review Rank Progression data, playtime tracking and AFK detection. Check usernames and UUIDs.
-- Verify communication between the Rank Progression proxy and server plugins. Check database and console errors.
+- Verify communication between [Rank Progression Proxy](../plugins/proxy/rank-progression-proxy.md) and [Rank Progression on Primary](../plugins/gameplay-and-progression/rank-progression.md). Check database and console errors.
 - Verify previous records before correcting playtime.
 
 **Handled by** · Moderator → Developer
@@ -2468,7 +2468,7 @@ Confirm the username and any recent account transfer. Compare recorded playtime 
 **Developer Troubleshooting**
 
 - Verify stored playtime, progression data and configured milestones.
-- Review LuckPerms groups and the `rank_progression` track. Check communication between proxy and server plugins.
+- Review LuckPerms groups and the `rank_progression` track. Check communication between [Rank Progression Proxy](../plugins/proxy/rank-progression-proxy.md) and the Primary plugin.
 - Review failed promotion logs. Confirm the correct rank before any manual synchronization or correction.
 
 **Handled by** · Moderator → Developer
@@ -3250,7 +3250,7 @@ Confirm the player’s edition, version, affected feature, whether others are af
 
 **Developer Troubleshooting**
 
-- Check Simple Voice Chat is running on the affected server and proxy. Verify configuration, port assignments and UDP connectivity.
+- Check [Simple Voice Chat on the proxy](../plugins/proxy/voicechat.md) and the [affected Paper server](../plugins/display-and-media/voicechat.md). Verify configuration, port assignments and UDP connectivity.
 - Check client and server compatibility. Review console errors and connection logs.
 
 **Handled by** · Moderator → Developer

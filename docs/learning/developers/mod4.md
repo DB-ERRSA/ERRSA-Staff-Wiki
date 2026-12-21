@@ -413,9 +413,9 @@ Web APIs commonly use HTTP requests to exchange information or perform authorize
 ERRSA uses integrations to connect Minecraft-related features with web pages, compatibility information, staff tools, 
 and other external applications.
 
-For example, the plugin [ERRSA-MC-Core](../../plugins/server-and-infrastructure/errsa-mc-core.md#what-is-errsa-mc-core){ data-preview } 
-is involved in integrations with the Staff Wiki, Server Handbook, and Discord compatibility reporting for ViaVersion, Geyser, 
-and Floodgate. 
+For example, the plugin [ERRSA-MC-Core](../../plugins/server-and-infrastructure/errsa-mc-core.md){ data-preview }
+is involved in integrations with the Staff Wiki, Server Handbook, and Discord compatibility reporting for ViaVersion, Geyser,
+and Floodgate.
 
 ### Requests and Responses
 

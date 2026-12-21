@@ -4,13 +4,15 @@
 
 <div class="errsa-plugin-status" data-root="../../../assets/wiki-sync/" data-plugin="ERRSA-MC-Core" data-server="survival" aria-live="polite"></div>
 
+**Primary Server · Paper** · [Proxy Server · ERRSA Velocity Core](../proxy/errsa-velocity-core.md)
+
 ## What Is ERRSA-MC-Core?
 
 ERRSA-MC-Core provides ERRSA-specific commands, links, diamond selling, tutorial access, and server reset information.
 
 ## ERRSA's Use
 
-ERRSA uses this custom plugin for community commands and integration with Essentials events and moderation messaging.
+ERRSA uses this custom plugin for community commands and integration with Essentials events and moderation messaging. Its Wiki Sync module publishes the Primary inventory to `survival.json` on startup. [ERRSA Velocity Core](../proxy/errsa-velocity-core.md) publishes the proxy inventory separately.
 
 ## Dependencies
 

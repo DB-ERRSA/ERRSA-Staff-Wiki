@@ -15,10 +15,10 @@ ERRSA keeps Hurricane as part of the infrastructure supporting compatibility ser
 
 ## Dependencies
 
-- [Geyser (Velocity)](https://geysermc.org/download/)
+- [Geyser (Velocity)](../proxy/geyser.md){ data-preview }
 
 !!! note "Geyser integration"
-    Hurricane is an add-on intended to work with Geyser. This is a functional integration requirement, not a verified hard dependency declared by plugin metadata. ERRSA uses Geyser on Velocity; do not install Geyser-Spigot solely for this integration.
+    Hurricane is an add-on intended to work with Geyser. This is a functional integration requirement, not a verified hard dependency declared by plugin metadata. ERRSA uses [Geyser on Velocity](../proxy/geyser.md). Do not install Geyser-Spigot solely for this integration.
 
 ---
 

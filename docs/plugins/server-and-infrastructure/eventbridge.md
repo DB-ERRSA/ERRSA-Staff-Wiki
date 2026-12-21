@@ -4,6 +4,8 @@
 
 <div class="errsa-plugin-status" data-root="../../../assets/wiki-sync/" data-plugin="EventBridge" data-server="survival" aria-live="polite"></div>
 
+**Primary Server · Paper** · [Proxy Server · EventBridge](../proxy/eventbridge.md)
+
 ## What Is EventBridge?
 
 EventBridge manages cross-server events, scheduling, player registration,

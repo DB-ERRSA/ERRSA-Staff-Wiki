@@ -13,11 +13,11 @@ Read the latest documented server releases below. Staff can update this page usi
 
 ### Major Additions
 
-- Added Invsee ++ with staff permissions
+- Added [InvSee++](../plugins/permissions-and-moderation/invseeplusplus.md) with staff permissions
 - Integrated Dyno into the Discord server
 - Added Discord webhook logging for in-game staff commands
-- Added MCLogs with staff permissions
-- Geyser updated to new Bedrock connectivity from RakNet to NetherNet, updating the Bedrock server address to tidysloth.wdn.gg:19132
+- Added MCLogs ([Primary](../plugins/server-and-infrastructure/mclogs.md) · [Proxy](../plugins/proxy/mclogs.md)) with staff permissions
+- [Geyser](../plugins/proxy/geyser.md) updated to new Bedrock connectivity from RakNet to NetherNet, updating the Bedrock server address to tidysloth.wdn.gg:19132
 
 
 ### Minor Additions
@@ -32,7 +32,7 @@ Read the latest documented server releases below. Staff can update this page usi
 - Deleted all traces of custom NBT items in both survivall and creative world
 - Tested chest shop in creative world
 - Tested event server setup
-- Fixed ExploitFixer config to decrease false flags
+- Fixed [ExploitFixer](../plugins/permissions-and-moderation/exploitfixer.md) config to decrease false flags
 - Fixed Themis config to decrease false flags
 - Updated Fillout forms to force more detail per submission
 - Fixed all custom plugins for permission based GUI interactions
@@ -43,7 +43,7 @@ Read the latest documented server releases below. Staff can update this page usi
 
 ### Tweaks and Changes
 
-- Added an auto-updater for geyser, floodgate, and via-version to proxy, and for floodgate on paper
+- Added automatic updates for [Geyser](../plugins/proxy/geyser.md), [Floodgate](../plugins/proxy/floodgate.md) and [ViaVersion](../plugins/proxy/viaversion.md) on the proxy, and for [Floodgate](../plugins/server-and-infrastructure/floodgate.md) on Paper
 - Fixed various minor bugs with guilds and quests
 
 ## Version 1.3.1 - Released 8/31/2026
@@ -76,7 +76,7 @@ Read the latest documented server releases below. Staff can update this page usi
 ### Minor Additions
 
 - Added “Server Lead” role for the MC committee lead (same permissions as Dev)
-- Migrated Maintenance plugin to proxy from survival server
+- Migrated [Maintenance](../plugins/proxy/maintenance.md) plugin to proxy from survival server
 - Overhaled ERRSA Core to V2
 - Added /map, /website, and /menu
 - Added portal to and from guild hall
@@ -92,7 +92,7 @@ Read the latest documented server releases below. Staff can update this page usi
 
 ## Version 1.2.1 - Released 5/11/2026
 
-- Update Geyser plugin (Velocity & Proxy) to allow v.26.0
+- Update [Geyser](../plugins/proxy/geyser.md) plugin (Velocity & Proxy) to allow v.26.0
 - Fixed Playerinit bug that assigned an additional default role (server: Survival) and skip user promotion
 
 ## Version 1.2.0 - Released 1/31/2026
@@ -100,13 +100,13 @@ Read the latest documented server releases below. Staff can update this page usi
 - Bought 2 additional servers and a proxy to connect them
 - Added the ability to allow shulkers to travel into the Overworld - [ShulkerReroute]
 - Made solution that automatically unlocks loot drops from players who died in a pvp battle rather than needing `/unlockdrops` from victims - [AutoUnlockPVPDrops]
-- Fixed the maitenance ‘can’t access maintenance.png’ bug - [Maintenance]
+- Fixed the maitenance ‘can’t access maintenance.png’ bug - [Maintenance](../plugins/proxy/maintenance.md)
 - Changed the cost of `/warp` from $50 to $0 - [WarpGUI]
 - Changed the cost of `/sethoome` from $250 to $0 - [WarpGUI]
 - Changed admin warp cooldown from 300 seconds to 0 seconds - [WarpGUI]
 - Added `/bypasstpcooldown` - ability to bypass warp cooldown for $15 - [WarpGUI]
 - Added velocity to proxy and connected all 3 servers - [Velocity]
-- Moved LuckPerms database to SQL to connect server - [LuckPerms]
+- Moved LuckPerms database to SQL to connect server - [LuckPerms on Primary](../plugins/permissions-and-moderation/luckperms.md) · [LuckPerms on Proxy](../plugins/proxy/luckperms.md)
 - Created Github developer page
 - Added ShulkerReroute and AutoUnlockPVPDrops plugin file structure to ERRSA Github
 
@@ -129,10 +129,10 @@ Read the latest documented server releases below. Staff can update this page usi
 
 - Changed the cost of ‘/home’ from $50 to $0 – [WarpGUI]
 - Updated CoreProtect from v22.4 to v23.0 – [CoreProtect]
-- Updated Maintenance MOTD from server release message to “Closed for Maintenance” – [Maintenance]
+- Updated Maintenance MOTD from server release message to “Closed for Maintenance” – [Maintenance](../plugins/proxy/maintenance.md)
 - Enabled the buying of stacks in shops - [QuickShop-Hikari]
 - Allowed Piston movement outside of claims – [GriefPrevention]
-- Added Simple Voice Chat Plugin – [VoiceChat]
+- Added Simple Voice Chat Plugin – [VoiceChat on Primary](../plugins/display-and-media/voicechat.md) · [VoiceChat on Proxy](../plugins/proxy/voicechat.md)
 
 ## Version 1.0.0 - Released 8/29/2025
 

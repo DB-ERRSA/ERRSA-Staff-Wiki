@@ -79,7 +79,7 @@ As an Admin:
 
 - Use `/spark tps` to check for backend performance problems when accessible, and note whether the issue affects the proxy, one backend, or a specific world.
 - Record the approximate start time and observable symptoms.
-- Preserve relevant logs or affected coordinates when available. Admins can use `/mclogs` and `/mclogs list` to locate relevant logs; follow the privacy precautions from [Module 5](mod5.md){ data-preview }.
+- Preserve relevant logs or affected coordinates when available. Admins can use `/mclogs` and `/mclogs list` to locate relevant logs; check [Primary](../../plugins/server-and-infrastructure/mclogs.md) or [Proxy](../../plugins/proxy/mclogs.md) as appropriate and follow the privacy precautions from [Module 5](mod5.md){ data-preview }.
 - Notify a Developer or Server Lead immediately for crashes and major outages.
 - Do not repeatedly restart servers or attempt uncontrolled fixes.
 

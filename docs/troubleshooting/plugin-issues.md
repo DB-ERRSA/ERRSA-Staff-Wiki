@@ -227,7 +227,7 @@ Identify the affected server or service, expected and actual behavior and first 
 **Developer Troubleshooting**
 
 - Read the complete error and surrounding messages. Identify relevant exceptions and `Caused by` statements.
-- Review historical logs and crash reports using MCLogs or Apex Hosting.
+- Review historical logs and crash reports using mclo.gs on [Primary](../plugins/server-and-infrastructure/mclogs.md) or [Proxy](../plugins/proxy/mclogs.md), or check Apex Hosting.
 - Investigate affected plugins, dependencies and services. Check official documentation, GitHub issues and support resources.
 - Reproduce on the Testing Server where appropriate. Assess the cause, frequency and impact before changing anything.
 

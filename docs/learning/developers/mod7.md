@@ -16,7 +16,9 @@ This makes it possible to create separate environments, such as the Survival and
 
 ERRSA MC uses the plugin [LuckPerms](../../plugins/permissions-and-moderation/luckperms.md#what-is-luckperms){ data-preview } for permission management. LuckPerms provides in-game commands for promotions & demotions, managing group & permissions, and much more. It also features an online visual editor for reviewing and modifying the permission structure.
 
-Because ERRSA MC operates as a network, LuckPerms connects through the proxy and communicates with each individual Paper server. Permission data is stored centrally in our [SQL database](../../tools/phpmyadmin/index.md){ data-preview }, allowing player groups and permissions to remain consistent regardless of which server they join.
+Because ERRSA MC operates as a network, [LuckPerms](../../plugins/proxy/luckperms.md){ data-preview } connects through the proxy and communicates with each
+individual Paper server. Permission data is stored centrally in our [SQL database](../../tools/phpmyadmin/index.md){ data-preview },
+allowing player groups and permissions to remain consistent regardless of which server they join.
 
 There is one exception to this setup: the testing server.
 

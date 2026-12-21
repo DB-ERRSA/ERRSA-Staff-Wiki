@@ -164,7 +164,7 @@ previously needed Apex support to recover additional files, but recovery is not 
 
 | Option | Purpose |
 | --- | --- |
-| **Additional Ports** | Allows additional network ports to be allocated to the server. Certain plugins, such as [Simple Voice Chat](../../plugins/display-and-media/voicechat.md){ data-preview }, require a separate port to communicate with players or external services. |
+| **Additional Ports** | Allows additional network ports to be allocated to the server. Certain plugins, such as [Simple Voice Chat](../../plugins/proxy/voicechat.md){ data-preview }, require a separate port to communicate with players or external services. |
 | **MySQL Database** | Provides access to MySQL databases and their connection information. Databases allow plugins and external services to store, retrieve, and share information outside of the server's local files. |
 | **Subdomains** | Allows a readable server address to be configured instead of requiring players to enter an IP address and port. ERRSA MC uses `errsa.mc.gg` for the Velocity Proxy Server, which serves as the entry point for the entire network. |
 
@@ -224,7 +224,7 @@ This works alongside network protections to prevent unauthorized direct connecti
 
 ### Typical Velocity Files
 
-The Velocity Proxy Server has its own files, configurations, plugins, and logs, separate from those of the Paper Servers.
+The Velocity Proxy Server has its own files, configurations, [plugins](../../plugins/index.md#proxy-server), and logs, separate from those of the Paper Servers.
 
 A typical Velocity file structure may look like this:
 
@@ -369,21 +369,21 @@ detailed compatibility checks come in [Module 2 · Plugin Management](mod2.md){ 
 
 ### Java Edition: ViaVersion
 
-ERRSA MC uses a plugin called [ViaVersion](../../plugins/i) on the Velocity proxy server. It allows supported 
+ERRSA MC uses a plugin called [ViaVersion](../../plugins/proxy/viaversion.md){ data-preview } on the Velocity proxy server. It allows supported
 newer Minecraft Java Edition clients to connect to an older Java Edition server by translating network packets between versions.
 
 For example, a server running Minecraft 1.18.2 could allow a player using Minecraft 1.21.11 to connect, provided the installed 
-ViaVersion release supports that combination. The server still runs its original gameplay version; newer blocks and features 
+[ViaVersion](../../plugins/proxy/viaversion.md) release supports that combination. The server still runs its original gameplay version; newer blocks and features
 are not added. ERRSA MC does not support older clients connecting to a newer server.
 
 ### Bedrock Edition: Geyser & Floodgate
 
 ERRSA also supports Bedrock players through two related tools:
 
-- [Geyser](../../plugins/server-and-infrastructure/geyser-spigot.md){ data-preview } translates the Bedrock protocol so players can connect to the Java-based network.
-- [Floodgate](../../plugins/server-and-infrastructure/floodgate.md){ data-preview } supports Bedrock account access without requiring each Bedrock player to own or authenticate using a Java Edition account.
+- [Geyser](../../plugins/proxy/geyser.md){ data-preview } translates the Bedrock protocol so players can connect to the Java-based network.
+- [Floodgate](../../plugins/proxy/floodgate.md){ data-preview } supports Bedrock account access without requiring each Bedrock player to own or authenticate using a Java Edition account.
   
-ERRSA runs the connection-facing components at the proxy, with additional Paper-side Floodgate functionality where
+ERRSA runs the connection-facing components at the proxy, with additional [Paper-side Floodgate](../../plugins/server-and-infrastructure/floodgate.md){ data-preview } functionality where
   needed. The precise placement matters when using Paper-side integrations or Floodgate's API. This is a connection and
   identity system, not just a version converter.
 

@@ -4,6 +4,8 @@
 
 <div class="errsa-plugin-status" data-root="../../../assets/wiki-sync/" data-plugin="MiniMOTD" data-server="survival" aria-live="polite"></div>
 
+**Primary Server · Paper** · [Proxy Server · MiniMOTD](../proxy/minimotd.md)
+
 ## What Is MiniMOTD?
 
 MiniMOTD controls how the Minecraft server appears in the multiplayer server list, including its MOTD, icon, and displayed player-count information.

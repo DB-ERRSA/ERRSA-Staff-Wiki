@@ -4,6 +4,8 @@
 
 <div class="errsa-plugin-status" data-root="../../../assets/wiki-sync/" data-plugin="Rank-Progression" data-server="survival" aria-live="polite"></div>
 
+**Primary Server · Paper** · [Proxy Server · Rank Progression Proxy](../proxy/rank-progression-proxy.md)
+
 ## What Is Rank Progression?
 
 Rank Progression is a custom ERRSA plugin that supports server-specific progression and rank-related workflows.
@@ -50,5 +52,7 @@ ERRSA uses Rank Progression for progression logic that is specific to the Minecr
 
 ## Related Resources
 
-!!! info "Documentation coming soon"
-    This is a custom ERRSA plugin. Documentation will be added here when available.
+## Related Resources
+
+- [Plugin Download ↗](https://github.com/DB-ERRSA/Rank-Progression/releases){ .md-button .md-button--primary }
+- [Plugin Documentation ↗](https://github.com/DB-ERRSA/Rank-Progression){ .md-button .md-button--primary }

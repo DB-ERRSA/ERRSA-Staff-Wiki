@@ -44,7 +44,7 @@ For example:
 | [GriefPrevention](../../plugins/permissions-and-moderation/griefprevention.md){ data-preview } | Protects player claims and helps prevent griefing. |
 | [LuckPerms](../../plugins/permissions-and-moderation/luckperms.md){ data-preview } | Manages groups and permission assignments. |
 | [Multiverse-Core](../../plugins/worlds-and-building/multiverse-core.md){ data-preview } | Allows multiple worlds to exist on a Paper server. |
-| [Geyser](../../plugins/server-and-infrastructure/geyser-spigot.md){ data-preview } | Translates Bedrock protocol traffic for Java-based servers. |
+| [Geyser](../../plugins/proxy/geyser.md){ data-preview } | Translates Bedrock protocol traffic for Java-based servers. |
 | [ERRSA-MC-Core](../../plugins/server-and-infrastructure/errsa-mc-core.md){ data-preview } | Provides custom functionality developed for ERRSA. |
 
 Some plugins operate independently, while others depend on additional plugins, shared services, 
@@ -331,14 +331,14 @@ Meeting the Java requirement does not guarantee that the plugin is compatible wi
 ### Multi-Version Support
 
 As explained in [Module 1 · Server Architecture](mod1.md#minecraft-versions-player-compatibility){ data-preview }, 
-ViaVersion translates packets from newer clients into a format the server understands. It does not change the server 
+[ViaVersion](../../plugins/proxy/viaversion.md){ data-preview } translates packets from newer clients into a format the server understands. It does not change the server
 version or add newer gameplay content.
 
 These tools help clients communicate with the server, but they do not automatically make outdated plugins compatible with newer server software.
 
 For example:
 
-> A player running a newer Minecraft client may successfully connect through ViaVersion.
+> A player running a newer Minecraft client may successfully connect through [ViaVersion](../../plugins/proxy/viaversion.md).
 >
 > However, a plugin installed on Paper must still be compatible with the server software and its underlying Minecraft version.
 
@@ -492,7 +492,7 @@ This means a plugin's dependency requirements may extend beyond other `.jar` fil
 For example, [EventBridge](../../plugins/server-and-infrastructure/eventbridge.md){ data-preview } operates across 
 Velocity and Paper to manage events throughout the ERRSA MC Network.
 
-The Velocity component manages player access and transfers between servers, while the Paper component manages event 
+The [Velocity component](../../plugins/proxy/eventbridge.md){ data-preview } manages player access and transfers between servers, while the Paper component manages event
 functionality within the Minecraft server itself.
 
 These components communicate with each other, allowing staff to manage events across multiple servers rather than being 
