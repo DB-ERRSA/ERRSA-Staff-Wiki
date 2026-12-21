@@ -112,7 +112,8 @@ Admins use the following confirmed ERRSA diagnostic commands when gathering info
 
 ### Checking Logs
 
-Admins have access to [mclogs on Primary](../../plugins/server-and-infrastructure/mclogs.md), including `/mclogs` and `/mclogs list`. For connection and transfer issues, check whether you also need the [proxy log](../../plugins/proxy/mclogs.md).
+Admins have access to [mclogs](../../plugins/server-and-infrastructure/mclogs.md) on the `Primary` server, including `/mclogs` and `/mclogs list`. It helps you collect the right log
+when a player reports a crash, a command error, or another technical problem.
 
 - Use `/mclogs` when you need the **current server log**. It uploads that log and gives you a link to share with the appropriate staff.
 - Use `/mclogs list` when the issue happened earlier. It shows available logs and reports so you can identify what might contain the error. **Listing a file does not upload it.**
