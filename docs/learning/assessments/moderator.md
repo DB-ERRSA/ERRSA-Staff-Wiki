@@ -17,9 +17,11 @@ tags:
 
 ---
 
-## 1. A New Rule Report
+## 1. Helping a New Player
 
-A player says someone is swearing in public chat, but offers no screenshot. What should you check, how should you communicate, and where do you record a formal action?
+A new player has joined the server but is unsure how to complete registration. They have accepted the rules and submitted 
+their ERAU email but have not received a verification request. How would you guide the player through the registration process? 
+What information would you ask for, what resources would you use, and when would you involve another staff member?
 
 
 ## 2. An Unclear Theft Accusation
@@ -37,13 +39,21 @@ A single Themis alert appears after a Bedrock player lags. What would you do bef
 Two players argue publicly and demand opposing punishments. How do you calm the situation and preserve evidence?
 
 
-## 5. Immediate Containment
+## 5. Troubleshooting a Player Issue
 
-A player is actively disrupting others and you cannot safely resolve the situation alone. Explain when a short jail is appropriate, who you contact, how you hand off the incident, and when a temporary ban may be needed. How would your answer differ if the only evidence were Themis alerts?
+A player says they can no longer build inside their friend's claim, even though they were able to yesterday. 
+What questions would you ask to narrow down the issue? How would you help the player troubleshoot it, and when would 
+you escalate the issue to an Admin?
 
 ## 6. A Staff Record
 
 You issued an authorized warning after reviewing evidence. What should the Player record contain?
+
+## 7. Answering an Unfamiliar Question
+
+A player asks how to create a guild and whether there are any requirements. You have never created a guild yourself and 
+are unsure of the answer. How would you find and verify the correct information? How would you respond to the player if 
+you could not immediately find an answer?
 
 ---
 

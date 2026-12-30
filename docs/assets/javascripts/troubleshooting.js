@@ -3,7 +3,7 @@
 (() => {
   const guide = document.querySelector('.trouble-wizard[data-start]');
   if (!guide) return;
-  const addresses = { java: 'errsa.mc.gg', bedrock: 'tidysloth.wdn.gg', port: '19132' };
+  const addresses = { java: 'errsa.mc.gg', bedrock: 'errsa.mc.gg', port: '19132' };
   const code = value => {
     const tag = document.createElement('code');
     tag.textContent = value;
@@ -108,36 +108,26 @@
     visit(steps.pop() || (current().includes('-') ? current().split('-')[0] : start), steps);
   });
   restart.addEventListener('click', () => visit(start, []));
-  const find = document.querySelector('.trouble-find');
-  const search = find.querySelector('input');
-  function filter() {
-    const words = search.value.toLowerCase().trim().split(/\s+/);
-    let matches = 0;
-    for (const q of cases) {
-      const text = q.textContent.toLowerCase();
-      q.hidden = !words.every(w => text.includes(w));
-      if (!q.hidden) matches++;
+    function openStep() {
+      const id = location.hash.slice(1);
+
+      if (pattern.test(id) && byId(id)) {
+        history.replaceState(
+          history.state,
+          '',
+          guided(new URL(location.href), id)
+        );
+      }
+
+      show(location.hash === '#guide');
     }
-    find.querySelector('span').textContent = matches + ' of ' + cases.length;
-    document.querySelectorAll('.trouble-find ~ h3').forEach(h => {
-      let next = h.nextElementSibling;
-      while (next?.matches('details[hidden]')) next = next.nextElementSibling;
-      h.hidden = !next?.matches('details');
+
+    window.addEventListener('popstate', openStep);
+    window.addEventListener('hashchange', openStep);
+
+    openStep();
+
+    cases.forEach(q => {
+      q.hidden = true;
     });
-  }
-  search.addEventListener('input', filter);
-  find.hidden = false;
-  filter();
-  function reveal() {
-    const id = location.hash.slice(1);
-    if (!pattern.test(id) || !byId(id)) return;
-    search.value = '';
-    filter();
-    byId(id).closest('details').open = true;
-    byId(id).scrollIntoView({block:'start'});
-  }
-  window.addEventListener('popstate', () => show(location.hash === '#guide'));
-  window.addEventListener('hashchange', reveal);
-  show();
-  reveal();
 })();

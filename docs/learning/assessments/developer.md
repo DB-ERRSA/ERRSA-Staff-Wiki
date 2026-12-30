@@ -39,6 +39,34 @@ Players report an inventory change after world teleportation. Outline evidence p
 
 Describe what a Developer should include in a technical incident handoff, including logs, affected systems, changes made, testing, rollback plan, and unresolved risks.
 
+## 6. Player Registration
+
+A player has approved their registration request through their ERAU email but remains in the  `PlayerInit` world and cannot access 
+the rest of the server. Explain how the registration process works from the moment a player submits their email to the 
+completion of registration. How would you determine where the process failed, and what precautions would you take when 
+handling the player's information?
+
+
+## 7. Plugin Development
+
+You have been assigned to develop a new feature that rewards players for completing certain activities on the server. 
+How would you determine whether to modify an existing plugin or create a new one? Walk through your development process, 
+including planning, identifying dependencies, writing and testing the feature, documenting your work, and preparing it for release.
+
+
+## 8. External Tools & Integrations
+
+Players report that their statistics are no longer updating on the Server Handbook website, although their statistics 
+appear correct in-game. What external tools and services could be involved? How would you determine where the information 
+is failing to update, and what precautions would you take when accessing these systems?
+
+
+## 9. Developer Authority & Approval
+
+You have independently developed a new feature that you believe would improve the player experience. The feature has been 
+successfully tested. What are you authorized to do independently? What requires Server Lead approval? How would you 
+present the feature for review, and when would it be appropriate to discuss or announce it to players?
+
 ---
 
 ## Assessment Completion

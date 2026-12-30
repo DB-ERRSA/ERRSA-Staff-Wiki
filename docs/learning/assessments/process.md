@@ -81,7 +81,9 @@ Final promotion decisions remain at the discretion of the Server Lead. In additi
 - **Engagement:** Their involvement and continued contributions to the server and staff team.
 - **Trust:** Their reliability, maturity, and ability to handle additional responsibilities.
 
-A satisfactory assessment demonstrates readiness, but does not automatically entitle a candidate to a promotion or additional permissions. Likewise, an unsatisfactory result is not a permanent barrier to advancement.
+A satisfactory assessment demonstrates readiness, but does not necessarily demonstrate engagement or trust. Conversely, 
+an unsatisfactory result is not a permanent barrier to advancement. It is an opportunity to continue learning and developing 
+the skills expected of the role.
 
 Ultimately, promotions are based on the Server Lead's overall assessment of a candidate's readiness and suitability for the position.
 
