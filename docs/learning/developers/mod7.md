@@ -232,7 +232,9 @@ However, they should be used with extreme caution. A wildcard can grant access t
 !!! warning "Unintended behavior"
     Developers automatically receive all permissions because they are given the `*` wildcard. This includes permissions that bypass costs, cooldowns, and other gameplay restrictions.
 
-    These permissions can cause unintended behavior when testing plugins or playing normally on the server. Whenever possible, test plugins and investigate bugs using an alternate account, or temporarily remove your Developer group to avoid unintentionally bypassing normal gameplay restrictions.
+    These permissions can cause unintended behavior when testing plugins or playing normally on the server. 
+    Whenever possible, test plugins and investigate bugs using an alternate account, or temporarily remove your 
+    Developer group to avoid unintentionally bypassing normal gameplay restrictions.
 
 ### Editing Permissions and Nodes
 

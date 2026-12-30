@@ -82,7 +82,7 @@
         <a href="logging-documentation/#41-investigate-and-decide" data-preview>4.1 Investigate and decide</a>
         <a href="logging-documentation/#42-send-a-written-warning" data-preview>4.2 Written warnings</a>
         <a href="logging-documentation/#43-send-a-disciplinary-action-notice" data-preview>4.3 Action notices</a>
-        <a href="logging-documentation/#44-keep-an-incident-record" data-preview>4.4 Incident records</a>
+        <a href="logging-documentation/#44-incident-records" data-preview>4.4 Incident records</a>
         <a href="logging-documentation/#45-student-conduct-escalation" data-preview>4.5 Conduct escalation</a>
         <a href="server-version/#51-version-numbers" data-preview>5.1 Version numbers</a>
         <a href="server-version/#52-release-notes" data-preview>5.2 Release notes</a>

@@ -45,7 +45,7 @@ Use these procedures to respond consistently to player reports and server incide
 ### 3.2.1 Server Crashes { .situation-heading }
 ??? info "3.2.1 Server Crashes"
 
-    - Mods/Admin → Immediately notify a Developer or Committee Lead.
+    - Mods/Admin → Immediately notify a Developer or Server Lead.
 
     - Check Discord staff channels for updates from the technical team.
 
@@ -353,7 +353,7 @@ Use these procedures to respond consistently to player reports and server incide
 
 - Appeals **must** be submitted through the [Official Appeal Form](https://forms.fillout.com/t/aqN78Bu5osus) which can be found in the welcome channel on Discord, or in the player's student email after a formal written statement has been issued.
 
-- Appeals will be reviewed by the committee lead, and if appropriate for an appeal, voted on by the staff team to determine a decision.
+- Appeals will be reviewed by the Server Lead, and if appropriate for an appeal, voted on by the staff team to determine a decision.
 
 - Staff who issued the punishment may provide additional context if called upon.
 
@@ -365,7 +365,7 @@ Use these procedures to respond consistently to player reports and server incide
 
 - Developers review technical suggestions (plugins, builds, gameplay).
 
-- Committee Lead reviews staff and rule-related suggestions.
+- Server Lead reviews staff and rule-related suggestions.
 
 - All suggestions should receive a staff response, even if denied, to maintain transparency.
 

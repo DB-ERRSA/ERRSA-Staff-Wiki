@@ -32,7 +32,7 @@ If replacement is justified, match only what can reasonably be verified. Do not 
 
 When an item is still available for inspection, hover over it in an inventory and check its **item type, quantity, name, enchantments, durability, and description (lore)**. For a shulker box or another container item, its contents may need separate inspection. Record screenshots of the relevant item details before making any edits.
 
-CoreProtect's container logs can help verify *what type and how many* items moved, but they may not establish every enchantment or custom item property from an earlier loss. If an original item is gone and there is no reliable screenshot, matching example, or other evidence, **do not assume a normal item and a specially modified item are equivalent**. Refer complicated custom-data or offline-inventory cases to a Developer before attempting to recreate them.
+CoreProtect's container logs can help verify *what type and how many* items moved, but they may not establish every enchantment or custom item property from an earlier loss. If an original item is gone and there is no reliable screenshot, matching example, or other evidence, **do not assume a normal item and a specially modified item are equivalent**. Escalate complicated custom-data or offline-inventory cases to a Developer before attempting to recreate them.
 
 **Example: a missing pickaxe:** A log showing one netherite pickaxe moved does not verify its name and enchantments. Check screenshots, remaining copies, or other reliable evidence before reconstructing a custom item.
 
@@ -53,7 +53,7 @@ A player says a shulker containing enchanted tools disappeared. Before making a 
 
 !!! warning "Complex Item Recovery Requires Authorization"
     Custom shulkers, offline inventories, and items with unusual data require careful verification. Client-side mods such as [NBT Tooltip and ShulkerBoxTooltip](intro.md#recommended-client-side-mods){ data-preview } can assist with inspecting item properties and container contents without unnecessarily modifying a player's inventory or the world.
-    Preserve the evidence and obtain approval from a Developer or Server Lead before reconstructing complex items rather than guessing at item-giving or NBT commands.
+    Preserve the evidence and obtain approval from the Server Lead before reconstructing complex items rather than guessing at item-giving or NBT commands.
 
 
 ---

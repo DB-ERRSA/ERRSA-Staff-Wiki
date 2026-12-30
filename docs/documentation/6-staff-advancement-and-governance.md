@@ -42,9 +42,6 @@ These factors are used to determine whether a staff member is prepared to take o
 
 Relevant learning modules and supervised exercises are part of the assessment. Reviewers provide their recommendations and record results privately; the Server Lead approves normal appointments and promotions. Completing an assessment does not guarantee selection or grant permissions.
 
-!!! important "Restoration authorization"
-    Admin certification does not independently authorize CoreProtect rollbacks or complex item reconstruction. These require separate Server Lead authorization as described in the [Assessment Process](../learning/assessments/process.md){ data-preview }.
-
 ---
 
 ## 6.2 Demotions & Removal
@@ -142,7 +139,7 @@ Retaliation against a staff member or student for raising a legitimate concern i
 ---
 
 <nav class="handbook-next" aria-label="Continue reading">
-  <a href="/documentation/">
+  <a href="../documentation/">
     <span class="handbook-next__copy"><small>Back to</small><strong>Handbook index</strong><span>Return to all handbook sections.</span></span>
     <span class="handbook-next__arrow" aria-hidden="true">→</span>
   </a>

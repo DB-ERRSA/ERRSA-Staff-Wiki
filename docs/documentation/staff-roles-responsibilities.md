@@ -13,7 +13,7 @@ tags:
 
 The ERRSA Minecraft Server follows a linear chain of command to ensure smooth operations and accountability.
 
-- Helper → Isn’t a specific role and isn't held to any staff responsibilities, but can contribute to a specific project, such as organizing events, or building spawn.
+- Helper → Isn’t a specific role and isn't held to any staff responsibilities, but can contribute to a specific project, such as organizing events, or building spawn. 
 
 - Moderator → Player support, answers questions, and handles immediate in-game issues such as rule enforcement.
 
@@ -49,7 +49,7 @@ Staff members serve as role models for the community. Misuse of power or repeate
 
 ## 2.3 Staff Roles
 
-The Executive Board provides oversight. The Committee Lead directs the server team; Developers maintain its technical systems; Admins handle escalations; and Moderators resolve day-to-day player issues.
+The Executive Board provides oversight. The Server Lead directs the server team; Developers maintain its technical systems; Admins handle escalations; and Moderators resolve day-to-day player issues.
 
 
 ??? info "Moderator"

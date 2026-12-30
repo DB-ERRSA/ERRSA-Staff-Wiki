@@ -146,13 +146,13 @@ Afterward, verify that players can reconnect and that the affected feature actua
 
 ## Recognizing Common Operational Problems
 
-| Symptom | Useful first check | Next step |
-| --- | --- | --- |
-| Players cannot join | Determine whether it affects one player, one backend, or the network. | Escalate proxy or backend errors to a Developer. |
+| Symptom | Useful first check | Next step                                                       |
+| --- | --- |-----------------------------------------------------------------|
+| Players cannot join | Determine whether it affects one player, one backend, or the network. | Escalate proxy or backend errors to a Developer.                |
 | Server feels laggy | Note when it started, which world is affected, and whether a farm or event is involved. | Report relevant observations; do not disable systems at random. |
-| A command suddenly stops working | Compare roles, contexts, recent changes, and plugin status. | Investigate permissions or refer to the Developer. |
-| A plugin reports errors | Preserve the relevant log lines and timing. | Developer reviews the underlying issue. |
-| Server crashes | Follow the crash procedure immediately. | Developer or Server Lead coordinates recovery. |
+| A command suddenly stops working | Compare roles, contexts, recent changes, and plugin status. | Investigate permissions or escalate to a Developer.             |
+| A plugin reports errors | Preserve the relevant log lines and timing. | Developer reviews the underlying issue.                         |
+| Server crashes | Follow the crash procedure immediately. | Developer or Server Lead coordinates recovery.                  |
 
 The [Troubleshooting](../../troubleshooting/index.md){ data-preview } section and tool pages provide additional reference information.
 
