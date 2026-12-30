@@ -141,6 +141,6 @@ Retaliation against a staff member or student for raising a legitimate concern i
 <nav class="handbook-next" aria-label="Continue reading">
   <a href="../">
     <span class="handbook-next__copy"><small>Back to</small><strong>Handbook index</strong><span>Return to all handbook sections.</span></span>
-    <span class="handbook-next__arrow" aria-hidden="true">→</span>
+    <span class="handbook-next__arrow" aria-hidden="true">←</span>
   </a>
 </nav>
