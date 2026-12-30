@@ -129,7 +129,7 @@ This separate ERRSA training example recorded **79 blocks changed across 2 chunk
 
 CoreProtect confirms that blocks changed, not whether removing them was appropriate. Compare the results to the verified report and seek a second review if you cannot explain a difference.
 
-For large or complex corrections, ask a Developer or Server Lead to review the scope. If a rollback was incorrect, preserve what happened and get help before attempting `/co restore`; blindly reversing commands can make the issue worse. See the [CoreProtect command reference](https://docs.coreprotect.net/commands/){ target="_blank" }.
+For large or complex corrections, ask the Server Lead to review the scope. If a rollback was incorrect, preserve what happened and get help before attempting `/co restore`; blindly reversing commands can make the issue worse. See the [CoreProtect command reference](https://docs.coreprotect.net/commands/){ target="_blank" }.
 
 ---
 

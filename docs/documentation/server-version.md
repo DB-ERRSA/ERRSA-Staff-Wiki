@@ -17,13 +17,13 @@ Version numbers help staff communicate the scope of a release. The [server chang
 | Major (`0.X.0`) | Significant feature, plugin, or gameplay change. |
 | Minor (`0.0.X`) | Small bug fix or configuration adjustment.       |
 
-For example, when updating from version `1.3.4`, a significant new plugin release will become `1.4.0`; but a bug fix will become `1.3.5`. 
+For example, when updating from version `1.0.0`, a significant new plugin release will become `1.1.0`; but a bug fix will become `1.0.1`. 
 
 ---
 
 ## 5.2 Release Notes
 
-Always update the [server changelog](../changelog/releases.md){ data-preview } when a release is approved. The version will also need to be updated in the miniMOTD plugin's config file, as that is what is displayed on the server browser. Verify the live server states the most recent version in changelog whenever an update is made.
+Always update the [server changelog](../changelog/releases.md){ data-preview } when a release is approved. The version will also need to be updated in the [miniMOTD](../plugins/proxy/minimotd.md){ data-preview } plugin's config file, as that is what is displayed on the server browser. Verify the live server states the most recent version in changelog whenever an update is made.
 
 ---
 
