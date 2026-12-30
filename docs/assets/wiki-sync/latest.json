@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T17:24:36.709439+00:00",
+  "checkedAt": "2026-12-30T17:09:17.531457+00:00",
   "plugins": {
     "survival": {
       "coreprotect": {
@@ -30,8 +30,8 @@
         "gameVersion": null
       },
       "viaversion": {
-        "version": "5.13.3-SNAPSHOT+1187",
-        "url": "https://modrinth.com/plugin/viaversion/version/TfM1sYji",
+        "version": "5.13.3-SNAPSHOT+1190",
+        "url": "https://modrinth.com/plugin/viaversion/version/ywEkwYPc",
         "source": "Modrinth",
         "gameVersion": null
       },
