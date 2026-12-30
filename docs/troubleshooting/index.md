@@ -26,7 +26,11 @@ Ask **“What was the last thing that worked?”** Pick the closest match for st
 
 ## Handoff checklist
 
-For an unresolved issue, send one clear example through the [staff chain of command](../documentation/staff-roles-responsibilities.md#21-chain-of-command). Omit private account details and redact screenshots. Use [Staff Actions & Records](../documentation/logging-documentation.md) for the incident record when needed.
+If you are unable to resolve an issue, escalate it through the [staff chain of command](../documentation/staff-roles-responsibilities.md#21-chain-of-command). Provide a clear description 
+of the issue, any troubleshooting steps already taken, and their results. Include relevant screenshots or error messages when available, 
+ensuring any sensitive information is redacted.
+
+Refer to [Staff Actions & Records](../documentation/logging-documentation.md) if an incident report is necessary.
 
 ```text
 Player or service affected and scope:

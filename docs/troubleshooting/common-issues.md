@@ -10,19 +10,13 @@ tags:
 
 For registered players, [choose a connection or gameplay issue](#q13). For a new player who has reached the rules or email prompt, [check registration](player-registration.md#q2){ #registration }.
 
-[← All troubleshooting guides](index.md){ .md-button .trouble-guide-back } &nbsp; [Quick reference ↓](#connection-checks)
+[← All troubleshooting guides](index.md){ .md-button .trouble-guide-back }
 
 <div id="guide" class="trouble-wizard" data-start="q1" hidden aria-label="Connection &amp; common issues">
   <div class="trouble-wizard__top"><span class="trouble-wizard__eyebrow">Connection &amp; common issues</span><span class="trouble-wizard__progress"></span></div>
   <div class="trouble-wizard__content" aria-live="polite"></div>
   <div class="trouble-wizard__footer"><button type="button" class="trouble-wizard__back">← Previous question</button><button class="trouble-wizard__restart" type="button"><img class="trouble-refresh-icon" src="../../assets/images/refresh.svg" alt="" width="18" height="18">Start over</button></div>
 </div>
-
-## Connection checks
-
-Open a topic to see every answer and its staff references.
-
-<div class="trouble-find" hidden><input type="search" aria-label="Search this guide" placeholder="Search this guide"><span aria-live="polite"></span></div>
 
 <details class="trouble-case" id="q1" markdown="1">
 <summary>1 · Registration status</summary>
@@ -51,7 +45,7 @@ If the player cannot reach ERRSA at all, start with the connection check even if
 
 </details>
 
-### Common player issues
+<!-- Common player issues -->
 
 <details class="trouble-case" id="q13" markdown="1">
 <summary>13 · Connection and common issues</summary>
@@ -130,7 +124,7 @@ If the player cannot reach ERRSA at all, start with the connection check even if
 
 </details>
 
-### Java connections
+<!-- Java connections -->
 
 <details class="trouble-case" id="q15" markdown="1">
 <summary>15 · Java connection errors</summary>
@@ -573,7 +567,7 @@ Confirm the Java address <span data-entry="java">[Java address](../learning/deve
 
 </details>
 
-### Kicks, disconnections and outages
+<!-- Kicks, disconnections and outages -->
 
 <details class="trouble-case" id="q25" markdown="1">
 <summary>25 · Disconnections and kicks</summary>
@@ -962,7 +956,7 @@ Request the exact message or a redacted screenshot. Record edition, version, app
 
 </details>
 
-### Bedrock connections
+<!-- Bedrock connections -->
 
 <details class="trouble-case" id="q34" markdown="1">
 <summary>34 · Bedrock connection errors</summary>
@@ -1154,7 +1148,7 @@ Use <span data-entry="bedrock">[Bedrock address and port](../changelog/releases.
 
 **Handled by** · Moderator
 
-**References** · [Bedrock connection update](../changelog/releases.md)
+**References** · [Geyser](../plugins/proxy/geyser.md)
 
 </div>
 
@@ -1283,13 +1277,13 @@ Use <span data-entry="bedrock">[Bedrock address and port](../changelog/releases.
 
 **Handled by** · Moderator
 
-**References** · [Bedrock connection update](../changelog/releases.md)
+**References** · [Geyser](../plugins/proxy/geyser.md)
 
 </div>
 
 </details>
 
-### Server and world access
+<!-- Server and world access -->
 
 <details class="trouble-case" id="q42" markdown="1">
 <summary>42 · Server and world access</summary>
@@ -1599,7 +1593,7 @@ Record their current server and world, destination, command, portal or menu and 
 
 </details>
 
-### Lag and performance
+<!-- Lag and performance -->
 
 <details class="trouble-case" id="q48" markdown="1">
 <summary>48 · Lag and performance</summary>
@@ -1845,7 +1839,7 @@ Ask what slows down. Examples include low FPS, screen freezing, rubber-banding, 
 
 </details>
 
-### Claims and protections
+<!-- Claims and protections -->
 
 <details class="trouble-case" id="q53" markdown="1">
 <summary>53 · Claims and world protections</summary>
@@ -2031,7 +2025,7 @@ These steps apply to **[GriefPrevention](../plugins/permissions-and-moderation/g
 
 </details>
 
-### Items and inventories
+<!-- Items and inventories -->
 
 <details class="trouble-case" id="q57" markdown="1">
 <summary>57 · Missing items and inventory</summary>
@@ -2199,7 +2193,7 @@ Record username, world, coordinates and when the items were last accounted for. 
 
 </details>
 
-### Teleportation, homes and warps
+<!-- Teleportation, homes and warps -->
 
 <details class="trouble-case" id="q61" markdown="1">
 <summary>61 · Teleportation, homes and warps</summary>
@@ -2371,7 +2365,7 @@ Confirm the command or menu, current world, destination and exact error. Check a
 
 </details>
 
-### Ranks and rewards
+<!-- Ranks and rewards -->
 
 <details class="trouble-case" id="q65" markdown="1">
 <summary>65 · Ranks and rewards</summary>
@@ -2558,7 +2552,7 @@ Confirm the username and any recent account transfer. Compare recorded playtime 
 
 </details>
 
-### Economy and chest shops
+<!-- Economy and chest shops -->
 
 <details class="trouble-case" id="q70" markdown="1">
 <summary>70 · Economy and chest shops</summary>
@@ -2782,7 +2776,7 @@ Confirm the username, transaction, item, quantity and approximate time. Collect 
 
 </details>
 
-### Guilds and quests
+<!-- Guilds and quests -->
 
 <details class="trouble-case" id="q75" markdown="1">
 <summary>75 · Guilds and quests</summary>
@@ -3052,7 +3046,7 @@ Confirm the username, guild or quest, player’s role or quest status and releva
 
 </details>
 
-### Chat and voice
+<!-- Chat and voice -->
 
 <details class="trouble-case" id="q81" markdown="1">
 <summary>81 · Chat and proximity voice chat</summary>
@@ -3308,7 +3302,7 @@ Confirm the player’s edition, version, affected feature, whether others are af
 
 </details>
 
-### PvP and other issues
+<!-- PvP and other issues -->
 
 <details class="trouble-case" id="q87" markdown="1">
 <summary>87 · PvP</summary>

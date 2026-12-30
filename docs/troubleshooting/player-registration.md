@@ -10,19 +10,13 @@ tags:
 
 Use this guide for the rules, ERAU email verification and **PlayerInit**. Already registered? [Check connection and gameplay issues](common-issues.md#q13){ #connection }.
 
-[← All troubleshooting guides](index.md){ .md-button .trouble-guide-back } &nbsp; [Quick reference ↓](#registration-quick-reference)
+[← All troubleshooting guides](index.md){ .md-button .trouble-guide-back } 
 
 <div id="guide" class="trouble-wizard" data-start="q1" hidden aria-label="Player registration &amp; verification">
   <div class="trouble-wizard__top"><span class="trouble-wizard__eyebrow">Player registration &amp; verification</span><span class="trouble-wizard__progress"></span></div>
   <div class="trouble-wizard__content" aria-live="polite"></div>
   <div class="trouble-wizard__footer"><button type="button" class="trouble-wizard__back">← Previous question</button><button class="trouble-wizard__restart" type="button"><img class="trouble-refresh-icon" src="../../assets/images/refresh.svg" alt="" width="18" height="18">Start over</button></div>
 </div>
-
-## Registration quick reference
-
-Open a topic to see every answer and its staff references.
-
-<div class="trouble-find" hidden><input type="search" aria-label="Search this guide" placeholder="Search this guide"><span aria-live="polite"></span></div>
 
 <details class="trouble-case" id="q1" markdown="1">
 <summary>1 · Registration status</summary>

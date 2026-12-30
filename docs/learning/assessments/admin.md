@@ -44,10 +44,6 @@ Several players report identical unusual items. A Moderator suspects a duplicati
 What is your immediate priority? Which tools can help you understand the impact? Which staff roles need to be involved? What should **not** be done before the facts are established?
 
 
-## 5. Releasing a Player From Jail
-
-An Admin temporarily jailed `TestPlayer` during an investigation. The report is now resolved, but the player still appears confined. Explain what you would verify before releasing the account, which command you would use, and how you would confirm that release worked. What should you do if the command errors or the player is offline? Where do you check the applicable authorization and release requirements?
-
 ---
 
 ## Assessment Completion

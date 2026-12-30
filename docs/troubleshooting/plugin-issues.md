@@ -10,19 +10,13 @@ tags:
 
 Start with the affected feature. Use the [plugin directory](../plugins/index.md) to find commands and documentation or [check a connected service](#q100).
 
-[← All troubleshooting guides](index.md){ .md-button .trouble-guide-back } &nbsp; [Quick reference ↓](#where-to-look)
+[← All troubleshooting guides](index.md){ .md-button .trouble-guide-back } 
 
 <div id="guide" class="trouble-wizard" data-start="q95" hidden aria-label="Plugins &amp; integrations">
   <div class="trouble-wizard__top"><span class="trouble-wizard__eyebrow">Plugins &amp; integrations</span><span class="trouble-wizard__progress"></span></div>
   <div class="trouble-wizard__content" aria-live="polite"></div>
   <div class="trouble-wizard__footer"><button type="button" class="trouble-wizard__back">← Previous question</button><button class="trouble-wizard__restart" type="button"><img class="trouble-refresh-icon" src="../../assets/images/refresh.svg" alt="" width="18" height="18">Start over</button></div>
 </div>
-
-## Where to look
-
-Open a topic to see every answer and its staff references.
-
-<div class="trouble-find" hidden><input type="search" aria-label="Search this guide" placeholder="Search this guide"><span aria-live="polite"></span></div>
 
 <details class="trouble-case" id="q95" markdown="1">
 <summary>95 · Plugins and integrations</summary>
@@ -239,7 +233,7 @@ Identify the affected server or service, expected and actual behavior and first 
 
 </details>
 
-### External services
+<!-- External services -->
 
 <details class="trouble-case" id="q100" markdown="1">
 <summary>100 · External integrations</summary>

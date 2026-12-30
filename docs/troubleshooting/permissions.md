@@ -10,19 +10,13 @@ tags:
 
 Check denied commands, missing features and unexpected access. If a command runs but the feature fails, [check plugins and integrations](plugin-issues.md#q95).
 
-[← All troubleshooting guides](index.md){ .md-button .trouble-guide-back } &nbsp; [Quick reference ↓](#access-checks)
+[← All troubleshooting guides](index.md){ .md-button .trouble-guide-back }
 
 <div id="guide" class="trouble-wizard" data-start="q89" hidden aria-label="Commands &amp; permissions">
   <div class="trouble-wizard__top"><span class="trouble-wizard__eyebrow">Commands &amp; permissions</span><span class="trouble-wizard__progress"></span></div>
   <div class="trouble-wizard__content" aria-live="polite"></div>
   <div class="trouble-wizard__footer"><button type="button" class="trouble-wizard__back">← Previous question</button><button class="trouble-wizard__restart" type="button"><img class="trouble-refresh-icon" src="../../assets/images/refresh.svg" alt="" width="18" height="18">Start over</button></div>
 </div>
-
-## Access checks
-
-Open a topic to see every answer and its staff references.
-
-<div class="trouble-find" hidden><input type="search" aria-label="Search this guide" placeholder="Search this guide"><span aria-live="polite"></span></div>
 
 <details class="trouble-case" id="q89" markdown="1">
 <summary>89 · Commands and permissions</summary>
@@ -153,7 +147,7 @@ Record the username, rank or staff role, server, world, exact command, arguments
 
 </details>
 
-### Effective permission check
+<!-- Effective permission check -->
 
 <details class="trouble-case" id="q92" markdown="1">
 <summary>92 · Permission contexts</summary>
