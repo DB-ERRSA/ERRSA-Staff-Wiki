@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T17:09:17.531457+00:00",
+  "checkedAt": "2026-12-31T17:22:33.512439+00:00",
   "plugins": {
     "survival": {
       "coreprotect": {
@@ -30,14 +30,14 @@
         "gameVersion": null
       },
       "viaversion": {
-        "version": "5.13.3-SNAPSHOT+1190",
-        "url": "https://modrinth.com/plugin/viaversion/version/ywEkwYPc",
+        "version": "5.13.3-SNAPSHOT+1192",
+        "url": "https://modrinth.com/plugin/viaversion/version/BiiNhSVs",
         "source": "Modrinth",
         "gameVersion": null
       },
       "geyser": {
-        "version": "2.13.0-b1359",
-        "url": "https://modrinth.com/plugin/geyser/version/zGVxxUy2",
+        "version": "2.13.0-b1360",
+        "url": "https://modrinth.com/plugin/geyser/version/Srgctbd0",
         "source": "Modrinth",
         "gameVersion": null
       }
