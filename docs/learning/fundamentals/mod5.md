@@ -136,7 +136,7 @@ You should now have a general understanding of:
 
 <nav class="handbook-next" aria-label="Continue reading">
   <a href="../../moderators/intro">
-    <span class="handbook-next__copy"><small>Next section</small><strong>Moderators · Introduction</strong><span>Begin the moderator section to start learning how to use your tools and be successful in your role.</span></span>
+    <span class="handbook-next__copy"><small>Next section</small><strong>Moderators · Introduction</strong><span>Begin the moderator training next to start learning how to use your tools and be successful in your role.</span></span>
     <span class="handbook-next__arrow" aria-hidden="true">→</span>
   </a>
 </nav>

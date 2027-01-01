@@ -121,8 +121,6 @@ Permanent bans can be issued by **Admins** with:
 ```
 A permanent ban prevents the player from accessing the server indefinitely. **Moderators do not currently have permanent-ban access on Survival.** If a situation requires one, escalate to an Admin with the evidence and relevant procedure rather than trying to bypass the permission.
 
-The November 3 permission snapshot grants Moderators `/tempban` but explicitly denies `essentials.ban`. Moderators also have `essentials.unban`; that access does **not** mean you should reverse a ban without the appropriate authorization.
-
 !!! danger "Ban documentation"
     Bans may also be issued when immediate action is required and no existing procedure adequately covers the situation. **Every ban must be logged!**
 
